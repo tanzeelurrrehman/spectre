@@ -1,5 +1,6 @@
 import cv2
 import json
+import numpy as np
 from pathlib import Path
 from copy import deepcopy
 
@@ -13,7 +14,7 @@ video_path = ROOT / "rawCapture/p1ToD4.mp4"
 config_path = ROOT / "hud/hud_regions.json"
 output_path = ROOT / "dataset/match_0001.json"
 
-sample_fps = 1
+sample_fps = 5
 start_time = float(9*60 + 00)
 end_time = float(9*60 + 25)
 
@@ -31,7 +32,7 @@ observation_template = {
         "legend": None,
         "health": None,
         "shield": None,
-        "weapons": [],
+        "weapons": None,  # not extracted until a new weapon ROI is configured
         "inventory": []
     },
 
@@ -208,363 +209,171 @@ def recognize_legend(frame, player):
     )
 
 # ==========================================
-# SHIELD EXTRACTOR
+# HEALTH + SHIELD EXTRACTORS
 # ==========================================
+# HUD config format:
+# shield: {"roi": [x,y,w,h], "max_width": w,
+#          "max_shield_value": 125,
+#          "colors_hsv": {"white": [h,s,v], "blue": ..., "purple": ...}}
+# health: {"roi": [x,y,w,h]}
+#
+# IMPORTANT: The bar is assumed to have one fixed pixel scale for shield
+# HP across all colors/variants. A partly depleted Amped bar is NOT
+# distinguishable from a normal bar of the same color and remaining HP.
 
-import numpy as np
-
+gameplay_config = config["screens"]["gameplay"]
 shield_data = {}
+health_data = {}
 
-# Load each player's six shield references once
 for player in ["self", "tm1", "tm2"]:
-
-    types = config["screens"]["gameplay"][player]["shield"]["types"]
-
-    shield_data[player] = {
-        name: data
-        for name, data in types.items()
-        if data.get("roi") and data.get("median_hsv")
-    }
-
-    print(f"{player}: loaded {len(shield_data[player])} shield references")
-
-def recognize_shield(frame, player):
-
-    candidates = []
-
-    for name, data in shield_data[player].items():
-
-        x, y, w, h = data["roi"]
-        crop = frame[y:y+h, x:x+w]
-
-        if crop.shape[:2] != (h, w):
-            continue
-
-        # Ignore upper/lower borders
-        crop = crop[h//4 : 3*h//4]
-
-        hsv = cv2.cvtColor(crop, cv2.COLOR_BGR2HSV).astype(np.int16)
-
-        ref_h, ref_s, ref_v = data["median_hsv"]
-
-        dh = np.abs(hsv[:, :, 0] - ref_h)
-        dh = np.minimum(dh, 180 - dh)
-
-        ds = np.abs(hsv[:, :, 1] - ref_s)
-        dv = np.abs(hsv[:, :, 2] - ref_v)
-
-        if ref_s < 45:
-            mask = (
-                (ds < 45) &
-                (dv < 65) &
-                (hsv[:, :, 2] > 90)
-            )
-        else:
-            mask = (
-                (dh < 12) &
-                (ds < 65) &
-                (dv < 75)
-            )
-
-        # Is each horizontal column filled?
-        columns = np.mean(mask, axis=0) > 0.45
-
-        # Start near the left edge (allow small border padding)
-        start = None
-
-        for i in range(min(6, w)):
-            if columns[i]:
-                start = i
-                break
-
-        if start is None:
-            continue
-
-        # Track contiguous fill from left to right
-        last_filled = start
-        gap = 0
-        max_gap = 4  # Tolerate small shield-segment gaps
-
-        for i in range(start + 1, w):
-
-            if columns[i]:
-                last_filled = i
-                gap = 0
-            else:
-                gap += 1
-
-                if gap > max_gap:
-                    break
-
-        fill_fraction = (last_filled + 1) / w
-
-        candidates.append({
-            "type": name,
-            "fill_fraction": float(fill_fraction),
-            "max": data.get("max")
-        })
-
-    if not candidates:
-        return {
-            "type": None,
-            "current": None,
-            "max": None,
-            "fill_percent": 0.0
-        }, 0.0
-
-    # Select the reference with the longest left-anchored match
-    best = max(candidates, key=lambda c: c["fill_fraction"])
-
-    maximum = best["max"]
-
-    current = (
-        round(best["fill_fraction"] * maximum)
-        if maximum is not None else None
-    )
-
-    return {
-        "type": best["type"],
-        "current": current,
-        "max": maximum,
-        "fill_percent": round(best["fill_fraction"] * 100, 1)
-    }, best["fill_fraction"]
-
-# ==========================================
-# WEAPON EXTRACTOR
-# ==========================================
-
-import numpy as np
-import pytesseract
-import re
-from difflib import get_close_matches
-
-weapon_config = config["screens"]["gameplay"]["self"]["weapons"]
-
-WEAPON_NAMES = [
-    "R-301", "FLATLINE", "HEMLOK", "HAVOC", "NEMESIS",
-    "PROWLER", "R-99", "CAR", "ALTERNATOR", "VOLT",
-    "PEACEKEEPER", "MASTIFF", "EVA-8", "MOZAMBIQUE",
-    "WINGMAN", "P2020", "RE-45",
-    "SPITFIRE", "DEVOTION", "L-STAR", "RAMPAGE",
-    "G7 SCOUT", "30-30 REPEATER", "TRIPLE TAKE",
-    "LONGBOW", "SENTINEL", "CHARGE RIFLE", "KRABER"
-]
-
-# Persistent state across sampled frames
-weapon_state = {
-    "weapon1": {"name": None, "magazine": None, "reserve": None},
-    "weapon2": {"name": None, "magazine": None, "reserve": None},
-    "active_weapon": None
-}
-
-
-def weapon_crop(frame, key):
-    x, y, w, h = weapon_config[key]["roi"]
-    return frame[y:y+h, x:x+w]
-
-
-def read_text(image, psm=7):
-    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
-
-    gray = cv2.resize(
-        gray, None, fx=3, fy=3,
-        interpolation=cv2.INTER_CUBIC
-    )
-
-    gray = cv2.threshold(
-        gray, 0, 255,
-        cv2.THRESH_BINARY + cv2.THRESH_OTSU
-    )[1]
-
-    return pytesseract.image_to_string(
-        gray,
-        config=f"--psm {psm}"
-    ).strip().upper()
-
-
-def read_weapon_name(image):
-
-    text = read_text(image)
-
-    # Remove leading slot number and punctuation
-    text = re.sub(r"^[12]\s*", "", text)
-    text = re.sub(r"[^A-Z0-9-]", "", text)
-
-    if not text:
-        return None
-
-    choices = {
-        re.sub(r"[^A-Z0-9]", "", name): name
-        for name in WEAPON_NAMES
-    }
-
-    normalized = re.sub(r"[^A-Z0-9]", "", text)
-
-    matches = get_close_matches(
-        normalized,
-        list(choices),
-        n=1,
-        cutoff=0.70
-    )
-
-    return choices[matches[0]] if matches else None
-
-
-def read_ammo(image):
-
-    h, w = image.shape[:2]
-
-    # Exclude ammo-type icon on the right
-    number = image[:, :int(w * 0.60)]
-
-    gray = cv2.cvtColor(number, cv2.COLOR_BGR2GRAY)
-    gray = cv2.resize(
-        gray, None,
-        fx=4, fy=4,
-        interpolation=cv2.INTER_CUBIC
-    )
-
-    candidates = []
-
-    for variant in [
-        gray,
-        cv2.threshold(
-            gray, 0, 255,
-            cv2.THRESH_BINARY + cv2.THRESH_OTSU
-        )[1],
-        cv2.threshold(
-            gray, 0, 255,
-            cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU
-        )[1]
-    ]:
-
-        for psm in [7, 8, 13]:
-
-            data = pytesseract.image_to_data(
-                variant,
-                config=(
-                    f"--psm {psm} "
-                    "-c tessedit_char_whitelist=0123456789"
-                ),
-                output_type=pytesseract.Output.DICT
-            )
-
-            for text, confidence in zip(
-                data["text"], data["conf"]
-            ):
-                text = text.strip()
-
-                if text.isdigit() and float(confidence) >= 50:
-                    candidates.append(
-                        (int(text), float(confidence))
-                    )
-
-    if not candidates:
-        return None
-
-    # Prefer agreement between preprocessing methods
-    from collections import defaultdict
-
-    scores = defaultdict(float)
-
-    for value, confidence in candidates:
-        scores[value] += confidence
-
-    best = max(scores, key=scores.get)
-
-    return best
-
-
-def get_color(image, start_fraction=0.0, end_fraction=1.0):
-
-    h, w = image.shape[:2]
-
-    crop = image[
-        max(0, h // 4):max(1, 3 * h // 4),
-        int(w * start_fraction):int(w * end_fraction)
-    ]
-
-    hsv = cv2.cvtColor(crop, cv2.COLOR_BGR2HSV)
-
-    # Exclude white text, black background, and gray pixels
-    mask = (
-        (hsv[:, :, 1] > 40) &
-        (hsv[:, :, 2] > 45) &
-        (hsv[:, :, 2] < 245)
-    )
-
-    if not np.any(mask):
-        return None
-
-    # Median LAB color is useful for comparing different shades.
-    lab = cv2.cvtColor(crop, cv2.COLOR_BGR2LAB)
-
-    return np.median(
-        lab[mask].astype(np.float32),
-        axis=0
-    )
-
-
-def color_distance(a, b):
-
-    if a is None or b is None:
-        return float("inf")
-
-    # Compare chromatic components rather than brightness
-    return float(np.linalg.norm(a[1:] - b[1:]))
-
-pending_reserve = {
-    "weapon1": None,
-    "weapon2": None
-}
-
-def update_reserve(slot, observed):
-
-    if observed is None:
-        return
-
-    previous = weapon_state[slot]["reserve"]
-
-    if previous is None or not isinstance(previous, int):
-        weapon_state[slot]["reserve"] = observed
-        pending_reserve[slot] = None
-        return
-
-    # Large sudden changes need confirmation
-    suspicious = abs(observed - previous) > 30
-
-    if suspicious:
-        if pending_reserve[slot] == observed:
-            weapon_state[slot]["reserve"] = observed
-            pending_reserve[slot] = None
-        else:
-            pending_reserve[slot] = observed
+    player_cfg = gameplay_config[player]
+    shield_cfg = player_cfg.get("shield")
+    health_cfg = player_cfg.get("health")
+
+    if shield_cfg and "roi" in shield_cfg and "colors_hsv" in shield_cfg:
+        shield_data[player] = shield_cfg
     else:
-        weapon_state[slot]["reserve"] = observed
-        pending_reserve[slot] = None
+        print(f"WARNING: {player}: shield ROI/colors missing; skipping")
 
-# ==========================================
-# WEAPON NAMES ONLY
-# ==========================================
+    if health_cfg and "roi" in health_cfg:
+        health_data[player] = health_cfg
+    else:
+        print(f"WARNING: {player}: health ROI missing; skipping")
 
-def recognize_weapons(frame):
 
-    names = weapon_crop(frame, "names")
+# HSV references for player-specific white/blue/purple bars.
+# Values are calibrated by clicking a filled color in the notebook.
+def shield_color_mask(hsv, ref):
+    ref_h, ref_s, ref_v = map(int, ref)
+    h = hsv[:, :, 0].astype(np.int16)
+    s = hsv[:, :, 1].astype(np.int16)
+    v = hsv[:, :, 2].astype(np.int16)
 
-    if names.size == 0:
+    if ref_s < 45:  # White: saturation is more useful than hue.
+        return (s < 48) & (v >= max(175, ref_v - 65))
+
+    hue_diff = np.abs(h - ref_h)
+    hue_diff = np.minimum(hue_diff, 180 - hue_diff)
+    return (hue_diff <= 12) & (np.abs(s - ref_s) <= 70) & (v >= max(75, ref_v - 85))
+
+
+def filled_extent(mask, max_gap=4):
+    """Find a left-anchored horizontal fill, skipping small segment gaps.
+
+    Returns (filled_width, fraction of columns matched in tracked interval),
+    or (None, 0) if no credible fill begins near the left edge.
+    """
+    columns = np.mean(mask, axis=0) >= 0.45
+    width = len(columns)
+    start = next((i for i in range(min(7, width)) if columns[i]), None)
+    if start is None:
         return None, 0.0
 
-    width = names.shape[1]
-    half = width // 2
+    end = start
+    gap = 0
+    for i in range(start + 1, width):
+        if columns[i]:
+            end = i
+            gap = 0
+        else:
+            gap += 1
+            if gap > max_gap:
+                break
 
-    name1 = read_weapon_name(names[:, :half])
-    name2 = read_weapon_name(names[:, half:])
+    extent = end + 1
+    match_fraction = float(np.mean(columns[start:extent]))
+    return extent, match_fraction
+
+
+def center_hsv(frame, roi):
+    x, y, w, h = map(int, roi)
+    crop = frame[y:y+h, x:x+w]
+    if w <= 0 or h <= 0 or crop.shape[:2] != (h, w):
+        return None
+    # Avoid HUD borders. For very thin teammate bars, retain >= 1 row.
+    y0 = max(0, h // 4)
+    y1 = max(y0 + 1, (3 * h + 3) // 4)
+    return cv2.cvtColor(crop[y0:y1], cv2.COLOR_BGR2HSV)
+
+
+# Nominal capacities are rules in the extractor, not stored in the notebook.
+NORMAL_CAPS = {"white": 50, "blue": 75, "purple": 100}
+AMPED_CAPS = {"white": 75, "blue": 100, "purple": 125}
+
+
+def recognize_shield(frame, player):
+    data = shield_data.get(player)
+    if data is None:
+        return None, 0.0
+
+    hsv = center_hsv(frame, data["roi"])
+    if hsv is None:
+        return None, 0.0
+
+    candidates = []
+    for color, reference in data["colors_hsv"].items():
+        if color not in NORMAL_CAPS:
+            continue
+        mask = shield_color_mask(hsv, reference)
+        extent, coverage = filled_extent(mask)
+        if extent is None:
+            continue
+        # A few isolated columns should not become a shield reading.
+        if extent < 4 or coverage < 0.55:
+            continue
+        candidates.append((color, extent, coverage))
+
+    if not candidates:
+        # Could be an empty shield, a knockout, or occluded HUD.
+        # Do not silently equate absence of detection to 0 HP.
+        return {"type": None, "current": None, "max": None,
+                "fill_percent": None, "variant_confirmed": False}, 0.0
+
+    color, extent, coverage = max(candidates, key=lambda c: (c[1] * c[2], c[2]))
+    full_width = int(data.get("max_width", data["roi"][2]))
+    full_hp = int(data.get("max_shield_value", 125))
+    if full_width <= 0:
+        return None, 0.0
+
+    current = max(0, min(full_hp, round(extent / full_width * full_hp)))
+    normal_cap = NORMAL_CAPS[color]
+    amped = current > normal_cap
+    shield_type = color + "Amped" if amped else color
+    assumed_max = AMPED_CAPS[color] if amped else normal_cap
 
     return {
-        "weapon1": name1,
-        "weapon2": name2
-    }, 1.0
-    
+        "type": shield_type,
+        "current": current,
+        "max": assumed_max,
+        # Fraction of the common 125-HP reference bar, not of this shield's max.
+        "fill_percent": round(100 * extent / full_width, 1),
+        # A visibly over-normal HP amount proves Amped; otherwise uncertain.
+        "variant_confirmed": amped
+    }, round(coverage, 3)
+
+
+def recognize_health(frame, player):
+    data = health_data.get(player)
+    if data is None:
+        return None, 0.0
+
+    hsv = center_hsv(frame, data["roi"])
+    if hsv is None:
+        return None, 0.0
+
+    # Health is white when filled. Avoid counting saturated graphics.
+    mask = cv2.inRange(hsv, (0, 0, 200), (179, 40, 255)) > 0
+    extent, coverage = filled_extent(mask)
+    if extent is None or extent < 4 or coverage < 0.55:
+        # Unknown rather than fabricated 0 HP.
+        return None, 0.0
+
+    width = int(data["roi"][2])
+    hp = max(0, min(100, round(100 * extent / width)))
+    return hp, round(coverage, 3)
+
+
+# Weapon ROIs were removed from hud_regions.json. No weapon OCR is run.
 EXTRACTORS = {
     "self.legend": lambda frame: recognize_legend(frame, "self"),
     "teammate1.legend": lambda frame: recognize_legend(frame, "tm1"),
@@ -574,7 +383,9 @@ EXTRACTORS = {
     "teammate1.shield": lambda frame: recognize_shield(frame, "tm1"),
     "teammate2.shield": lambda frame: recognize_shield(frame, "tm2"),
 
-    "self.weapons": recognize_weapons,
+    "self.health": lambda frame: recognize_health(frame, "self"),
+    "teammate1.health": lambda frame: recognize_health(frame, "tm1"),
+    "teammate2.health": lambda frame: recognize_health(frame, "tm2"),
 }
 
 # ==========================================

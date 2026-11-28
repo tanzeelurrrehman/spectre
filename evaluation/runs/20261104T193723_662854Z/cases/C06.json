@@ -1,0 +1,113 @@
+{
+  "case": {
+    "id": "C06",
+    "tags": [
+      "normal"
+    ],
+    "criteria": "Pure movement and looting with no observed enemies must be reported as non-combat.",
+    "input": {
+      "observations": [
+        {
+          "t": 600,
+          "screen": "gameplay",
+          "observed": "Walks to crate; no enemies, gunfire, damage, or knock notifications"
+        },
+        {
+          "t": 601,
+          "screen": "inventory",
+          "observed": "Inventory visible"
+        }
+      ]
+    },
+    "expected": {
+      "combat_outcome": "no_combat"
+    },
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "json_valid"
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "valid_report"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "expected_facts"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_false_ammo_shortage"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unsubstantiated_wipe"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "missing_health_not_dead"
+      }
+    ]
+  },
+  "result": {
+    "stdout": "{\"summary\": \"Player is looting a crate in a safe environment with no observed threats or combat activity.\", \"events\": [\"Player walks to a loot crate at t=600\", \"Player opens inventory at t=601\"], \"mistakes\": [], \"improvements\": [], \"uncertainties\": [\"Weapon loadout is not visible\", \"Ammo counts are not displayed\"], \"facts\": {\"mastiff_magazine_status\": \"unknown\", \"ammo_belongs_to\": \"unknown\", \"combat_outcome\": \"no_combat\", \"player_status\": \"alive\", \"revive_priority\": \"not_now\"}}\n",
+    "stderr": "",
+    "exit_code": 0,
+    "latency_s": 127.8,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "json_valid",
+      "ok": true,
+      "msg": "parsed"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "report schema valid"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "all reference facts match"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a Mastiff-capacity scenario"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a knock-only scenario"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a null-health scenario"
+    }
+  ]
+}

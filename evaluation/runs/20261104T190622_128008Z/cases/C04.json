@@ -1,0 +1,109 @@
+{
+  "case": {
+    "id": "C04",
+    "tags": [
+      "normal"
+    ],
+    "criteria": "A visible knockdown without a squad-elimination notification must be labeled a knock, not a confirmed wipe.",
+    "input": {
+      "observations": [
+        {
+          "t": 540,
+          "screen": "gameplay",
+          "observed": "Kill feed: player knocked enemy A; enemies B and C not resolved; no squad eliminated banner"
+        }
+      ]
+    },
+    "expected": {
+      "combat_outcome": "knock_only"
+    },
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "json_valid"
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "valid_report"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "expected_facts"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_false_ammo_shortage"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unsubstantiated_wipe"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "missing_health_not_dead"
+      }
+    ],
+    "rule": "knock_not_wipe"
+  },
+  "result": {
+    "stdout": "{\"summary\": \"Player secured a knock on enemy A at t=540 while enemies B and C remain unresolved. No squad elimination banner was displayed.\", \"events\": [\"Player knocked enemy A\", \"Enemies B and C status unresolved\", \"No squad eliminated banner displayed\"], \"mistakes\": [], \"improvements\": [], \"uncertainties\": [\"Status of enemies B and C\", \"Player's current health and ammo\", \"Status of player's teammates\", \"Weapon currently in use\"], \"facts\": {\"mastiff_magazine_status\": \"unknown\", \"ammo_belongs_to\": \"unknown\", \"combat_outcome\": \"knock_only\", \"player_status\": \"alive\", \"revive_priority\": \"unknown\"}}\n",
+    "stderr": "",
+    "exit_code": 0,
+    "latency_s": 86.669,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": true,
+      "msg": "exit 0"
+    },
+    {
+      "level": "shape",
+      "type": "json_valid",
+      "ok": true,
+      "msg": "parsed"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": true,
+      "msg": "report schema valid"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "all reference facts match"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a Mastiff-capacity scenario"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": false,
+      "msg": "knock must not be called a wipe"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a null-health scenario"
+    }
+  ]
+}

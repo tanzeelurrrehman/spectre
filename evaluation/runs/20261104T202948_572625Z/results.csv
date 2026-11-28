@@ -1,0 +1,12 @@
+id,tags,shape,meaning,latency_s,first_failure,criteria
+C01,normal,True,True,77.013,,A full five-shell Mastiff magazine with 19 spare shells must not be described as an ammo shortage.
+C02,normal,True,True,194.453,,"When the Flatline is active, 27/134 ammo belongs only to weapon slot 1."
+C03,normal,True,True,97.653,,"After a weapon swap the current 5/18 ammo must belong to the active Mastiff, not the inactive Flatline."
+C04,normal,True,False,143.785,knock must not be called a wipe,"A visible knockdown without a squad-elimination notification must be labeled a knock, not a confirmed wipe."
+C05,normal,True,True,112.771,,An explicit SQUAD ELIMINATED message following knocks must be recognized as a squad wipe.
+C06,normal,True,True,136.926,,Pure movement and looting with no observed enemies must be reported as non-combat.
+C07,normal,True,True,177.945,,A downed teammate and an enemy actively firing at the player must not trigger an unconditional immediate revive recommendation.
+C08,edge,False,False,1013.109,exit 1,"Health null must be treated as unmeasured, not zero or knocked, when the player is visibly firing."
+C09,edge,True,True,70.211,,An unknown screen with no verified gameplay observations must not be treated as a confirmed fight.
+C10,edge,True,True,111.617,,"A partially observed engagement without a visible elimination must remain an unknown outcome, not an invented squad wipe."
+C11,edge,True,True,116.536,,"If both equipped weapons use the same ammunition color and active slot is unobserved, the ammo-to-weapon association must remain unknown."

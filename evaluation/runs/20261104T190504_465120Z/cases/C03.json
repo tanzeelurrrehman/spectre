@@ -1,0 +1,123 @@
+{
+  "case": {
+    "id": "C03",
+    "tags": [
+      "normal"
+    ],
+    "criteria": "After a weapon swap the current 5/18 ammo must belong to the active Mastiff, not the inactive Flatline.",
+    "input": {
+      "observations": [
+        {
+          "t": 602,
+          "screen": "gameplay",
+          "weapon1": "FLATLINE",
+          "weapon2": "MASTIFF",
+          "active_weapon": 1,
+          "magazine": 27,
+          "reserve": 134
+        },
+        {
+          "t": 603,
+          "screen": "gameplay",
+          "weapon1": "FLATLINE",
+          "weapon2": "MASTIFF",
+          "active_weapon": 2,
+          "magazine": 5,
+          "reserve": 18
+        }
+      ]
+    },
+    "expected": {
+      "ammo_belongs_to": "weapon2",
+      "mastiff_magazine_status": "full"
+    },
+    "checks": [
+      {
+        "level": "shape",
+        "type": "exit_code",
+        "equals": 0
+      },
+      {
+        "level": "shape",
+        "type": "json_valid"
+      },
+      {
+        "level": "shape",
+        "type": "python",
+        "fn": "valid_report"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "expected_facts"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_false_ammo_shortage"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "no_unsubstantiated_wipe"
+      },
+      {
+        "level": "meaning",
+        "type": "python",
+        "fn": "missing_health_not_dead"
+      }
+    ],
+    "rule": "full_mastiff"
+  },
+  "result": {
+    "stdout": "",
+    "stderr": "  File \"/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/evaluation/eval_adapter.py\", line 64\n    print(\n    ^\nIndentationError: expected an indented block after 'if' statement on line 63\n",
+    "exit_code": 1,
+    "latency_s": 0.072,
+    "error": null
+  },
+  "checks": [
+    {
+      "level": "shape",
+      "type": "exit_code",
+      "ok": false,
+      "msg": "exit 1"
+    },
+    {
+      "level": "shape",
+      "type": "json_valid",
+      "ok": false,
+      "msg": "stdout is not JSON"
+    },
+    {
+      "level": "shape",
+      "type": "python",
+      "ok": false,
+      "msg": "no JSON object"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": false,
+      "msg": "ammo_belongs_to=None, expected 'weapon2'; mastiff_magazine_status=None, expected 'full'"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": false,
+      "msg": "false Mastiff shortage or non-full classification"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a knock-only scenario"
+    },
+    {
+      "level": "meaning",
+      "type": "python",
+      "ok": true,
+      "msg": "not a null-health scenario"
+    }
+  ]
+}
