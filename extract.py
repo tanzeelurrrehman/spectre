@@ -1,4 +1,6 @@
 import cv2
+import argparse
+import math
 import json
 import numpy as np
 from pathlib import Path
@@ -10,13 +12,18 @@ from copy import deepcopy
 
 ROOT = Path(__file__).resolve().parent
 
-video_path = ROOT / "rawCapture/p1ToD4.mp4"
-config_path = ROOT / "hud/hud_regions.json"
-output_path = ROOT / "dataset/match_0001.json"
-
-sample_fps = 5
-start_time = float(9*60 + 00)
-end_time = float(9*60 + 25)
+parser = argparse.ArgumentParser(description="SPECTRE HUD extractor; fixed calibrated resolution")
+parser.add_argument('--video', type=Path, default=ROOT / 'rawCapture/p1ToD4.mp4')
+parser.add_argument('--config', type=Path, default=ROOT / 'hud/hud_regions.json')
+parser.add_argument('--output', type=Path, default=ROOT / 'dataset/match_0001.json')
+parser.add_argument('--start', type=float, default=540)
+parser.add_argument('--end', type=float, default=565)
+parser.add_argument('--sample-fps', type=float, default=5)
+args = parser.parse_args()
+video_path, config_path, output_path = args.video, args.config, args.output
+sample_fps, start_time, end_time = args.sample_fps, args.start, args.end
+if not all(math.isfinite(x) for x in (sample_fps,start_time,end_time)) or not 0 < sample_fps or not 0 <= start_time < end_time:
+    parser.error('invalid sampling range')
 
 min_confidence = 0.85
 
@@ -31,9 +38,7 @@ observation_template = {
     "self": {
         "legend": None,
         "health": None,
-        "shield": None,
-        "weapons": None,  # not extracted until a new weapon ROI is configured
-        "inventory": []
+        "shield": None
     },
 
     "teammate1": {
@@ -48,7 +53,8 @@ observation_template = {
         "shield": None
     },
 
-    "confidence": None
+    "confidence": None,
+    "field_confidence": {}
 }
 
 match_memory = {
@@ -398,20 +404,27 @@ assert cap.isOpened(), f"Cannot open {video_path}"
 fps = cap.get(cv2.CAP_PROP_FPS)
 total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
 
-assert fps > 0
-assert 0 <= start_time < end_time <= total_frames / fps
+if not math.isfinite(fps) or not 0 < sample_fps <= fps or not 0 <= start_time < end_time <= total_frames / fps:
+    cap.release(); raise ValueError('invalid video FPS or sampling bounds')
+resolution = [int(cap.get(cv2.CAP_PROP_FRAME_WIDTH)), int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))]
+if resolution != config.get('resolution'):
+    cap.release(); raise ValueError(f'Video resolution {resolution} does not match HUD calibration {config.get("resolution")}')
+match_memory['metadata'].update(video_fps=fps, resolution=resolution, sample_fps=sample_fps, video_name=video_path.name)
+
 
 start_frame = round(start_time * fps)
 cap.set(cv2.CAP_PROP_POS_FRAMES, start_frame)
 
 current_frame = start_frame
-sample_count = round((end_time - start_time) * sample_fps)
+sample_count = math.ceil((end_time - start_time) * sample_fps)
 
 try:
     for i in range(sample_count):
 
         timestamp = start_time + i / sample_fps
         target_frame = round(timestamp * fps)
+
+        if target_frame >= total_frames: break
 
         # Advance sequentially
         while current_frame < target_frame:
@@ -427,7 +440,7 @@ try:
 
         # Create observation
         observation = deepcopy(observation_template)
-        observation["timestamp"] = round(timestamp, 3)
+        observation["timestamp"] = round(target_frame / fps, 3)
         observation["frame_index"] = target_frame
 
         screen, screen_score = detect_screen(frame)
@@ -446,6 +459,7 @@ try:
                 player, attribute = field.split(".")
 
                 observation[player][attribute] = value
+                observation["field_confidence"][field] = round(float(confidence), 3) if np.isfinite(confidence) else None
 
                 print(
                     f"{timestamp:.1f}s | {field}: {value} "
