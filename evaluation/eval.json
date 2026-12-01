@@ -1,7 +1,0 @@
-{
-  "notes": "Evaluates SPECTRE's tactical reasoning component using controlled Apex Legends observations.",
-  "command": "python eval_adapter.py {input_file}",
-  "cases": "cases.jsonl",
-  "checks_module": "checks.py",
-  "timeout_s": 1260
-}

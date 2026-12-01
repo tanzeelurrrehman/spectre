@@ -1,0 +1,674 @@
+[
+  {
+    "id": "catalog.upgrades.alter.v1",
+    "category": "upgrade_catalog",
+    "title": "Alter upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Alter"
+    ],
+    "aliases": [
+      "Controller of Worlds",
+      "Eye to Another World",
+      "Staring into the Void",
+      "Void Breacher"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Controller of Worlds — controller utilities; Eye to Another World — recon utilities; Staring into the Void — longer portal scan; Void Breacher — portal travel speed/handling. Author disputes a fifth listed candidate; omitted.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/alter/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.ash.v1",
+    "category": "upgrade_catalog",
+    "title": "Ash upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Ash"
+    ],
+    "aliases": [
+      "Ultimate Cooldown",
+      "Longer Reach",
+      "Twin Snares",
+      "Greedy Snare"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Ultimate Cooldown — faster recharge; Longer Reach — farther portal; Twin Snares — additional snare; Greedy Snare — longer, multi-target snare.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/ash/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.axle.v1",
+    "category": "upgrade_catalog",
+    "title": "Axle upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Axle"
+    ],
+    "aliases": [
+      "Sliding Shooter",
+      "Long Haul",
+      "Drone Deployer",
+      "Super Slider"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Sliding Shooter — sliding fire draws from reserves; Long Haul — longer boosted slide; Drone Deployer — shorter ult cooldown; Super Slider — faster gate recharge, more active gates.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/axle/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.ballistic.v1",
+    "category": "upgrade_catalog",
+    "title": "Ballistic upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Ballistic"
+    ],
+    "aliases": [
+      "Extra Bullet",
+      "Trap Mode",
+      "Quiet Time",
+      "Killing Time"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Extra Bullet — additional tactical shot; Trap Mode — longer/stronger trap; Quiet Time — silence-focused tactical; Killing Time — longer ult.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/ballistic/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.bangalore.v1",
+    "category": "upgrade_catalog",
+    "title": "Bangalore upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Bangalore"
+    ],
+    "aliases": [
+      "Electric Smoke",
+      "Cover Me!",
+      "ECM Payload",
+      "Medal of Honor"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Electric Smoke — damages enemy deployables; Cover Me! — smoke healing and threat pings; ECM Payload — stronger anti-deployable ult; Medal of Honor — revive and rescue mobility.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/bangalore/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.bloodhound.v1",
+    "category": "upgrade_catalog",
+    "title": "Bloodhound upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Bloodhound"
+    ],
+    "aliases": [
+      "Hidden Sight",
+      "Bird's Eye",
+      "True Predator",
+      "Hunter's Agility"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Hidden Sight — tactical refresh and concealed scan during cloak; Bird's Eye — extra raven target; True Predator — recloak after firing; Hunter's Agility — faster scan activation/recharge.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/bloodhound/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.catalyst.v1",
+    "category": "upgrade_catalog",
+    "title": "Catalyst upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Catalyst"
+    ],
+    "aliases": [
+      "Ferro-Door",
+      "Resilient Veil",
+      "Ferro-Frenzy",
+      "Hidden Spikes"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Ferro-Door — rebuild doors, more reinforcements; Resilient Veil — longer-lasting, faster-recharging ult; Ferro-Frenzy — more, smaller, faster-damaging spikes; Hidden Spikes — conceal dormant spikes.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/catalyst/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.caustic.v1",
+    "category": "upgrade_catalog",
+    "title": "Caustic upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Caustic"
+    ],
+    "aliases": [
+      "Extra Traps",
+      "Breathe It In",
+      "Particle Diffuser",
+      "Gas Fighter"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Extra Traps — more traps and charge; Breathe It In — health regeneration in gas; Particle Diffuser — larger ult area; Gas Fighter — faster tactical recharge in gas.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/caustic/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.conduit.v1",
+    "category": "upgrade_catalog",
+    "title": "Conduit upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Conduit"
+    ],
+    "aliases": [
+      "Concurrency",
+      "Jammed Up",
+      "Instant Barrier",
+      "Enduring Barrier"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Concurrency — additional compact ult deployment; Jammed Up — larger jammer radius and HUD interference; Instant Barrier — immediate partial temporary shields, shorter regen; Enduring Barrier — regen persists through damage.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/conduit/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.crypto.v1",
+    "category": "upgrade_catalog",
+    "title": "Crypto upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Crypto"
+    ],
+    "aliases": [
+      "Network Expansion",
+      "Got Eyes On You",
+      "Power Coupling",
+      "Charged Up"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Network Expansion — greater drone/EMP range; Got Eyes On You — longer enemy marks; Power Coupling — ult charge through drone actions; Charged Up — longer drone battery life.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/crypto/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.fuse.v1",
+    "category": "upgrade_catalog",
+    "title": "Fuse upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Fuse"
+    ],
+    "aliases": [
+      "Pyro Techniques",
+      "Reignition",
+      "Big Bang",
+      "Sticky Bomb"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Pyro Techniques — lingering flames from ult; Reignition — explosive damage reduces ult recharge; Big Bang — larger tactical explosion area; Sticky Bomb — tactical sticks to enemies, hits reduce cooldown.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/fuse/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.gibraltar.v1",
+    "category": "upgrade_catalog",
+    "title": "Gibraltar upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Gibraltar"
+    ],
+    "aliases": [
+      "Thunder Dome",
+      "Dome Healing",
+      "Triple Bombardment",
+      "Fast Shotties"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Thunder Dome — first enemy entering dome takes damage/EMP; Dome Healing — stronger small heals in dome; Triple Bombardment — multiple smaller ult charges; Fast Shotties — shotgun mobility/reload on knock.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/gibraltar/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.horizon.v1",
+    "category": "upgrade_catalog",
+    "title": "Horizon upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Horizon"
+    ],
+    "aliases": [
+      "Gravity Boots",
+      "NEWT Scoot",
+      "Conservation of Energy",
+      "Knock Expert"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Gravity Boots — descend faster; NEWT Scoot — slower descent after lift; Conservation of Energy — shield regen on soft landing; Knock Expert — ability charge on knock.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/horizon/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.lifeline.v1",
+    "category": "upgrade_catalog",
+    "title": "Lifeline upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Lifeline"
+    ],
+    "aliases": [
+      "Improved Flight",
+      "Enhanced Radio",
+      "Ultimate Cooldown",
+      "Revive Shield"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Improved Flight — longer/more controllable glide; Enhanced Radio — farther drone assignment; Ultimate Cooldown — faster Halo recharge; Revive Shield — protective shield for drone revives.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/lifeline/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.loba.v1",
+    "category": "upgrade_catalog",
+    "title": "Loba upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Loba"
+    ],
+    "aliases": [
+      "Wolf's Claws",
+      "Shopping Spree",
+      "Escape Artist",
+      "Brand New Bag"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Wolf's Claws — faster draw and movement after teleport; Shopping Spree — extra market item; Escape Artist — shield regen after teleport; Brand New Bag — squad purple backpacks.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/loba/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.mad_maggie.v1",
+    "category": "upgrade_catalog",
+    "title": "Mad Maggie upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Mad Maggie"
+    ],
+    "aliases": [
+      "Gunrunning",
+      "Fire Ball",
+      "Drillslinger",
+      "Big Drill"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Gunrunning — passive speed extends to SMGs/pistols; Fire Ball — magma and fire resistance; Drillslinger — extra drill, shorter duration; Big Drill — larger drill penetration/width.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/mad-maggie/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.mirage.v1",
+    "category": "upgrade_catalog",
+    "title": "Mirage upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Mirage"
+    ],
+    "aliases": [
+      "Renaissance Man",
+      "Boozle-Eye",
+      "Me Two",
+      "Bamboozle Bonus"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Renaissance Man — beacon/console/package utilities; Boozle-Eye — highlight bamboozled enemies; Me Two — extra simultaneous decoy; Bamboozle Bonus — tactical refresh on bamboozle.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/mirage/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.newcastle.v1",
+    "category": "upgrade_catalog",
+    "title": "Newcastle upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Newcastle"
+    ],
+    "aliases": [
+      "Stronghold",
+      "Ready To Rumble",
+      "Ultimate Savior",
+      "Defensive Line"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Stronghold — tougher, longer energized wall; Ready To Rumble — reload and regen after revive; Ultimate Savior — ally shield regen at wall landing; Defensive Line — tactical/revive shields repel first nearby enemy.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/newcastle/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.octane.v1",
+    "category": "upgrade_catalog",
+    "title": "Octane upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Octane"
+    ],
+    "aliases": [
+      "Thick Skin",
+      "Squad Rush",
+      "Daredevil",
+      "Triple Jump"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Thick Skin — lower stim health cost; Squad Rush — allies gain stim from pad; Daredevil — low HP extends Stim Surge; Triple Jump — extra pad jump.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/octane/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.pathfinder.v1",
+    "category": "upgrade_catalog",
+    "title": "Pathfinder upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Pathfinder"
+    ],
+    "aliases": [
+      "Field Research",
+      "Ringmaster",
+      "Landing Gear",
+      "Feeling Zippy"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Field Research — recon utilities; Ringmaster — controller utilities; Landing Gear — improved air control and landings; Feeling Zippy — additional zipline, faster allied travel.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/pathfinder/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.rampart.v1",
+    "category": "upgrade_catalog",
+    "title": "Rampart upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Rampart"
+    ],
+    "aliases": [
+      "Combat Reserve",
+      "Locked and Loaded",
+      "Ramped Up",
+      "Rebuild Module"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Combat Reserve — ammo, grenade slots, stowed reload; Locked and Loaded — reload/ammo benefits behind intact Amped Cover; Ramped Up — faster Sheila handling/spin-up; Rebuild Module — cover regeneration.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/rampart/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.revenant.v1",
+    "category": "upgrade_catalog",
+    "title": "Revenant upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Revenant"
+    ],
+    "aliases": [
+      "Everlasting",
+      "Try To Hide",
+      "Silence",
+      "No Escape"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Everlasting — extends ult on knock; Try To Hide — longer low-HP enemy marks; Silence — pounce landing silences area; No Escape — tactical reset on enemy mark.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/revenant/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.seer.v1",
+    "category": "upgrade_catalog",
+    "title": "Seer upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Seer"
+    ],
+    "aliases": [
+      "Energizing Focus",
+      "Lasting Beats",
+      "Home Base",
+      "Split Focus"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Energizing Focus — shield regen on tactical hit; Lasting Beats — lingering ult marks; Home Base — faster tactical recharge in Exhibit; Split Focus — extra tactical charge.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/seer/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.sparrow.v1",
+    "category": "upgrade_catalog",
+    "title": "Sparrow upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Sparrow"
+    ],
+    "aliases": [
+      "Hunt Target",
+      "Extra Traps",
+      "Life Siphon",
+      "Alternate Mode"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Hunt Target — faster movement toward marked enemies; Extra Traps — additional tactical and deployed trap; Life Siphon — ult damage restores health/shields; Alternate Mode — multiple smaller ult charges.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/sparrow/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.valkyrie.v1",
+    "category": "upgrade_catalog",
+    "title": "Valkyrie upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Valkyrie"
+    ],
+    "aliases": [
+      "Eyes in the Sky",
+      "Full Coverage",
+      "Supersonic",
+      "Aerial Expert"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Eyes in the Sky — improved skydive scans; Full Coverage — larger missile pattern, faster recharge; Supersonic — faster ult launch; Aerial Expert — jetpack mobility/fuel tradeoff.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/valkyrie/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.vantage.v1",
+    "category": "upgrade_catalog",
+    "title": "Vantage upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Vantage"
+    ],
+    "aliases": [
+      "Controlling My Prey",
+      "Improved Mark",
+      "Herd Tracking",
+      "Sniper Cover"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Controlling My Prey — ring consoles/zone overcharge; Improved Mark — enhanced ult enemy marking; Herd Tracking — squad-wide tracking on ping; Sniper Cover — gunshield on sniper ult.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/vantage/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.wattson.v1",
+    "category": "upgrade_catalog",
+    "title": "Wattson upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Wattson"
+    ],
+    "aliases": [
+      "Help is Here",
+      "Ultimate Conductor",
+      "Power Pylon",
+      "Energized Healer"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Help is Here — support utilities; Ultimate Conductor — damage/knocks charge ult; Power Pylon — improved pylon durability and shield regeneration; Energized Healer — stronger cells and syringes.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/wattson/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "catalog.upgrades.wraith.v1",
+    "category": "upgrade_catalog",
+    "title": "Wraith upgrade candidates (unconfirmed tiers)",
+    "entities": [
+      "Wraith"
+    ],
+    "aliases": [
+      "Sixth Sense",
+      "Phase Dome",
+      "Fast Phase",
+      "Void Jumper"
+    ],
+    "text": "Unofficial game-data candidate list, not a verified active upgrade tree; exact tiers, availability and effects must be checked in the recorded build. Sixth Sense — warns of increased nearby squad count; Phase Dome — phase effect around channeling portal; Fast Phase — shorter tactical wind-up; Void Jumper — double jump and longer phase.",
+    "kind": "reference",
+    "evidence_requirements": [],
+    "source_url": "https://apex.source.gs/legends/wraith/",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Prior SPECTRE coaching worksheet; snapshot reported 2026-11-25",
+    "verified_at": null,
+    "source_date": "2026-11-25",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  }
+]

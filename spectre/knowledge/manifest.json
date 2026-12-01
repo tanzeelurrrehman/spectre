@@ -1,0 +1,23 @@
+{
+  "version": "2.3",
+  "as_of": "2026-11-30",
+  "patch_scope": "cipher-2026-11",
+  "count": 199,
+  "sources": [
+    "https://forums.ea.com/blog/apex-legends-game-info-hub-en/apex-legends-latest-update-18-11-2026/13885172",
+    "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "https://help.ea.com/en/articles/apex-legends/game-modes/",
+    "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "https://help.ea.com/en/articles/apex-legends/how-to-play/",
+    "https://www.ea.com/games/apex-legends/apex-legends/characters-hub",
+    "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes"
+  ],
+  "license": "Original concise factual summaries and curated epistemic rules; EA retains rights in source material. No copied articles or images.",
+  "limitations": "Existing EA-sourced corpus retained; no independent source re-verification in this revision. Catalog candidates are not confirmed active upgrades/tier assignments. Author preferences and exact current stats are not factual validation. Remaining screenshot-only weapon/optic identities and rankings not guessed. Scenario heuristics are not verified map layouts, weapon stats, opponent psychology, or universal thresholds. Mechanical timing, pursuit frequency and escape feasibility are conditional author experience, not measured universal rules.",
+  "counts": {
+    "existing_facts_and_rules": 96,
+    "author_doctrine": 75,
+    "unconfirmed_upgrade_candidates": 28
+  },
+  "coaching_provenance": "Founder interview 2026-11-28, self-reported; author preferences are non-universal.; follow-up founder scenario interview 2026-11-30, conditional self-reported preferences.; 2026-11-30 follow-up on movement, healing, utility, retreat and endgame.; author-approved conditional melee finisher principle, 2026-11-30."
+}

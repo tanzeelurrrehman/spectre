@@ -1,0 +1,647 @@
+{
+  "version": "1.0",
+  "snapshot": "cipher-2026-11",
+  "as_of": "2026-11-30",
+  "scope": "Objective reference only. No coaching doctrine or recommendations. Season 31 snapshot; candidate upgrades from secondary sources are not verified active selections. Tier slots deliberately omitted.",
+  "legends": [
+    {
+      "id": "perception.legend.alter",
+      "name": "Alter",
+      "class_hint": "Skirmisher",
+      "abilities": "Void Passage: portal through surfaces; Gift from the Rift: remote deathbox item access; Void Nexus: return portal anchor",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/alter"
+      ],
+      "upgrade_candidates": [
+        "Eye to Another World: Recon perks",
+        "Controller of Worlds: Controller perks",
+        "Staring into the Void: longer passage scan",
+        "Void Breacher: passage speed/reload bonus"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.ash",
+      "name": "Ash",
+      "class_hint": "class conflicting across sources",
+      "abilities": "Arc Snare: tether projectile; Predator's Pursuit/Dash: deathbox map information and aerial dash; Phase Breach: one-way portal",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/ash"
+      ],
+      "upgrade_candidates": [
+        "Longer Reach: longer portal",
+        "Ultimate Cooldown: faster ultimate",
+        "Twin Snares: extra snare",
+        "Greedy Snare: longer multi-target snare"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.axle",
+      "name": "Axle",
+      "class_hint": "Skirmisher",
+      "abilities": "Nitro Gate: boosted slide; Drift: slide control; Kickstart: target-seeking knockback drone",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/axle",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes"
+      ],
+      "upgrade_candidates": [
+        "Sliding Shooter: sliding shots from reserve",
+        "Long Haul: longer gate effect",
+        "Drone Deployer: faster ultimate recharge",
+        "Super Slider: more gates and faster gate recharge"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.ballistic",
+      "name": "Ballistic",
+      "class_hint": "Assault",
+      "abilities": "Whistler: weapon overheat projectile; Sling: third weapon; Tempest: squad reload/ammo boost",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/ballistic"
+      ],
+      "upgrade_candidates": [
+        "Extra Bullet: extra Whistler charge",
+        "Trap Mode: stronger longer-lasting dart",
+        "Killing Time: longer ultimate",
+        "Quiet Time: silence instead of overheat"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.bangalore",
+      "name": "Bangalore",
+      "class_hint": "Assault",
+      "abilities": "Smoke Launcher: smoke canister; Double Time: movement boost under fire; Rolling Thunder: artillery",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/bangalore"
+      ],
+      "upgrade_candidates": [
+        "Electric Smoke: anti-deployable damage",
+        "Cover Me!: smoke healing and threat pings",
+        "ECM Payload: stronger anti-deployable artillery",
+        "Medal of Honor: revive and rescue movement"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.bloodhound",
+      "name": "Bloodhound",
+      "class_hint": "Recon",
+      "abilities": "Eye of the Allfather: scan; Tracker: tracks and ravens; Allfather's Cloak: cloaking device",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/bloodhound"
+      ],
+      "upgrade_candidates": [
+        "Hidden Sight: tactical refresh and hidden scan effects",
+        "Bird's Eye: ravens track separate squads",
+        "Hunter's Agility: faster scan and recharge",
+        "True Predator: cloak recovers after firing"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.catalyst",
+      "name": "Catalyst",
+      "class_hint": "Controller",
+      "abilities": "Piercing Spikes: ferrofluid spikes; Barricade: reinforce doors; Dark Veil: permeable vision-obscuring wall that slows enemies; bullets can pass through",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/catalyst",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes",
+        "https://apex.source.gs/legends/catalyst/"
+      ],
+      "upgrade_candidates": [
+        "Ferro-Door: rebuild doors and more reinforcements",
+        "Resilient Veil: longer wall and shorter recharge",
+        "Ferro-Frenzy: extra smaller faster-damaging spikes",
+        "Hidden Spikes: concealed dormant spikes"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.caustic",
+      "name": "Caustic",
+      "class_hint": "Controller",
+      "abilities": "Nox Gas Trap: gas canisters; Nox Vision: vision in own gas; Field Research: research points from poisoning and looting; Nox Gas Grenade: gas cloud",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/caustic"
+      ],
+      "upgrade_candidates": [
+        "Extra Traps: more gas traps",
+        "Breathe It In: health regen in gas",
+        "Particle Diffuser: wider gas grenade",
+        "Gas Fighter: faster trap recharge in gas"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.conduit",
+      "name": "Conduit",
+      "class_hint": "Support",
+      "abilities": "Radiant Transfer: temporary shield regen; Savior's Speed: sprint toward distant allies; Energy Barricade: shield-jamming devices",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/conduit",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes",
+        "https://apex.source.gs/legends/conduit/"
+      ],
+      "upgrade_candidates": [
+        "Concurrency: repeat ultimate within window",
+        "Jammed Up: larger jammer area and HUD disruption",
+        "Instant Barrier: partial instant temporary shield",
+        "Enduring Barrier: regen persists under damage"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.crypto",
+      "name": "Crypto",
+      "class_hint": "Recon",
+      "abilities": "Surveillance Drone: battery-limited aerial scan, marking and interaction; Neurolink: share detections; Drone EMP: shield disruption and slow",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/crypto",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes"
+      ],
+      "upgrade_candidates": [
+        "Network Expansion: scan/EMP radius",
+        "Got Eyes On You: longer marks",
+        "Power Coupling: ultimate charge from scans",
+        "Charged Up: longer drone battery"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.fuse",
+      "name": "Fuse",
+      "class_hint": "Assault",
+      "abilities": "Knuckle Cluster: repeated explosions and explosive jump; Grenadier: grenade handling; The Motherlode: explosive area attack",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/fuse",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes"
+      ],
+      "upgrade_candidates": [
+        "Pyro Techniques: larger persistent flames",
+        "Reignition: explosive damage charges ultimate",
+        "Big Bang: wider cluster explosions",
+        "Sticky Bomb: sticking projectile and recharge on hits"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.gibraltar",
+      "name": "Gibraltar",
+      "class_hint": "Support",
+      "abilities": "Dome of Protection: projectile barrier; Gun Shield: ADS shield; Momentum Boost: sustained sprint boost; Defensive Bombardment: mortar strike",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/gibraltar",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/aftershock-event"
+      ],
+      "upgrade_candidates": [
+        "Thunder Dome: electrified entry",
+        "Healing Dome: longer dome and boosted small heals",
+        "Triple Bombardment: split ultimate charges",
+        "Fast Shotties: shotgun mobility and reload on knock"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.horizon",
+      "name": "Horizon",
+      "class_hint": "Skirmisher",
+      "abilities": "Gravity Lift: vertical lift; Spacewalk: air control and soft landing; Black Hole: pulling device",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/horizon"
+      ],
+      "upgrade_candidates": [
+        "Gravity Boots: faster descent",
+        "NEWT Scoot: slower fall after lift",
+        "Conservation of Energy: shields on soft landing",
+        "Knock Expert: extra charge on knock"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.lifeline",
+      "name": "Lifeline",
+      "class_hint": "Support",
+      "abilities": "D.O.C. Heal Drone: healing; Combat Medic/Glide: drone revive and glide; D.O.C. Halo: bullet-blocking halo with faster healing",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/lifeline",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes"
+      ],
+      "upgrade_candidates": [
+        "Improved Flight: improved glide",
+        "Enhanced Radio: longer drone assignment range",
+        "Ultimate Cooldown: shorter Halo recharge",
+        "Revive Shield: drone revive shield"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.loba",
+      "name": "Loba",
+      "class_hint": "Support",
+      "abilities": "Burglar's Best Friend: teleport bracelet; Eye for Quality: loot detection; Black Market Boutique: remote loot",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/loba"
+      ],
+      "upgrade_candidates": [
+        "Wolf's Claws: speed and weapon draw after teleport",
+        "Shopping Spree: extra market item",
+        "Escape Artist: shield regen after teleport",
+        "Brand New Bag: squad purple backpacks"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.mad-maggie",
+      "name": "Mad Maggie",
+      "class_hint": "Assault",
+      "abilities": "Riot Drill: burns through obstacle; Warlord's Ire: damaged enemy highlights and shotgun movement; Wrecking Ball: speed pads and explosion",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/mad-maggie"
+      ],
+      "upgrade_candidates": [
+        "Gunrunning: SMG/pistol movement",
+        "Fire Ball: magma patches and fire resistance",
+        "Drillslinger: extra shorter drill",
+        "Big Drill: wider deeper drill"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.mirage",
+      "name": "Mirage",
+      "class_hint": "Support",
+      "abilities": "Psyche Out: decoy; Now You See Me: revive/respawn cloak; Life of the Party: multiple decoys",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/mirage"
+      ],
+      "upgrade_candidates": [
+        "Renaissance Man: class interactions",
+        "Boozle-Eye: scan bamboozled enemy",
+        "Me Two: extra decoy",
+        "Bamboozle Bonus: reset tactical on bamboozle"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.newcastle",
+      "name": "Newcastle",
+      "class_hint": "Support",
+      "abilities": "Mobile Shield: movable shield drone; Retrieve the Wounded: drag revive; Castle Wall: fortified wall",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/newcastle"
+      ],
+      "upgrade_candidates": [
+        "Stronghold: stronger longer-electrified wall",
+        "Ready To Rumble: reload and regen on revive",
+        "Ultimate Savior: shield regen near landing",
+        "Defensive Line: shield knockback"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.octane",
+      "name": "Octane",
+      "class_hint": "Skirmisher",
+      "abilities": "Stim: health-cost speed boost; Swift Mend: health regen; Launch Pad: airborne launch",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/octane"
+      ],
+      "upgrade_candidates": [
+        "Thick Skin: less Stim damage",
+        "Squad Rush: pad users get Stim",
+        "Daredevil: longer Stim Surge at low HP",
+        "Triple Jump: extra airborne jump"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.pathfinder",
+      "name": "Pathfinder",
+      "class_hint": "Skirmisher",
+      "abilities": "Grappling Hook: tether traversal; Insider Knowledge: scan-related utility; patch dependent; Zipline Gun: creates traversable zipline",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/pathfinder"
+      ],
+      "upgrade_candidates": [
+        "Field Research: Recon perks",
+        "Ringmaster: Controller perks",
+        "Landing Gear: air control and soft landing",
+        "Feeling Zippy: extra zipline charge and speed"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.rampart",
+      "name": "Rampart",
+      "class_hint": "Controller",
+      "abilities": "Amped Cover: physical wall with directional projectile barrier; Battle Modder: LMG handling; Sheila: minigun/turret",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/rampart"
+      ],
+      "upgrade_candidates": [
+        "Combat Reserve: assault bins/ammo/grenade benefits",
+        "Locked and Loaded: reload and ammo behind intact cover",
+        "Ramped Up: faster Sheila handling",
+        "Rebuild Module: cover regenerates"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.revenant",
+      "name": "Revenant",
+      "class_hint": "class conflicting across sources",
+      "abilities": "Shadow Pounce: charged leap; Assassin's Instinct: low-health highlights and climbing; Forged Shadows: damage-absorbing shroud",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/revenant",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes"
+      ],
+      "upgrade_candidates": [
+        "Ever Lasting: ultimate extension on knock",
+        "Try To Hide: longer low-health marks",
+        "Silence: pulse on leap landing",
+        "No Escape: tactical refresh on passive mark"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.seer",
+      "name": "Seer",
+      "class_hint": "Recon",
+      "abilities": "Focus of Attention: revealing/silencing pulse; Heart Seeker: heartbeat detection; Exhibit: movement/firing detections",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/seer"
+      ],
+      "upgrade_candidates": [
+        "Lasting Beats: marks persist outside Exhibit",
+        "Energizing Focus: shields on tactical hit",
+        "Home Base: faster tactical inside Exhibit",
+        "Split Focus: extra tactical charge"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.sparrow",
+      "name": "Sparrow",
+      "class_hint": "Recon",
+      "abilities": "Tracker Dart: detection and beacon interaction; Double Jump: aerial/climbing movement; Stinger Bolt: damaging slowing shock pulses",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/sparrow"
+      ],
+      "upgrade_candidates": [
+        "Hunt Target: speed toward marked target",
+        "Extra Traps: extra dart and deployed trap",
+        "Life Siphon: health/shields on ultimate damage",
+        "Alternate Mode: more smaller ultimate charges"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.valkyrie",
+      "name": "Valkyrie",
+      "class_hint": "Recon",
+      "abilities": "Missile Swarm: mini rockets; VTOL Jets: jetpack; Skyward Dive: squad aerial redeploy",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/valkyrie"
+      ],
+      "upgrade_candidates": [
+        "Eyes in the Sky: enhanced aerial scans",
+        "Full Coverage: more missiles",
+        "Supersonic: faster launch",
+        "Aerial Expert: jetpack handling"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.vantage",
+      "name": "Vantage",
+      "class_hint": "Recon",
+      "abilities": "Echo Relocation: jump toward companion; Spotter's Lens: enemy information; Sniper's Mark: custom marking sniper",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/vantage"
+      ],
+      "upgrade_candidates": [
+        "Controlling My Prey: Controller perks",
+        "Improved Mark: enhanced target information",
+        "Herd Tracking: squad marking",
+        "Sniper Cover: gun shield"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.wattson",
+      "name": "Wattson",
+      "class_hint": "Controller",
+      "abilities": "Perimeter Security: connected electrical fence nodes damage/slow crossing enemies, NOT bullet or sight blockers; Spark of Genius: shield regen and accelerants; Interception Pylon: intercepts ordnance and restores shields",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/wattson",
+        "https://apex.source.gs/legends/wattson/"
+      ],
+      "upgrade_candidates": [
+        "Help is Here: Support perks",
+        "Ultimate Conductor: damage/knocks charge ultimate",
+        "Energized Healer: double small-med restoration",
+        "Power Pylon: increased pylon durability, shield restoration rate and capacity"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    },
+    {
+      "id": "perception.legend.wraith",
+      "name": "Wraith",
+      "class_hint": "Skirmisher",
+      "abilities": "Into the Void: temporary phase travel; Voices from the Void: danger warnings; Dimensional Rift: two-ended portal",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://www.fyba.app/apex/wraith",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/aftershock-event"
+      ],
+      "upgrade_candidates": [
+        "Sixth Sense: nearby squad warning",
+        "Phase Dome: phase area during portal cast",
+        "Fast Phase: quicker tactical",
+        "Void Jumper/Phase Jumper: extended phase with double jump"
+      ],
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+    }
+  ],
+  "weapons": [
+    {
+      "id": "perception.weapon.0",
+      "category": "Assault rifle",
+      "ammo": "HAVOC: energy; Hemlok: heavy; Nemesis: energy; R-301: light; Flatline: heavy",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.1",
+      "category": "SMG",
+      "ammo": "Alternator: light; CAR: light/heavy compatible; Prowler: heavy; R-99: light; Volt: energy",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.2",
+      "category": "LMG",
+      "ammo": "Devotion: energy; L-STAR: energy; Spitfire: light; Rampage: heavy",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.3",
+      "category": "Marksman",
+      "ammo": "30-30 Repeater: heavy base, Cipher crate stockpile; Bocek: arrows; G7 Scout: light; Triple Take: energy",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.4",
+      "category": "Sniper",
+      "ammo": "Charge Rifle: sniper; Kraber: sniper base, crate stockpile; Longbow: sniper; Sentinel: sniper",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.5",
+      "category": "Shotgun",
+      "ammo": "EVA-8: shells; Mastiff: shells; Mozambique: shells; Peacekeeper: shells",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.6",
+      "category": "Pistol",
+      "ammo": "P2020: light; RE-45 Burst: energy; Wingman: heavy in Cipher",
+      "sources": [
+        "https://apex.source.gs/weapons/",
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.weapon.akimbo",
+      "category": "Dual-wield variants",
+      "ammo": "Akimbo Mozambique: shotgun base, crate reserve in Cipher; Akimbo P2020: light; Akimbo Wingman: heavy in Cipher",
+      "sources": [
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://apex-legends.ttkdb.com/en"
+      ]
+    }
+  ],
+  "core": [
+    {
+      "id": "perception.core.world",
+      "text": "Hardlight is destructible window mesh in structures, transparent but blocks shots and movement while intact. Controller legends can reinforce/rebuild it; Wattson fence or pylon can interact with actual mesh, but fences themselves do not block bullets or sight. Zipline use is not zipline creation; Pathfinder has Zipline Gun. Existing map ziplines can be used by any legend. Distinguish Rampart wall, Gibraltar dome, Newcastle shield/wall, Catalyst veil (vision obstruction), Conduit jammers, and Wattson nodes.",
+      "sources": [
+        "https://www.ea.com/games/apex-legends/apex-legends/news/breach-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/aftershock-event",
+        "https://help.ea.com/en/articles/apex-legends/abilities/"
+      ]
+    },
+    {
+      "id": "perception.core.hud",
+      "text": "Crack, knock, elimination and squad elimination are distinct. A deathbox interaction does not mean the player died. Revive prompt, start, progress, cancellation, completion and respawn are distinct. Kill feed may persist; avoid double-counting. A weapon switch or holster alone does not imply panic. Unknown HUD is not zero. Enemy identity requires readable explicit evidence, not skin guessing. Radial UI: ping wheel has squad callouts (enemy, loot, location, intention); emote/quip wheel has gestures, voice lines or holosprays; health wheel has recovery items; ordnance wheel has grenades. Identify by readable contents, not circle shape. Opening/highlighting a menu does not prove selection, communication, item use or emote execution.",
+      "sources": [
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://help.ea.com/en/articles/apex-legends/how-to-play/",
+        "https://help.ea.com/en/articles/apex-legends/pc-and-controller-settings/",
+        "https://help.ea.com/hu/articles/apex-legends/how-to-customize-legends-and-weapons/",
+        "https://www.ea.com/es/games/apex-legends/apex-legends/news/upheaval-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.core.equipment",
+      "text": "Syringe/medkit restore health; cell/battery restore shield; Phoenix Kit restores both. Shield core swap differs from healing. Frag, thermite and arc star are throwable ordnance. Ultimate Accelerant charges ultimate. Backpack, helmet, shield core, knockdown shield, optics, magazines, stocks, barrels, laser sights and hop-ups are different gear. An interaction prompt or inventory item does not establish use.",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+        "https://help.ea.com/en/articles/apex-legends/how-to-play/"
+      ]
+    },
+    {
+      "id": "perception.core.movement",
+      "text": "Distinguish running with weapons holstered, sliding, climbing, jumping, aiming, firing and reloading. A zipline is a traversal object; boarding and leaving it differ from placing a new one. A jump pad, gravity lift, portal, grapple, redeploy balloon and zip rail are distinct movement mechanisms. Ring consoles indicate future ring information; survey beacons indicate enemy information depending on mode and perks.",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://help.ea.com/en/articles/apex-legends/game-modes/"
+      ]
+    },
+    {
+      "id": "perception.core.patch",
+      "text": "Cipher Season 31 began Nov 3 2026. Energy weapons carry regenerating reserves since Marked; no loose energy ammo. Cipher Wingman uses heavy ammo; Hemlok Burst returns; Akimbo Mozambique is a crate variant, Akimbo P2020 and Wingman also exist. Weapon class/ammo and loot availability are not the same. Stronghold is also the name of an airdropped structure, not necessarily a player-held room. EVO levels 2 and 3 unlock upgrade choices; shield color alone cannot identify the selected upgrade.",
+      "sources": [
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes",
+        "https://apexlegends.wiki.gg/wiki/Legend_Upgrade"
+      ]
+    },
+    {
+      "id": "perception.core.map",
+      "text": "Battle Royale map names include Kings Canyon, World’s Edge, Olympus, Storm Point, Broken Moon and E-District. Map identity and current POI must be visible or explicitly supplied, not inferred from general terrain.",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/game-modes/",
+        "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes"
+      ]
+    },
+    {
+      "id": "perception.core.classes",
+      "text": "Class abilities are not individual upgrade selections. Controllers have ring-console access and ring overcharge; recon scans survey beacons; support has revive/heal benefits; assault has ammo and weapon-handling benefits; skirmishers have movement-related benefits. Details vary by patch, mode and upgrades. An upgrade prompt does not establish an active upgrade. Caustic may acquire additional upgrades through research.",
+      "sources": [
+        "https://help.ea.com/en/articles/apex-legends/abilities/",
+        "https://apexlegends.wiki.gg/wiki/Legend_upgrade"
+      ]
+    }
+  ]
+}

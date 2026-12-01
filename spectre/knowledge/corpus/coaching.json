@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "coach.upgrade.alter.v1",
+    "category": "coaching_legend",
+    "title": "Alter preferred upgrades",
+    "entities": [
+      "Alter"
+    ],
+    "aliases": [
+      "Eye to Another World (Recon)",
+      "Void Breacher"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Eye to Another World (Recon); Void Breacher. Enemy locations matter more than advance ring knowledge for this style. Prefer faster portal use to longer scans; brief scans suffice for experienced players. The fifth candidate (Multidimensional) was rejected by the author as unavailable; do not assume tier or availability. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.ash.v1",
+    "category": "coaching_legend",
+    "title": "Ash preferred upgrades",
+    "entities": [
+      "Ash"
+    ],
+    "aliases": [
+      "Ultimate Cooldown",
+      "Twin Snares"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Ultimate Cooldown; Twin Snares. Default portal reach is sufficient for the author; more frequent disengagement matters in higher ranks. Twin Snares lets the player contest enemies at different angles; usual preference, not mandatory. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.axle.v1",
+    "category": "coaching_legend",
+    "title": "Axle preferred upgrades",
+    "entities": [
+      "Axle"
+    ],
+    "aliases": [
+      "Long Haul",
+      "Super Slider"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Long Haul; Super Slider. Prioritize longer boosted movement and gate uptime over drawing ammo from reserves or ultimate recharge. Weapon switching/reloading can compensate for magazine limits when a safe opening exists. The author treats the ultimate mainly as distraction and can sometimes destroy it before fighting Axle. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.ballistic.v1",
+    "category": "coaching_legend",
+    "title": "Ballistic preferred upgrades",
+    "entities": [
+      "Ballistic"
+    ],
+    "aliases": [
+      "Extra Bullet",
+      "Killing Time"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Extra Bullet; Killing Time. Favor repeated tactical disruption and enemy hesitation. Author associates Killing Time with overheat/stun/damage pressure; verify the actual effect in the recorded build before asserting it (worksheet description conflicts). If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.bangalore.v1",
+    "category": "coaching_legend",
+    "title": "Bangalore preferred upgrades",
+    "entities": [
+      "Bangalore"
+    ],
+    "aliases": [
+      "Cover Me!",
+      "ECM Payload"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Cover Me!; ECM Payload. Free healing in smoke is highly valued. Prefer stronger disruptive ultimate utility over extra mobility because the author considers Double Time sufficient. Verify whether the effect is anti-deployable or stun in the current build. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.bloodhound.v1",
+    "category": "coaching_legend",
+    "title": "Bloodhound preferred upgrades",
+    "entities": [
+      "Bloodhound"
+    ],
+    "aliases": [
+      "Hidden Sight",
+      "Hunter’s Agility"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Hidden Sight; Hunter’s Agility. Tentative preference: fast combat information and tactical responsiveness over raven-based scouting for fast aggressive play; not a Bloodhound specialist. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.catalyst.v1",
+    "category": "coaching_legend",
+    "title": "Catalyst preferred upgrades",
+    "entities": [
+      "Catalyst"
+    ],
+    "aliases": [
+      "Ferro-Door",
+      "Hidden Spikes"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Ferro-Door; Hidden Spikes. Rebuild doors for territory control; conceal spikes to surprise pushes. Default trap count and extra trap tradeoff were not established by the author. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.caustic.v1",
+    "category": "coaching_legend",
+    "title": "Caustic preferred upgrades",
+    "entities": [
+      "Caustic"
+    ],
+    "aliases": [
+      "Breathe It In",
+      "Gas Fighter"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Breathe It In; Gas Fighter. If acquisition order matters, choose health regeneration in gas first, then faster tactical recharge in gas. Author believes all upgrades are obtainable; verify build-specific progression. Prefers sustain and tactical uptime over enlarged ultimate, especially in the author’s Wattson matchups. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.conduit.v1",
+    "category": "coaching_legend",
+    "title": "Conduit preferred upgrades",
+    "entities": [
+      "Conduit"
+    ],
+    "aliases": [
+      "Jammed Up",
+      "Instant Barrier"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Jammed Up; Instant Barrier. Larger jammer area can disrupt and panic opponents; immediate shielding fits fast engagements. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.crypto.v1",
+    "category": "coaching_legend",
+    "title": "Crypto preferred upgrades",
+    "entities": [
+      "Crypto"
+    ],
+    "aliases": [
+      "Network Expansion",
+      "Power Coupling"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Network Expansion; Power Coupling. Prefer wider EMP coverage and ult recharge through drone actions. Author considers default drone duration sufficient and dislikes camera-heavy gameplay. Do not universalize that dislike or assert Crypto is unviable. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.fuse.v1",
+    "category": "coaching_legend",
+    "title": "Fuse preferred upgrades",
+    "entities": [
+      "Fuse"
+    ],
+    "aliases": [
+      "Reignition",
+      "Sticky Bomb"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Reignition; Sticky Bomb. Favor explosive damage accelerating ult availability and tactical sticking to opponents. Aim to sustain pressure and annoyance; exact recharge times are not guaranteed. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.gibraltar.v1",
+    "category": "coaching_legend",
+    "title": "Gibraltar preferred upgrades",
+    "entities": [
+      "Gibraltar"
+    ],
+    "aliases": [
+      "Thunder Dome",
+      "Triple Bombardment"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Thunder Dome; Triple Bombardment. Favorite support legend. First-entry disruption can make enemies hesitate; multiple ultimate charges cover more directions than a single large area. Effects depend on build. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.horizon.v1",
+    "category": "coaching_legend",
+    "title": "Horizon preferred upgrades",
+    "entities": [
+      "Horizon"
+    ],
+    "aliases": [
+      "NEWT Scoot",
+      "Knock Expert"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: NEWT Scoot; Knock Expert. Favorite movement legend. Prefer aerial escape flexibility and ability uptime earned through knocks. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.lifeline.v1",
+    "category": "coaching_legend",
+    "title": "Lifeline preferred upgrades",
+    "entities": [
+      "Lifeline"
+    ],
+    "aliases": [
+      "Enhanced Radio",
+      "Revive Shield"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Enhanced Radio; Revive Shield. Support allies at greater range and protect revives instead of prioritizing personal glide. Revive shield is difficult for the author to face. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.loba.v1",
+    "category": "coaching_legend",
+    "title": "Loba preferred upgrades",
+    "entities": [
+      "Loba"
+    ],
+    "aliases": [
+      "Wolf’s Claws",
+      "Escape Artist"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Wolf’s Claws; Escape Artist. Prefer mobility and shield regeneration after teleport. Extra loot is low priority for experienced aggressive players. This is a solo-oriented choice, not a universal support recommendation. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.mad_maggie.v1",
+    "category": "coaching_legend",
+    "title": "Mad Maggie preferred upgrades",
+    "entities": [
+      "Mad Maggie"
+    ],
+    "aliases": [
+      "Fire Ball",
+      "Big Drill"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Fire Ball; Big Drill. Prefer fire pressure and a larger drill; Drillslinger may be useful if the player manages cadence. Author is not a Maggie main; choice is conditional. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.mirage.v1",
+    "category": "coaching_legend",
+    "title": "Mirage preferred upgrades",
+    "entities": [
+      "Mirage"
+    ],
+    "aliases": [
+      "Renaissance Man",
+      "Bamboozle Bonus"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Renaissance Man; Bamboozle Bonus. Favor team utility via consoles/beacons and tactical refresh from successful bamboozles. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.newcastle.v1",
+    "category": "coaching_legend",
+    "title": "Newcastle preferred upgrades",
+    "entities": [
+      "Newcastle"
+    ],
+    "aliases": [
+      "Stronghold",
+      "Defensive Line"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Stronghold; Defensive Line. Prefer tougher wall for cover in exposed terrain and shield repulsion to disrupt enemy pushes. Useful for team reset. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.octane.v1",
+    "category": "coaching_legend",
+    "title": "Octane preferred upgrades",
+    "entities": [
+      "Octane"
+    ],
+    "aliases": [
+      "Squad Rush",
+      "Daredevil"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Squad Rush; Daredevil. Team stim utility from pads and personal mobility at low health; author considers two pad jumps sufficient. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.pathfinder.v1",
+    "category": "coaching_legend",
+    "title": "Pathfinder preferred upgrades",
+    "entities": [
+      "Pathfinder"
+    ],
+    "aliases": [
+      "Field Research",
+      "Feeling Zippy"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Field Research; Feeling Zippy. Prefer enemy intelligence and additional zipline availability for repositioning. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.rampart.v1",
+    "category": "coaching_legend",
+    "title": "Rampart preferred upgrades",
+    "entities": [
+      "Rampart"
+    ],
+    "aliases": [
+      "Locked and Loaded",
+      "Ramped Up"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Locked and Loaded; Ramped Up. Prefer ammo/reload benefits behind cover and faster Sheila handling to maintain movement tempo. Exact ammo behavior is patch-dependent. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.revenant.v1",
+    "category": "coaching_legend",
+    "title": "Revenant preferred upgrades",
+    "entities": [
+      "Revenant"
+    ],
+    "aliases": [
+      "Everlasting",
+      "Silence"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Everlasting; Silence. Prefer ult extension on knock and sustain in fights, plus tactical silence to limit escapes by mobile enemies. Verify exact shield restoration mechanics. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.seer.v1",
+    "category": "coaching_legend",
+    "title": "Seer preferred upgrades",
+    "entities": [
+      "Seer"
+    ],
+    "aliases": [
+      "Energizing Focus",
+      "Split Focus"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Energizing Focus; Split Focus. Prefer shield regeneration on tactical hit and additional tactical charge for disruption. Author personally dislikes fighting Seer; not a universal ban. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.sparrow.v1",
+    "category": "coaching_legend",
+    "title": "Sparrow preferred upgrades",
+    "entities": [
+      "Sparrow"
+    ],
+    "aliases": [
+      "Extra Traps",
+      "Alternate Mode"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Extra Traps; Alternate Mode. Prefer additional traps and multiple ult activations for flexible pressure. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.valkyrie.v1",
+    "category": "coaching_legend",
+    "title": "Valkyrie preferred upgrades",
+    "entities": [
+      "Valkyrie"
+    ],
+    "aliases": [
+      "Full Coverage",
+      "Supersonic"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Full Coverage; Supersonic. Prefer larger missile pattern and faster escape/repositioning via ultimate launch. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.vantage.v1",
+    "category": "coaching_legend",
+    "title": "Vantage preferred upgrades",
+    "entities": [
+      "Vantage"
+    ],
+    "aliases": [
+      "Controlling My Prey",
+      "Herd Tracking"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Controlling My Prey; Herd Tracking. Prefer ring console access and squad-wide target information. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.wattson.v1",
+    "category": "coaching_legend",
+    "title": "Wattson preferred upgrades",
+    "entities": [
+      "Wattson"
+    ],
+    "aliases": [
+      "Help is Here",
+      "Energized Healer"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Help is Here; Energized Healer. Author main (self-reported 17k+ kills): prioritize Support utility and stronger cells/syringes for repeated small heals while fighting. Do not assume perks selected or active unless observed. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.upgrade.wraith.v1",
+    "category": "coaching_legend",
+    "title": "Wraith preferred upgrades",
+    "entities": [
+      "Wraith"
+    ],
+    "aliases": [
+      "Phase Dome",
+      "Void Jumper"
+    ],
+    "text": "Author’s cipher-2026-11 preference, not a verified current mechanic or tier assignment: Phase Dome; Void Jumper. Author main (self-reported 17k kills): basic warnings suffice with experience; prefer phase protection and double-jump mobility. If the upgrade is unavailable or footage predates it, abstain from specific selection advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.role.entry.v1",
+    "category": "coaching_roles",
+    "title": "Aggressive entry fragger",
+    "entities": [
+      "Alter",
+      "Wraith",
+      "entry fragger"
+    ],
+    "aliases": [
+      "first entry",
+      "aggressive",
+      "phase",
+      "engage"
+    ],
+    "text": "Prefer Alter or Wraith for damage initiation followed by rapid phase/portal disengagement; other Skirmishers can work. Entry means make an opening and return safely, not force a solo fight. Experienced players may entry with Wattson.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.role.second.v1",
+    "category": "coaching_roles",
+    "title": "Second entry and flexible roles",
+    "entities": [
+      "second entry",
+      "IGL",
+      "flex"
+    ],
+    "aliases": [
+      "trade",
+      "leadership",
+      "teammate"
+    ],
+    "text": "Any proficient legend can follow an entry and trade damage. Choose according to other player preferences. Legend class does not dictate combat role; IGL is a mindset/decision skill, not a legend pick.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.role.anchor.v1",
+    "category": "coaching_roles",
+    "title": "Defensive anchor",
+    "entities": [
+      "Gibraltar",
+      "Newcastle",
+      "Lifeline",
+      "Bangalore",
+      "anchor"
+    ],
+    "aliases": [
+      "defend",
+      "cover",
+      "reset"
+    ],
+    "text": "Prefer Gibraltar, Newcastle, Lifeline or Bangalore for protective/reset utility. For immediate cover in open ground, favor Gibraltar/Newcastle; Lifeline is less favored for that specific function.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.role.solo.v1",
+    "category": "coaching_roles",
+    "title": "Solo queue and beginner",
+    "entities": [
+      "Alter",
+      "Wraith",
+      "Pathfinder",
+      "Wattson",
+      "Crypto",
+      "solo queue"
+    ],
+    "aliases": [
+      "beginner",
+      "solo",
+      "independent"
+    ],
+    "text": "Solo queue: choose proficiency first; Alter, Wraith and Pathfinder are preferred independent mobility options. For true solo, skirmishers are natural candidates, but experienced Wattson play is viable. Beginners should participate in fights; camera-dependent play is not the author’s preference. No blanket legend prohibition.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.role.range_movement.v1",
+    "category": "coaching_roles",
+    "title": "Range and movement roles",
+    "entities": [
+      "Vantage",
+      "Valkyrie",
+      "Sparrow",
+      "movement"
+    ],
+    "aliases": [
+      "poke",
+      "mantle jump",
+      "superglide"
+    ],
+    "text": "Vantage is the author’s choice for long-range poke, despite preferring close fights. Learn mechanical movement such as mantle jumps and superglides instead of relying solely on abilities; Valkyrie or Sparrow can provide ability-assisted mobility. Adapt technique to actual player skill.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.role.trio.v1",
+    "category": "coaching_roles",
+    "title": "Ranked trio coverage",
+    "entities": [
+      "Wattson",
+      "Catalyst",
+      "Gibraltar",
+      "Newcastle",
+      "Wraith",
+      "Alter",
+      "Ash",
+      "Pathfinder"
+    ],
+    "aliases": [
+      "ranked trio",
+      "composition",
+      "endgame"
+    ],
+    "text": "Preferred trio Wattson + Gibraltar + Wraith. Slot 1 control/fortification: Wattson or Catalyst. Slot 2 instant protection: Gibraltar or Newcastle. Slot 3 escape: Wraith, Alter or Ash. Alter/Pathfinder can offer information with applicable recon upgrades. Favor complementary functions over fixed class labels.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.loadout.ar_car.v1",
+    "category": "coaching_loadout",
+    "title": "Preferred AR + CAR loadout",
+    "entities": [
+      "Hemlok",
+      "Nemesis",
+      "Flatline",
+      "R-301",
+      "CAR",
+      "2x Bruiser",
+      "1x HCOG"
+    ],
+    "aliases": [
+      "C.A.R.",
+      "loadout",
+      "primary secondary"
+    ],
+    "text": "Author’s ideal current-season pairs: Hemlok/CAR, Nemesis/CAR, Flatline/CAR or R-301/CAR. Use 2x Bruiser on the AR and 1x HCOG on CAR. Apply opening damage at range then close for SMG execution. CAR ammo flexibility can reduce duplicate stacks with compatible AR ammo; verify compatibility in the match build.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.weapon.smg.v1",
+    "category": "coaching_loadout",
+    "title": "Close-range SMG preference",
+    "entities": [
+      "CAR",
+      "R-99",
+      "SMG",
+      "shotgun"
+    ],
+    "aliases": [
+      "C.A.R.",
+      "one clip",
+      "close range"
+    ],
+    "text": "Author considers CAR and R-99 excellent one-clip weapons; CAR preferred over R-99 mainly for ammo flexibility. In this season the author expects CAR to beat most shotguns in direct close-range engagements. Shotguns remain A-tier; do not generalize a win to every cover or range situation.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.weapon.mozambique.v1",
+    "category": "coaching_loadout",
+    "title": "Akimbo Mozambique preference",
+    "entities": [
+      "Akimbo Mozambique",
+      "Mozambique"
+    ],
+    "aliases": [
+      "care package",
+      "shotgun"
+    ],
+    "text": "Author ranks Akimbo Mozambique S-tier because of the reported current care-package strength. Verify care-package availability and balance before giving a current fact; ranking should be revisited after a patch.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.weapon.wingman.v1",
+    "category": "coaching_loadout",
+    "title": "Wingman aim-dependent tier",
+    "entities": [
+      "Wingman"
+    ],
+    "aliases": [
+      "pistol",
+      "aim",
+      "precision"
+    ],
+    "text": "Author ranks Wingman C for personal aiming style, up to A for excellent aim, not S. Adapt recommendation to player’s measured precision rather than assuming the author’s aim.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "coach.weapon.ar_lmg.v1",
+    "category": "coaching_loadout",
+    "title": "Ranged opening and mobility",
+    "entities": [
+      "assault rifle",
+      "LMG",
+      "2x Bruiser"
+    ],
+    "aliases": [
+      "R-301",
+      "Flatline",
+      "Hemlok",
+      "Nemesis",
+      "Spitfire",
+      "optic"
+    ],
+    "text": "Assault rifles are preferred to apply opening damage at range; the author tracks better with 2x Bruiser than 3x even at long distances. LMGs are generally discouraged for movement-heavy play due to handling/mobility preferences; not an assertion they are ineffective for everyone.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.inventory.grenades.v1",
+    "category": "coaching_inventory",
+    "title": "Grenade-heavy backpack",
+    "entities": [
+      "grenade",
+      "frag",
+      "thermite",
+      "Arc Star",
+      "inventory"
+    ],
+    "aliases": [
+      "vertical nade",
+      "backpack",
+      "ordnance"
+    ],
+    "text": "Aim for roughly half of backpack slots as grenades when resources allow. Author ranks frag first, thermite second, Arc Star third. Learn vertical frag timing and trajectory; use grenades to apply pressure without unnecessary direct exposure. Adapt to capacity, grenade access, zone and ammunition/medical needs.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.inventory.ammo.v1",
+    "category": "coaching_inventory",
+    "title": "Ammo and healing inventory",
+    "entities": [
+      "ammo",
+      "battery",
+      "cell",
+      "syringe",
+      "med kit",
+      "Phoenix Kit",
+      "backpack"
+    ],
+    "aliases": [
+      "inventory",
+      "purple bag",
+      "heals"
+    ],
+    "text": "Purple backpack target: four primary ammo stacks, one secondary stack (two max), with compatible ammo sharing when available. Prioritize batteries, cells and syringes. Author avoids Phoenix Kits and prefers med kits only with purple, optionally blue, not white. These are author preferences, not universal resource constraints; do not infer quantities from unseen inventory.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.push.v1",
+    "category": "coaching_tactics",
+    "title": "Crack, knock and push",
+    "entities": [
+      "enemy_knocked",
+      "shield break",
+      "push",
+      "enemy"
+    ],
+    "aliases": [
+      "crack",
+      "knock",
+      "entry",
+      "commit"
+    ],
+    "text": "If a shield-cracked enemy is known to be isolated, push to exploit it. Otherwise favor a confirmed knock as a trigger for an aggressive push. Check supporting enemies, team readiness, route, cover, resources and zone; a knock is not an automatic safe push, and a crack alone does not establish isolation.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.disengage.v1",
+    "category": "coaching_tactics",
+    "title": "Disengagement and fight duration",
+    "entities": [
+      "disengage",
+      "ring",
+      "ammo",
+      "healing",
+      "open ground"
+    ],
+    "aliases": [
+      "zone",
+      "retreat",
+      "long fight",
+      "reset"
+    ],
+    "text": "Disengage when ring is approaching and distance allows leaving, when ammo or meds are low, or when a fight has dragged on in open ground. Do not keep a prolonged exposed fight just to secure a kill. Preserve a viable fallback route.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.heal.v1",
+    "category": "coaching_tactics",
+    "title": "Heal in combat behind cover",
+    "entities": [
+      "health",
+      "shield",
+      "healing",
+      "cover",
+      "Wattson"
+    ],
+    "aliases": [
+      "low hp",
+      "cell",
+      "syringe",
+      "battery",
+      "heal",
+      "damage"
+    ],
+    "text": "Author favors repeated shoot/heal/shoot/heal cycles behind nearby usable cover, rather than always leaving the fight for a distant safe zone. Small heals can preserve tempo, especially with applicable Wattson healing upgrades. Check actual cover and timing; under immediate fire or without safe line-of-sight break, do not blindly heal.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.revive.v1",
+    "category": "coaching_tactics",
+    "title": "Revive, fences and bait",
+    "entities": [
+      "player_downed",
+      "revive",
+      "Wattson",
+      "fences"
+    ],
+    "aliases": [
+      "knocked teammate",
+      "fake res",
+      "enemy nearby",
+      "cover"
+    ],
+    "text": "Revive behind effective fences when they deter or slow enemy access and the team can cover. If an enemy is nearby, the author sometimes starts and cancels a revive to lure them into a favorable fight. A bait revive is deliberate and conditional, not a recommendation to ignore threats. Confirm proximity, protection and ability status before specific advice.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.zipline.v1",
+    "category": "coaching_tactics",
+    "title": "Zipline buildings and outnumbered combat",
+    "entities": [
+      "zipline",
+      "building",
+      "outnumbered",
+      "1v2",
+      "1v3"
+    ],
+    "aliases": [
+      "isolate",
+      "divide",
+      "cover",
+      "movement"
+    ],
+    "text": "Author favors zipline buildings for movement, repeated angle changes and fight isolation. Divide opponents into sequential manageable engagements, use stuns and utility to interrupt pursuit. Coordinated squads can overwhelm even experienced solo players; escape rather than assume a 1v3 is winnable. Do not infer a zipline building merely from indoor footage.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.reload.v1",
+    "category": "coaching_tactics",
+    "title": "Reload windows and cognitive disruption",
+    "entities": [
+      "reload",
+      "Wattson",
+      "fence",
+      "weapon switch"
+    ],
+    "aliases": [
+      "reloading",
+      "panic",
+      "distraction",
+      "close range"
+    ],
+    "text": "Author sometimes reloads during close-range combat while placing a Wattson fence between player and opponent, even without intended contact: new visual information may make an opponent hesitate. This is an advanced, risky technique; prioritize real cover, weapon switching or a confirmed disruption window. Do not assume a fence guarantees enemy panic.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.third_party.v1",
+    "category": "coaching_macro",
+    "title": "Third-party opportunity",
+    "entities": [
+      "third party",
+      "cover",
+      "zipline",
+      "fallback"
+    ],
+    "aliases": [
+      "thirdparty",
+      "multiple squads",
+      "intervene",
+      "retreat"
+    ],
+    "text": "Author favors most third parties if there is sufficient cover, room to fall back and usable angles; zipline buildings are especially preferred. Assess whether another team can pinch the approach, whether allies can support and whether the ring permits an exit.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.zone.v1",
+    "category": "coaching_macro",
+    "title": "Zone over fight",
+    "entities": [
+      "zone",
+      "ring",
+      "rotation"
+    ],
+    "aliases": [
+      "rotate",
+      "gatekeep",
+      "safe area",
+      "fight"
+    ],
+    "text": "Prioritize reaching zone over continued fighting. Author identifies zone as a major source of personal deaths (self-reported estimate, not measured). Do not take a tempting engagement if it compromises safe rotation or leaves no escape.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.reset.v1",
+    "category": "coaching_macro",
+    "title": "Post-fight reset order",
+    "entities": [
+      "armor swap",
+      "revive",
+      "heal",
+      "post fight"
+    ],
+    "aliases": [
+      "shield swap",
+      "reset",
+      "knocked teammate",
+      "fight ended"
+    ],
+    "text": "Author’s firm default after a fight: instant armor swap, then revive, then heal. This is the requested order when accessible and safe; if a threat is still active or the swap is unavailable, call that uncertainty rather than claim reset happened. Loot and reposition after immediate recovery; author did not specify reload ordering.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.endgame.v1",
+    "category": "coaching_macro",
+    "title": "Endgame territory control",
+    "entities": [
+      "endgame",
+      "Wattson",
+      "Newcastle",
+      "territory"
+    ],
+    "aliases": [
+      "final ring",
+      "fences",
+      "open ground",
+      "anchor"
+    ],
+    "text": "In final rings prioritize marking and controlling territory. Wattson is favored with existing cover; Newcastle supplies cover when the terrain lacks it. This reflects the complementary ranked trio doctrine. Do not assume final ring without evidence.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.mistakes.panic.v1",
+    "category": "coaching_tactics",
+    "title": "Panic and blind pushes",
+    "entities": [
+      "panic",
+      "blind push",
+      "Wattson",
+      "movement",
+      "fences"
+    ],
+    "aliases": [
+      "wall jump",
+      "stun",
+      "overextend",
+      "mistake"
+    ],
+    "text": "Common errors per author: panic when new utility or movement appears, predictable blind pushes, and solo pushing a prepared Wattson without checking fences. Train deliberate movement and target tracking under distraction. Fences and fatigue wall jumps can create hesitation, but the model must not infer an opponent’s mental state from frames.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.mistakes.coordination.v1",
+    "category": "coaching_tactics",
+    "title": "Coordinated squads and outcome bias",
+    "entities": [
+      "outnumbered",
+      "team coordination",
+      "decision",
+      "mistake"
+    ],
+    "aliases": [
+      "3 stack",
+      "solo",
+      "rank",
+      "outcome",
+      "overwhelmed"
+    ],
+    "text": "Author reports regularly recognizing mistakes during fights but struggling to recover, and recognizes coordinated three-stacks as difficult even at lower ranks when solo. Do not judge decision quality from outcome alone; assess the information, cover, resources, threats and fallback available at decision time. A successful risky play is not automatically correct; a loss to coordinated opponents is not automatically a mistake.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.style.default.v1",
+    "category": "coaching_style",
+    "title": "SPECTRE coaching doctrine",
+    "entities": [
+      "movement",
+      "aggression",
+      "control",
+      "playstyle"
+    ],
+    "aliases": [
+      "tempo",
+      "aim",
+      "coaching",
+      "skill"
+    ],
+    "text": "Movement-driven aggressive control: fast tempo, proactive damage, disengagement options, utility uptime, free sustain, enemy disruption and team support. Mechanical movement compensates for the author’s self-reported relative aim weakness. Teach these as a default style adapted to player skill; avoid insults and blanket claims. Author reports near-Master level, 51k total kills and 17k each on Wattson and Wraith; these are self-reported, not measured credentials.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  }
+]

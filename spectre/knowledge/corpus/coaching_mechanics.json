@@ -1,0 +1,261 @@
+[
+  {
+    "id": "coach.fight.holster_movement.v1",
+    "category": "coaching_tactics",
+    "title": "Holstering, slide jumping and dead slides",
+    "entities": [
+      "holster",
+      "slide jump",
+      "dead slide"
+    ],
+    "aliases": [
+      "melee",
+      "knife",
+      "weapon switch",
+      "unholster",
+      "sprint",
+      "movement speed"
+    ],
+    "text": "Author often holsters or changes weapon state around slide jumps to gain a small movement advantage. It is optional, not a guarantee of a successful slide: sufficient running momentum is needed (author uses roughly three running steps as a practical cue, not an exact universal threshold). With an enemy immediately in front, holstering without effective movement or a clear purpose may be a panic mistake or dead slide. Judge exposure, movement result, enemy distance and weapon readiness; do not equate a melee/holster observation with an attack or abandonment of pressure.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.advanced_movement.v1",
+    "category": "coaching_tactics",
+    "title": "Mechanical movement repertoire",
+    "entities": [
+      "slide jump",
+      "bunny hop",
+      "wall jump",
+      "fatigue wall bounce",
+      "mantle jump",
+      "superglide"
+    ],
+    "aliases": [
+      "movement",
+      "reposition",
+      "wall bounce",
+      "slide",
+      "mantle"
+    ],
+    "text": "Author regularly uses slide jumps, bunny hops, wall jumps, fatigue wall bounces, mantle jumps and superglides. Evaluate their actual contribution to movement and positioning, rather than demanding a technique from every player. A sampled clip may miss a short animation or fail to establish the exact technique; do not invent inputs, successful execution or intent. This supplements the earlier movement-disruption doctrine.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.reload_cancel.v1",
+    "category": "coaching_tactics",
+    "title": "Reload animation cancellation",
+    "entities": [
+      "reload",
+      "holster",
+      "magazine",
+      "ammo"
+    ],
+    "aliases": [
+      "reload cancel",
+      "animation cancel",
+      "ammo counter",
+      "weapon readiness",
+      "00"
+    ],
+    "text": "Author cancels remaining reload animation by holstering once the magazine counter shows that ammunition has been replenished instead of zero. This can reduce otherwise unused animation time; do not assume every interrupted reload succeeded. Require visible ammunition update or other evidence before calling reload complete; consider the time to draw the weapon again. Holstering during a reload is not automatically a mistake.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.grenade_cancel.v1",
+    "category": "coaching_tactics",
+    "title": "Cancel an obsolete grenade opportunity",
+    "entities": [
+      "grenade",
+      "holster",
+      "throwable"
+    ],
+    "aliases": [
+      "nade",
+      "grenade cancel",
+      "throw cancelled",
+      "grenade conservation"
+    ],
+    "text": "Author sometimes holsters a prepared grenade if the opportunity to throw it no longer offers benefit, conserving the grenade. A weapon-state change may be grenade cancellation rather than panic. Do not infer that a grenade was thrown, saved or consumed without visible supporting evidence.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.utility_space.v1",
+    "category": "coaching_tactics",
+    "title": "Utility creates separation and space",
+    "entities": [
+      "Wattson",
+      "Mad Maggie",
+      "Fuse",
+      "Wraith",
+      "utility"
+    ],
+    "aliases": [
+      "fence",
+      "pylon",
+      "drill",
+      "knuckle cluster",
+      "phase",
+      "space",
+      "separation",
+      "ability timing"
+    ],
+    "text": "Author uses utility to create space between self and enemies: Wattson fences, Mad Maggie drill, Fuse Knuckle Cluster or Wraith phase to reposition or escape. There is no fixed before-fight or after-knock timing rule. Evaluate whether the ability creates separation, relieves pressure or enables movement in the actual situation. Do not treat a fence as bullet-blocking cover or infer that utility guarantees safety. Do not assume the exact ability or its availability if not established.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.heal_interrupt.v1",
+    "category": "coaching_tactics",
+    "title": "Healing under pursuit and weapon draw timing",
+    "entities": [
+      "heal",
+      "battery",
+      "medkit",
+      "enemy approach"
+    ],
+    "aliases": [
+      "cancel heal",
+      "grapple",
+      "shield battery",
+      "heal completion",
+      "weapon draw",
+      "low health",
+      "cover"
+    ],
+    "text": "Author heals behind usable cover, not next to an immediate enemy. When an enemy reaches or can attack the player during a heal, author generally cancels even very near completion to draw a weapon and fight. If distance and approach time plausibly permit finishing the heal and drawing the weapon before the threat arrives, completing it can be a calculated risk. Account for nonzero weapon draw time, not only heal time remaining. Half-second and one-second examples are illustrative, never fixed thresholds. Do not infer approach timing, cover, heal completion or the player’s intent when evidence is inadequate.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.retreat_feasibility.v1",
+    "category": "coaching_tactics",
+    "title": "Retreat into cover versus full disengagement",
+    "entities": [
+      "retreat",
+      "disengage",
+      "Wattson",
+      "Wraith",
+      "Alter",
+      "Pathfinder",
+      "Octane",
+      "Loba"
+    ],
+    "aliases": [
+      "pursuit",
+      "escape",
+      "zipline building",
+      "fallback",
+      "high ground",
+      "mobility",
+      "Alter ultimate"
+    ],
+    "text": "Author distinguishes retreat into cover and continued combat from actually escaping a fight. Experienced opponents often pursue, so full disengagement is not assumed feasible. For Wattson favor a defensible fallback, surprise counterattack or zipline building when available; Wraith may phase to reposition and continue fighting; Alter with a previously placed usable ultimate may escape, and Pathfinder, Octane, Loba or exceptional movement can create escape opportunities. Assess confirmed abilities, routes, terrain, pursuit and confidence. The earlier zone/resource reasons to leave still apply only when a viable route exists. Neither remaining on high ground nor abandoning it is a universal rule; do not recommend an exposed retreat simply because HP is low.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.final_three.v1",
+    "category": "coaching_macro",
+    "title": "Final three squads risk reassessment",
+    "entities": [
+      "endgame",
+      "three squads",
+      "final squad",
+      "enemy positions"
+    ],
+    "aliases": [
+      "last team",
+      "two squads",
+      "final ring",
+      "high ground",
+      "defensible angle",
+      "aggression"
+    ],
+    "text": "Author prefers aggressive play earlier in the match. When three squads remain, deliberately reassess map, enemy positions and the most defensible attack route, taking particular care against the final opposing squad. Earlier aggression does not remove the need for safe angles; late-game caution does not mean refusing a favorable fight. Do not infer remaining squads, safe positions or off-screen enemies without evidence. Evaluate actual cover and exposure rather than automatically abandoning favorable terrain on low health.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.melee_finisher.v1",
+    "category": "coaching_tactics",
+    "title": "Close-range melee finisher instead of reload",
+    "entities": [
+      "melee",
+      "reload",
+      "enemy low health",
+      "weapon readiness"
+    ],
+    "aliases": [
+      "punch",
+      "one shot",
+      "one-shot enemy",
+      "melee finisher",
+      "empty magazine",
+      "out of ammo",
+      "close range",
+      "lethal melee"
+    ],
+    "text": "Author considers melee a legitimate finisher when an enemy is within melee reach and sufficiently low on health, and a reload or weapon draw would take longer to neutralize the immediate threat. Compare melee reach and execution time, reload and weapon swap readiness, enemy retaliation and nearby threats. A successful melee finisher may conserve ammunition for subsequent enemies. Do not favor unnecessary melee against a healthy enemy with a ready weapon. Do not infer exact enemy HP, lethal melee range, player intent or a successful melee hit without supporting observations. If those conditions are uncertain, present melee as a conditional option rather than a confirmed superior decision.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (author-approved melee finisher principle)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  }
+]

@@ -17,3 +17,35 @@ rawCapture/
 # generated outputs
 dataset/match_*.json
 dataset/analysis_*.json
+# SPECTRE generated runtime artifacts
+/pa3/runs/
+/.spectre-backups/
+/evaluation/runs/
+/logs/
+
+# Experimental logs
+/final_*.txt
+/batching*.txt
+/thinking*.txt
+/compression.txt
+/tactical_*retry.txt
+
+# LaTeX build artifacts
+*.aux
+*.out
+*.log
+
+
+# SPECTRE local runtime artifacts
+/runs/
+/logs/
+/rawCapture/
+/dataset/match_*.json
+/dataset/analysis_*.json
+/.spectre-backups/
+/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.gguf
+.env

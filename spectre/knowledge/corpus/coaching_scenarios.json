@@ -1,0 +1,342 @@
+[
+  {
+    "id": "coach.terrain.cover.v1",
+    "category": "coaching_tactics",
+    "title": "Cover quality and pre-aim exposure",
+    "entities": [
+      "cover",
+      "positioning",
+      "high ground",
+      "head glitch"
+    ],
+    "aliases": [
+      "rock",
+      "roof",
+      "corner",
+      "building",
+      "peek",
+      "line of sight",
+      "hard cover"
+    ],
+    "text": "Author does not rank a roof, rock, head glitch or building universally. Evaluate actual firing angles, how quickly the player can break line of sight, exposure to other enemies, movement routes and recovery options. Favor fighting beside usable hard cover, pre-aim before exposing, deal damage and return immediately. Sacrifice elevation when it lacks usable cover or a safer movable position offers better angles and recovery (conditional interpretation of author terrain preference). A fence slows or discourages passage, not hard cover by itself. Do not claim unseen cover or safe angles.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.terrain.stronghold.v1",
+    "category": "coaching_tactics",
+    "title": "Controller stronghold and vertical buildings",
+    "entities": [
+      "Wattson",
+      "Catalyst",
+      "Caustic",
+      "zipline building"
+    ],
+    "aliases": [
+      "two floors",
+      "stronghold",
+      "vertical combat",
+      "room",
+      "fence",
+      "pylon"
+    ],
+    "text": "Author favors multi-floor zipline buildings, particularly on E-District, for movement and enemy isolation. With controller utility, establish a defensible room or area, potentially control two floors, move out for brief damage and return to heal. Do not assume all entrances are protected or the stronghold remains safe. Lure opponents toward favorable terrain when feasible. E-District is a personal preference, not a guarantee that a zipline building is always nearby. Pylon use as physical cover was not confirmed in this interview; do not infer its protection from deployment alone.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.terrain.mobile.v1",
+    "category": "coaching_tactics",
+    "title": "Mobile legends and changing positions",
+    "entities": [
+      "Wraith",
+      "Alter",
+      "Pathfinder",
+      "mobile legend",
+      "Newcastle"
+    ],
+    "aliases": [
+      "zipline",
+      "vertical movement",
+      "reposition",
+      "escape",
+      "stronghold"
+    ],
+    "text": "Without controller fortification, author favors continuous relocation in multi-floor buildings: change floors and angles, isolate opponents, heal in a temporary protected window, then move again. Do not assume one room is permanently safe. Newcastle may create a defensible position with his ultimate when available. Mobility is not invulnerability; maintain a usable path and avoid moving into known enemy angles. Adapt movement complexity to player proficiency.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.loadout.burst_cover.v1",
+    "category": "coaching_loadout",
+    "title": "Burst weapons for short exposure and movement",
+    "entities": [
+      "Mastiff",
+      "Peacekeeper",
+      "EVA-8",
+      "Wingman",
+      "Sentinel",
+      "Triple Take",
+      "Kraber"
+    ],
+    "aliases": [
+      "shotgun",
+      "single shot",
+      "burst damage",
+      "peek",
+      "zipline",
+      "poke"
+    ],
+    "text": "For movement-heavy fights and zipline buildings, author favors weapons that can deliver meaningful damage in a short exposure: Mastiff, Peacekeeper, EVA-8, Wingman, Sentinel, Triple Take or Kraber when available and the player is proficient. A sustained-fire weapon requires a longer exposure to deliver its damage, but may be preferable in other terrain or direct duels. Sentinel as a shotgun is figurative close-range use, not a weapon classification. Do not infer availability, damage values, or automatic superiority from this preference.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.heal_tempo.v1",
+    "category": "coaching_tactics",
+    "title": "Pre-aim, damage trade and immediate recovery",
+    "entities": [
+      "heal",
+      "cover",
+      "shield cell",
+      "syringe",
+      "Wattson"
+    ],
+    "aliases": [
+      "shoot heal shoot",
+      "pre aim",
+      "damage trade",
+      "low health",
+      "shield regeneration"
+    ],
+    "text": "Author favors pre-aiming from cover, brief damage trades, returning behind cover and starting a heal as early as safely possible during the retreat. Small shield recovery can change the next engagement even when a player is low on flesh health; do not evaluate aggression using HP alone. An opponent may underestimate recovery, but mental state is not directly observable. Applicable healing upgrades or amps can accelerate recovery only when confirmed. Cancel or delay healing if the enemy can reach or shoot the player before it is safe; do not invent exact healing durations or HP thresholds.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.counter_pursuit.v1",
+    "category": "coaching_tactics",
+    "title": "Surprise counter-pursuit and sequential isolation",
+    "entities": [
+      "pursuit",
+      "outnumbered",
+      "shotgun",
+      "armor swap"
+    ],
+    "aliases": [
+      "retreat",
+      "corner",
+      "holstered",
+      "ambush",
+      "1v3",
+      "divide and conquer"
+    ],
+    "text": "Author example: a low-health Wattson retreats from three pursuers, turns a corner and may reverse to punish a separated pursuer with a ready shotgun. A pursuing opponent may have holstered their weapon; do not assume that or guaranteed surprise. Attempt only if cover, weapon readiness, separation and timing create a favorable short duel. If a knock and safe swap are available, reset quickly and continue repositioning rather than waiting for remaining opponents to arrive. Repeating the same corner trap is predictable; adapt the next angle. This is a high-skill conditional option, not an instruction to always attack at low HP.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.movement_disruption.v1",
+    "category": "coaching_tactics",
+    "title": "Mechanical movement and surprise angles",
+    "entities": [
+      "movement",
+      "fatigue wall bounce",
+      "shotgun",
+      "aim"
+    ],
+    "aliases": [
+      "wall jump",
+      "ankle break",
+      "outnumbered",
+      "off angle",
+      "panic"
+    ],
+    "text": "Author uses mechanical movement to compensate for weaker aim, including fatigue wall bounces to change angle unexpectedly and create a close-range burst opportunity. Prefer useful cover and controlled exposure; movement is an option when terrain and player ability support it, not a substitute for cover in every fight. Against mechanically superior coordinated opponents, seek sequential engagements and brief damage windows rather than accepting a simultaneous aim duel. Opponent panic is a possible effect, not a confirmed mental state or a guaranteed result.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.team_awareness.v1",
+    "category": "coaching_tactics",
+    "title": "Dynamic teammate readiness and off-angles",
+    "entities": [
+      "teammate",
+      "team spacing",
+      "crossfire",
+      "off angle"
+    ],
+    "aliases": [
+      "trade",
+      "support",
+      "flank",
+      "separation",
+      "healing",
+      "overcommit"
+    ],
+    "text": "A teammate who was next to the player may have taken heavy damage, retreated or started healing. Reassess actual support before committing to a push or off-angle. Create different angles and isolate enemies through movement when feasible; avoid assuming an ally can trade if they cannot reach or see the fight in time. There is no universal safe teammate distance in the interview. Judge separation by terrain, line of sight, route and current readiness, and preserve an escape or return option.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.fight.rescue_commitment.v1",
+    "category": "coaching_tactics",
+    "title": "Recoverable teammate knock versus doomed rescue",
+    "entities": [
+      "teammate down",
+      "revive",
+      "rescue",
+      "anchor"
+    ],
+    "aliases": [
+      "solo push",
+      "open ground",
+      "1v2",
+      "1v3",
+      "disengage",
+      "random teammate"
+    ],
+    "text": "A teammate getting knocked does not automatically justify disengagement, nor does it require an immediate rescue. Do not follow a reckless push into exposed terrain with active enemies. Author prefers remaining a stable anchor, taking favorable covered engagements and creating a chance to recover the teammate if possible. If a coordinated push overwhelms available cover, resources or escape routes, disengage rather than compound the loss. Judge actual enemy behavior and team readiness, not guessed ranks. Do not insult or blame teammates; identify controllable improvements.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.terrain_routes.v1",
+    "category": "coaching_macro",
+    "title": "Terrain-aware POI and rotation choice",
+    "entities": [
+      "terrain",
+      "POI",
+      "rotation",
+      "zipline building",
+      "map"
+    ],
+    "aliases": [
+      "E-District",
+      "Worlds Edge",
+      "Kings Canyon",
+      "Olympus",
+      "Broken Moon",
+      "Storm Point"
+    ],
+    "text": "Author favors dense vertical structures, multiple floors, cover and escape routes over exposed POIs, particularly when teammates may become unavailable. E-District is a preferred example; in less consistently vertical maps seek suitable buildings rather than assuming a named POI guarantees them. Smaller or easier-to-traverse terrain may favor mobile rotations; large mountain barriers on Storm Point and Broken Moon motivate earlier route planning. These are personal terrain heuristics, not a complete map catalog or verified current map geometry. Prefer a hold/protect/move team composition; Valkyrie is another mobility option when suitable.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.ring_narrow_side.v1",
+    "category": "coaching_macro",
+    "title": "Narrow-side ring rotation",
+    "entities": [
+      "ring",
+      "zone",
+      "rotation",
+      "next circle"
+    ],
+    "aliases": [
+      "edge",
+      "short side",
+      "wide side",
+      "choke",
+      "beacon",
+      "recon"
+    ],
+    "text": "When a known next ring lies inside the current ring, author generally favors rotating on the side where the two boundaries are closest. The rationale is that fewer teams may need to travel through that smaller area, whereas the wide side may converge multiple rotations. This is a heuristic, not proof of enemy locations or a universal rule. Consider actual terrain, chokepoints, time, observed teams, available mobility and applicable scan information; rotate earlier when mountains or other barriers restrict paths. Do not assume scan access, ring geometry or enemy counts from missing evidence.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "coach.macro.predictive.v1",
+    "category": "coaching_macro",
+    "title": "Pre-commitment outcome and escape planning",
+    "entities": [
+      "pre engagement",
+      "rotation",
+      "decision",
+      "escape"
+    ],
+    "aliases": [
+      "gunfire",
+      "unknown enemies",
+      "entry route",
+      "third party",
+      "fallback",
+      "anticipation"
+    ],
+    "text": "Author mentally considers two or three plausible near-term outcomes before choosing an engagement or rotation, then updates as information changes. When hearing gunfire without seeing teams, treat enemy number, positions and readiness as uncertain. As a practical extension of the author doctrine, evaluate the entry, likely angles, retreat route, cover, resources and zone before committing. Do not manufacture an enemy count or claim to predict the next ten seconds; make conditional recommendations. Prefer a position that leaves options if teammates take damage.",
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "user_tactical_policy",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  }
+]

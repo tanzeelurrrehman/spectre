@@ -1,0 +1,2013 @@
+[
+  {
+    "id": "combat.knock_vs_wipe.v1",
+    "category": "combat_rules",
+    "title": "Knock versus squad wipe",
+    "entities": [
+      "knock",
+      "squad wipe"
+    ],
+    "aliases": [
+      "downed enemy",
+      "team eliminated",
+      "enemy_knocked",
+      "squad_wipe"
+    ],
+    "text": "One knock alone cannot establish a squad wipe. Confirm elimination of the squad separately.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "combat.damage_vs_knock.v1",
+    "category": "combat_rules",
+    "title": "Damage, crack and knock",
+    "entities": [
+      "damage",
+      "shield break",
+      "knock"
+    ],
+    "aliases": [
+      "armor crack",
+      "enemy cracked",
+      "enemy_knocked"
+    ],
+    "text": "Damage or a shield break alone does not establish a knock or elimination.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "hud.null.v1",
+    "category": "hud_semantics",
+    "title": "Unknown health or shield",
+    "entities": [
+      "health",
+      "shield",
+      "null"
+    ],
+    "aliases": [
+      "missing HUD",
+      "unknown health",
+      "health null",
+      "shield null"
+    ],
+    "text": "Missing detector output is unknown, not zero health, downed or dead.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "hud.downed.v1",
+    "category": "hud_semantics",
+    "title": "Player state evidence",
+    "entities": [
+      "downed",
+      "deathbox",
+      "alive"
+    ],
+    "aliases": [
+      "teammate downed",
+      "incapacitated",
+      "deathboxed"
+    ],
+    "text": "A downed state differs from elimination. HUD bars alone may be misread; require distinct evidence for downed or deathboxed state.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "hud.ammo.v1",
+    "category": "hud_semantics",
+    "title": "Magazine and reserve",
+    "entities": [
+      "ammo",
+      "magazine",
+      "reserve"
+    ],
+    "aliases": [
+      "rounds loaded",
+      "ammo counter",
+      "active weapon",
+      "Mastiff five shells"
+    ],
+    "text": "Loaded rounds and reserve ammunition are different. Associate the display with the active slot; magazine fullness needs patch and configuration evidence.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "hud.shield.v1",
+    "category": "hud_semantics",
+    "title": "Shield fill ambiguity",
+    "entities": [
+      "shield",
+      "armor"
+    ],
+    "aliases": [
+      "amped shield",
+      "partial bar",
+      "shield capacity"
+    ],
+    "text": "Measured shield fill does not uniquely establish maximum capacity or armor variant.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "evidence.visibility.v1",
+    "category": "hud_semantics",
+    "title": "Partial observability",
+    "entities": [
+      "visibility",
+      "enemy",
+      "frames"
+    ],
+    "aliases": [
+      "offscreen",
+      "not visible",
+      "frame gap",
+      "hidden opponent"
+    ],
+    "text": "An off-screen opponent is not confirmed absent; sampled frames cannot establish events between frames without additional evidence.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "evidence.ability.v1",
+    "category": "hud_semantics",
+    "title": "Ability availability",
+    "entities": [
+      "ability",
+      "cooldown"
+    ],
+    "aliases": [
+      "ultimate ready",
+      "tactical ready",
+      "perk selected"
+    ],
+    "text": "Legend identity does not prove ability readiness or selected upgrade. Require a visible indicator or explicit input.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": null,
+    "source_type": "curated_rule",
+    "verified_at": null,
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "legend.alter.v1",
+    "category": "legends",
+    "title": "Alter reference",
+    "entities": [
+      "Alter",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Void Passage",
+      "Gift from the Rift",
+      "Void Nexus"
+    ],
+    "text": "Alter — Skirmisher class. Ability identifiers: Void Passage; Gift from the Rift; Void Nexus.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.ash.v1",
+    "category": "legends",
+    "title": "Ash reference",
+    "entities": [
+      "Ash",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Arc Snare",
+      "Predator’s Pursuit",
+      "Dash",
+      "Phase Breach"
+    ],
+    "text": "Ash — Skirmisher per EA character hub; EA Help lists Ash under Assault, so verify class in the recorded build. Ability identifiers: Arc Snare; Predator’s Pursuit; Dash; Phase Breach.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/characters-hub",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.axle.v1",
+    "category": "legends",
+    "title": "Axle reference",
+    "entities": [
+      "Axle",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Nitro Gate",
+      "Drift",
+      "Kickstart"
+    ],
+    "text": "Axle — Skirmisher class. Ability identifiers: Nitro Gate; Drift; Kickstart.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.ballistic.v1",
+    "category": "legends",
+    "title": "Ballistic reference",
+    "entities": [
+      "Ballistic",
+      "Assault"
+    ],
+    "aliases": [
+      "Whistler",
+      "Sling",
+      "Tempest"
+    ],
+    "text": "Ballistic — Assault class. Ability identifiers: Whistler; Sling; Tempest.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.bangalore.v1",
+    "category": "legends",
+    "title": "Bangalore reference",
+    "entities": [
+      "Bangalore",
+      "Assault"
+    ],
+    "aliases": [
+      "Smoke Launcher",
+      "Double Time",
+      "Rolling Thunder"
+    ],
+    "text": "Bangalore — Assault class. Ability identifiers: Smoke Launcher; Double Time; Rolling Thunder.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.bloodhound.v1",
+    "category": "legends",
+    "title": "Bloodhound reference",
+    "entities": [
+      "Bloodhound",
+      "Recon"
+    ],
+    "aliases": [
+      "Eye of the Allfather",
+      "Tracker",
+      "Allfather’s Cloak"
+    ],
+    "text": "Bloodhound — Recon class. Ability identifiers: Eye of the Allfather; Tracker; Allfather’s Cloak.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.catalyst.v1",
+    "category": "legends",
+    "title": "Catalyst reference",
+    "entities": [
+      "Catalyst",
+      "Controller"
+    ],
+    "aliases": [
+      "Piercing Spikes",
+      "Barricade",
+      "Dark Veil"
+    ],
+    "text": "Catalyst — Controller class. Ability identifiers: Piercing Spikes; Barricade; Dark Veil.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.caustic.v1",
+    "category": "legends",
+    "title": "Caustic reference",
+    "entities": [
+      "Caustic",
+      "Controller"
+    ],
+    "aliases": [
+      "Nox Gas Trap",
+      "Nox Vision",
+      "Field Research",
+      "Nox Gas Grenade"
+    ],
+    "text": "Caustic — Controller class. Ability identifiers: Nox Gas Trap; Nox Vision; Field Research; Nox Gas Grenade.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.conduit.v1",
+    "category": "legends",
+    "title": "Conduit reference",
+    "entities": [
+      "Conduit",
+      "Support"
+    ],
+    "aliases": [
+      "Radiant Transfer",
+      "Savior’s Speed",
+      "Energy Barricade"
+    ],
+    "text": "Conduit — Support class. Ability identifiers: Radiant Transfer; Savior’s Speed; Energy Barricade.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.crypto.v1",
+    "category": "legends",
+    "title": "Crypto reference",
+    "entities": [
+      "Crypto",
+      "Recon"
+    ],
+    "aliases": [
+      "Surveillance Drone",
+      "Neurolink",
+      "Drone EMP"
+    ],
+    "text": "Crypto — Recon class. Ability identifiers: Surveillance Drone; Neurolink; Drone EMP.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.fuse.v1",
+    "category": "legends",
+    "title": "Fuse reference",
+    "entities": [
+      "Fuse",
+      "Assault"
+    ],
+    "aliases": [
+      "Knuckle Cluster",
+      "Grenadier",
+      "The Motherlode"
+    ],
+    "text": "Fuse — Assault class. Ability identifiers: Knuckle Cluster; Grenadier; The Motherlode.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.gibraltar.v1",
+    "category": "legends",
+    "title": "Gibraltar reference",
+    "entities": [
+      "Gibraltar",
+      "Support"
+    ],
+    "aliases": [
+      "Dome of Protection",
+      "Gun Shield",
+      "Defensive Bombardment"
+    ],
+    "text": "Gibraltar — Support class. Ability identifiers: Dome of Protection; Gun Shield; Defensive Bombardment.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.horizon.v1",
+    "category": "legends",
+    "title": "Horizon reference",
+    "entities": [
+      "Horizon",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Gravity Lift",
+      "Spacewalk",
+      "Black Hole"
+    ],
+    "text": "Horizon — Skirmisher class. Ability identifiers: Gravity Lift; Spacewalk; Black Hole.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.lifeline.v1",
+    "category": "legends",
+    "title": "Lifeline reference",
+    "entities": [
+      "Lifeline",
+      "Support"
+    ],
+    "aliases": [
+      "D.O.C. Heal Drone",
+      "Combat Medic",
+      "Combat Glide",
+      "D.O.C. Halo"
+    ],
+    "text": "Lifeline — Support class. Ability identifiers: D.O.C. Heal Drone; Combat Medic; Combat Glide; D.O.C. Halo.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.loba.v1",
+    "category": "legends",
+    "title": "Loba reference",
+    "entities": [
+      "Loba",
+      "Support"
+    ],
+    "aliases": [
+      "Burglar’s Best Friend",
+      "Eye for Quality",
+      "Black Market Boutique"
+    ],
+    "text": "Loba — Support class. Ability identifiers: Burglar’s Best Friend; Eye for Quality; Black Market Boutique.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.mad_maggie.v1",
+    "category": "legends",
+    "title": "Mad Maggie reference",
+    "entities": [
+      "Mad Maggie",
+      "Assault"
+    ],
+    "aliases": [
+      "Riot Drill",
+      "Warlord’s Ire",
+      "Wrecking Ball"
+    ],
+    "text": "Mad Maggie — Assault class. Ability identifiers: Riot Drill; Warlord’s Ire; Wrecking Ball.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.mirage.v1",
+    "category": "legends",
+    "title": "Mirage reference",
+    "entities": [
+      "Mirage",
+      "Support"
+    ],
+    "aliases": [
+      "Psyche Out",
+      "Now You See Me",
+      "Life of the Party"
+    ],
+    "text": "Mirage — Support class. Ability identifiers: Psyche Out; Now You See Me; Life of the Party.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.newcastle.v1",
+    "category": "legends",
+    "title": "Newcastle reference",
+    "entities": [
+      "Newcastle",
+      "Support"
+    ],
+    "aliases": [
+      "Mobile Shield",
+      "Retrieve the Wounded",
+      "Castle Wall"
+    ],
+    "text": "Newcastle — Support class. Ability identifiers: Mobile Shield; Retrieve the Wounded; Castle Wall.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.octane.v1",
+    "category": "legends",
+    "title": "Octane reference",
+    "entities": [
+      "Octane",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Stim",
+      "Swift Mend",
+      "Launch Pad"
+    ],
+    "text": "Octane — Skirmisher class. Ability identifiers: Stim; Swift Mend; Launch Pad.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.pathfinder.v1",
+    "category": "legends",
+    "title": "Pathfinder reference",
+    "entities": [
+      "Pathfinder",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Grappling Hook",
+      "Insider Knowledge",
+      "Zipline Gun"
+    ],
+    "text": "Pathfinder — Skirmisher class. Ability identifiers: Grappling Hook; Insider Knowledge; Zipline Gun.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.rampart.v1",
+    "category": "legends",
+    "title": "Rampart reference",
+    "entities": [
+      "Rampart",
+      "Controller"
+    ],
+    "aliases": [
+      "Amped Cover",
+      "Battle Modder",
+      "Sheila"
+    ],
+    "text": "Rampart — Controller class. Ability identifiers: Amped Cover; Battle Modder; Sheila.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.revenant.v1",
+    "category": "legends",
+    "title": "Revenant reference",
+    "entities": [
+      "Revenant",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Shadow Pounce",
+      "Assassin’s Instinct",
+      "Forged Shadows"
+    ],
+    "text": "Revenant — Skirmisher class. Ability identifiers: Shadow Pounce; Assassin’s Instinct; Forged Shadows.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.seer.v1",
+    "category": "legends",
+    "title": "Seer reference",
+    "entities": [
+      "Seer",
+      "Recon"
+    ],
+    "aliases": [
+      "Focus of Attention",
+      "Heart Seeker",
+      "Exhibit"
+    ],
+    "text": "Seer — Recon class. Ability identifiers: Focus of Attention; Heart Seeker; Exhibit.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.sparrow.v1",
+    "category": "legends",
+    "title": "Sparrow reference",
+    "entities": [
+      "Sparrow",
+      "Recon"
+    ],
+    "aliases": [
+      "Tracker Dart",
+      "Double Jump",
+      "Stinger Bolt"
+    ],
+    "text": "Sparrow — Recon class. Ability identifiers: Tracker Dart; Double Jump; Stinger Bolt.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.valkyrie.v1",
+    "category": "legends",
+    "title": "Valkyrie reference",
+    "entities": [
+      "Valkyrie",
+      "Recon"
+    ],
+    "aliases": [
+      "Missile Swarm",
+      "VTOL Jets",
+      "Skyward Dive"
+    ],
+    "text": "Valkyrie — Recon class. Ability identifiers: Missile Swarm; VTOL Jets; Skyward Dive.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.vantage.v1",
+    "category": "legends",
+    "title": "Vantage reference",
+    "entities": [
+      "Vantage",
+      "Recon"
+    ],
+    "aliases": [
+      "Echo Relocation",
+      "Spotter’s Lens",
+      "Sniper’s Mark"
+    ],
+    "text": "Vantage — Recon class. Ability identifiers: Echo Relocation; Spotter’s Lens; Sniper’s Mark.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.wattson.v1",
+    "category": "legends",
+    "title": "Wattson reference",
+    "entities": [
+      "Wattson",
+      "Controller"
+    ],
+    "aliases": [
+      "Perimeter Security",
+      "Spark of Genius",
+      "Interception Pylon"
+    ],
+    "text": "Wattson — Controller class. Ability identifiers: Perimeter Security; Spark of Genius; Interception Pylon.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "legend.wraith.v1",
+    "category": "legends",
+    "title": "Wraith reference",
+    "entities": [
+      "Wraith",
+      "Skirmisher"
+    ],
+    "aliases": [
+      "Into the Void",
+      "Voices from the Void",
+      "Dimensional Rift"
+    ],
+    "text": "Wraith — Skirmisher class. Ability identifiers: Into the Void; Voices from the Void; Dimensional Rift.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.wattson.v1",
+    "category": "legend_ability",
+    "title": "Wattson ability effects",
+    "entities": [
+      "Wattson"
+    ],
+    "aliases": [
+      "fences",
+      "pylon",
+      "ordnance"
+    ],
+    "text": "Fences impede enemies; pylon intercepts incoming ordnance and restores shields.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.catalyst.v1",
+    "category": "legend_ability",
+    "title": "Catalyst ability effects",
+    "entities": [
+      "Catalyst"
+    ],
+    "aliases": [
+      "ferrofluid",
+      "doors",
+      "veil"
+    ],
+    "text": "Spikes react to nearby foes; barricade reinforces doors; veil obstructs vision.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.conduit.v1",
+    "category": "legend_ability",
+    "title": "Conduit ability effects",
+    "entities": [
+      "Conduit"
+    ],
+    "aliases": [
+      "temporary shield",
+      "radiant transfer"
+    ],
+    "text": "Radiant Transfer grants temporary shielding; Energy Barricade hinders enemies.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.lifeline.v1",
+    "category": "legend_ability",
+    "title": "Lifeline ability effects",
+    "entities": [
+      "Lifeline"
+    ],
+    "aliases": [
+      "heal drone",
+      "revive drone"
+    ],
+    "text": "D.O.C. supports healing and teammate revives; Halo provides a protected healing area.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.crypto.v1",
+    "category": "legend_ability",
+    "title": "Crypto ability effects",
+    "entities": [
+      "Crypto"
+    ],
+    "aliases": [
+      "EMP",
+      "drone scan"
+    ],
+    "text": "Drone scouts and marks opponents; EMP damages shields and disrupts traps.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.gibraltar.v1",
+    "category": "legend_ability",
+    "title": "Gibraltar ability effects",
+    "entities": [
+      "Gibraltar"
+    ],
+    "aliases": [
+      "bubble",
+      "dome"
+    ],
+    "text": "Dome blocks attacks; bombardment affects a target area.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.pathfinder.v1",
+    "category": "legend_ability",
+    "title": "Pathfinder ability effects",
+    "entities": [
+      "Pathfinder"
+    ],
+    "aliases": [
+      "grapple",
+      "zipline"
+    ],
+    "text": "Grapple and zipline provide traversal.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.wraith.v1",
+    "category": "legend_ability",
+    "title": "Wraith ability effects",
+    "entities": [
+      "Wraith"
+    ],
+    "aliases": [
+      "phase",
+      "portal"
+    ],
+    "text": "Void travel protects from damage; portal connects locations.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.rampart.v1",
+    "category": "legend_ability",
+    "title": "Rampart ability effects",
+    "entities": [
+      "Rampart"
+    ],
+    "aliases": [
+      "amped cover",
+      "Sheila"
+    ],
+    "text": "Amped Cover blocks incoming shots and amplifies outgoing shots.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.seer.v1",
+    "category": "legend_ability",
+    "title": "Seer ability effects",
+    "entities": [
+      "Seer"
+    ],
+    "aliases": [
+      "heartbeat",
+      "scan"
+    ],
+    "text": "Heart sensing, scan and Exhibit supply enemy information.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "class.assault.v1",
+    "category": "perks",
+    "title": "Assault class perks",
+    "entities": [
+      "Assault"
+    ],
+    "aliases": [
+      "class perk",
+      "class bonus"
+    ],
+    "text": "Extra ammunition capacity, grenade storage, weapon handling and supply-bin compartment access. Core modes only.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "class.controller.v1",
+    "category": "perks",
+    "title": "Controller class perks",
+    "entities": [
+      "Controller"
+    ],
+    "aliases": [
+      "class perk",
+      "class bonus"
+    ],
+    "text": "Ring consoles, in-ring shield overcharge and remote pickup of nearby deployables. Core modes only.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "class.recon.v1",
+    "category": "perks",
+    "title": "Recon class perks",
+    "entities": [
+      "Recon"
+    ],
+    "aliases": [
+      "class perk",
+      "class bonus"
+    ],
+    "text": "Survey beacon scanning and aiming-related threat vision. Core modes only.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "class.skirmisher.v1",
+    "category": "perks",
+    "title": "Skirmisher class perks",
+    "entities": [
+      "Skirmisher"
+    ],
+    "aliases": [
+      "class perk",
+      "class bonus"
+    ],
+    "text": "Mobility bonuses including movement while consuming healing items. Core modes only.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "class.support.v1",
+    "category": "perks",
+    "title": "Support class perks",
+    "entities": [
+      "Support"
+    ],
+    "aliases": [
+      "class perk",
+      "class bonus"
+    ],
+    "text": "Faster healing movement and revives; ally deathboxes can supply mobile respawn beacons. Core modes only.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "upgrade.crypto.v1",
+    "category": "perks",
+    "title": "Crypto Cipher upgrades",
+    "entities": [
+      "Crypto"
+    ],
+    "aliases": [
+      "Got Eyes On You",
+      "Charged Up",
+      "drone upgrade"
+    ],
+    "text": "Got Eyes On You extends marks; Charged Up extends drone battery duration.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "upgrade.lifeline.v1",
+    "category": "perks",
+    "title": "Lifeline Cipher upgrades",
+    "entities": [
+      "Lifeline"
+    ],
+    "aliases": [
+      "Revive Shield",
+      "Enhanced Radio",
+      "Improved Flight",
+      "Ultimate Cooldown"
+    ],
+    "text": "Enhanced Radio and Improved Flight at level 2; Ultimate Cooldown and Revive Shield at level 3.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.ammo.v1",
+    "category": "weapons",
+    "title": "Ammunition families",
+    "entities": [
+      "ammo",
+      "light",
+      "heavy",
+      "energy",
+      "shotgun",
+      "sniper"
+    ],
+    "aliases": [
+      "shells",
+      "arrows",
+      "mythic"
+    ],
+    "text": "Weapons use compatible ammo. Families include light, heavy, energy, shotgun, sniper, mythic and arrows.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.hopup.v1",
+    "category": "weapons",
+    "title": "Hop-ups",
+    "entities": [
+      "hop-up",
+      "attachment"
+    ],
+    "aliases": [
+      "weapon upgrade",
+      "mod"
+    ],
+    "text": "Hop-ups alter weapon behavior; acquisition and unlocking depend on mode and patch.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.ordnance.v1",
+    "category": "weapons",
+    "title": "Ordnance",
+    "entities": [
+      "grenade",
+      "arc star",
+      "thermite"
+    ],
+    "aliases": [
+      "throwables",
+      "grenades"
+    ],
+    "text": "Throwable ordnance occupies inventory space.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.range.v1",
+    "category": "weapons",
+    "title": "Weapon categories",
+    "entities": [
+      "weapon",
+      "sniper",
+      "shotgun"
+    ],
+    "aliases": [
+      "engagement range",
+      "gun class"
+    ],
+    "text": "Weapon categories differ in effective range, control and handling.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.corrupted.v1",
+    "category": "weapons",
+    "title": "Corrupted attachments",
+    "entities": [
+      "corrupted attachment",
+      "attachment"
+    ],
+    "aliases": [
+      "overflowing magazine",
+      "headseeker"
+    ],
+    "text": "Corrupted attachments trade benefits against drawbacks; one per weapon.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "mechanic.healing.v1",
+    "category": "mechanics",
+    "title": "Healing and shielding",
+    "entities": [
+      "health",
+      "shield",
+      "healing"
+    ],
+    "aliases": [
+      "heal",
+      "battery",
+      "medkit"
+    ],
+    "text": "Health and shield restoration are distinct; healing availability depends on inventory and mode.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/how-to-play/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "mechanic.ring.v1",
+    "category": "mechanics",
+    "title": "Ring and safe area",
+    "entities": [
+      "ring",
+      "zone"
+    ],
+    "aliases": [
+      "circle",
+      "outside ring"
+    ],
+    "text": "The ring constrains the playable area; remaining outside risks damage.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/how-to-play/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "mechanic.revive.v1",
+    "category": "mechanics",
+    "title": "Revival and respawn",
+    "entities": [
+      "revive",
+      "respawn",
+      "banner"
+    ],
+    "aliases": [
+      "downed teammate",
+      "deathbox"
+    ],
+    "text": "Revival of a downed ally differs from returning an eliminated ally through respawn mechanics.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/how-to-play/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "mechanic.ping.v1",
+    "category": "mechanics",
+    "title": "Ping communication",
+    "entities": [
+      "ping",
+      "team"
+    ],
+    "aliases": [
+      "mark enemy",
+      "communication"
+    ],
+    "text": "The ping system communicates information to squad members.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/how-to-play/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "mode.core.v1",
+    "category": "modes",
+    "title": "Core versus Freestyle",
+    "entities": [
+      "ranked",
+      "unranked",
+      "wildcard"
+    ],
+    "aliases": [
+      "core mode",
+      "freestyle"
+    ],
+    "text": "Core and Freestyle modes differ in class perks, weapon progression and revival rules.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/game-modes/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "mode.ranked.v1",
+    "category": "modes",
+    "title": "Ranked information",
+    "entities": [
+      "ranked",
+      "RP"
+    ],
+    "aliases": [
+      "rank points",
+      "placement"
+    ],
+    "text": "Cipher adds an inventory Ranked tab and kill-feed RP information, including squad elimination messaging.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.hemlok.v1",
+    "category": "weapons",
+    "title": "Hemlok Cipher change",
+    "entities": [
+      "Hemlok"
+    ],
+    "aliases": [
+      "breach AR",
+      "burst AR"
+    ],
+    "text": "Cipher restores burst and single firing modes, removing the elite Breach variant.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.mastiff.v1",
+    "category": "weapons",
+    "title": "Mastiff identification",
+    "entities": [
+      "Mastiff",
+      "shotgun"
+    ],
+    "aliases": [
+      "shells",
+      "mastiff ammo"
+    ],
+    "text": "Mastiff is a shotgun; exact magazine capacity is not asserted in this corpus.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "weapon.flatline.v1",
+    "category": "weapons",
+    "title": "Flatline identification",
+    "entities": [
+      "Flatline"
+    ],
+    "aliases": [
+      "VK-47",
+      "flatline ammo"
+    ],
+    "text": "Flatline is an assault rifle; exact magazine size and damage are not asserted.",
+    "kind": "rule",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "patch_independent",
+    "version": 1
+  },
+  {
+    "id": "ability.bloodhound.v1",
+    "category": "legend_ability",
+    "title": "Bloodhound ability effects",
+    "entities": [
+      "Bloodhound"
+    ],
+    "aliases": [
+      "cloak",
+      "tracking",
+      "scan"
+    ],
+    "text": "Scan and track opponents; the reworked ultimate provides conditional cloaking.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "ability.newcastle.v1",
+    "category": "legend_ability",
+    "title": "Newcastle ability effects",
+    "entities": [
+      "Newcastle"
+    ],
+    "aliases": [
+      "mobile shield",
+      "revive shield",
+      "castle wall"
+    ],
+    "text": "Moving shield, protected drag-revive, and fortified wall deployment.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/abilities/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "upgrade.revenant.v1",
+    "category": "perks",
+    "title": "Revenant Cipher upgrades",
+    "entities": [
+      "Revenant"
+    ],
+    "aliases": [
+      "Ever Lasting",
+      "Silence",
+      "No Escape"
+    ],
+    "text": "Ever Lasting extends ultimate after a knock; Silence adds a landing pulse; No Escape refreshes tactical when passive marks an enemy.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.havoc_rifle.v1",
+    "category": "weapons",
+    "title": "HAVOC Rifle identity",
+    "entities": [
+      "HAVOC Rifle",
+      "assault rifle"
+    ],
+    "aliases": [
+      "HAVOC"
+    ],
+    "text": "HAVOC Rifle: assault rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.r_301_carbine.v1",
+    "category": "weapons",
+    "title": "R-301 Carbine identity",
+    "entities": [
+      "R-301 Carbine",
+      "assault rifle"
+    ],
+    "aliases": [
+      "R-301"
+    ],
+    "text": "R-301 Carbine: assault rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.nemesis_burst_ar.v1",
+    "category": "weapons",
+    "title": "Nemesis Burst AR identity",
+    "entities": [
+      "Nemesis Burst AR",
+      "assault rifle"
+    ],
+    "aliases": [
+      "Nemesis"
+    ],
+    "text": "Nemesis Burst AR: assault rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.alternator.v1",
+    "category": "weapons",
+    "title": "Alternator identity",
+    "entities": [
+      "Alternator",
+      "SMG"
+    ],
+    "aliases": [],
+    "text": "Alternator: SMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.prowler_burst_pdw.v1",
+    "category": "weapons",
+    "title": "Prowler Burst PDW identity",
+    "entities": [
+      "Prowler Burst PDW",
+      "SMG"
+    ],
+    "aliases": [
+      "Prowler"
+    ],
+    "text": "Prowler Burst PDW: SMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.r_99.v1",
+    "category": "weapons",
+    "title": "R-99 identity",
+    "entities": [
+      "R-99",
+      "SMG"
+    ],
+    "aliases": [],
+    "text": "R-99: SMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.volt.v1",
+    "category": "weapons",
+    "title": "Volt identity",
+    "entities": [
+      "Volt",
+      "SMG"
+    ],
+    "aliases": [],
+    "text": "Volt: SMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.c_a_r.v1",
+    "category": "weapons",
+    "title": "C.A.R. identity",
+    "entities": [
+      "C.A.R.",
+      "SMG"
+    ],
+    "aliases": [],
+    "text": "C.A.R.: SMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.devotion.v1",
+    "category": "weapons",
+    "title": "Devotion identity",
+    "entities": [
+      "Devotion",
+      "LMG"
+    ],
+    "aliases": [],
+    "text": "Devotion: LMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.l_star_emg.v1",
+    "category": "weapons",
+    "title": "L-STAR EMG identity",
+    "entities": [
+      "L-STAR EMG",
+      "LMG"
+    ],
+    "aliases": [
+      "L-STAR"
+    ],
+    "text": "L-STAR EMG: LMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.m600_spitfire.v1",
+    "category": "weapons",
+    "title": "M600 Spitfire identity",
+    "entities": [
+      "M600 Spitfire",
+      "LMG"
+    ],
+    "aliases": [
+      "M600"
+    ],
+    "text": "M600 Spitfire: LMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.rampage.v1",
+    "category": "weapons",
+    "title": "Rampage identity",
+    "entities": [
+      "Rampage",
+      "LMG"
+    ],
+    "aliases": [],
+    "text": "Rampage: LMG.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.g7_scout.v1",
+    "category": "weapons",
+    "title": "G7 Scout identity",
+    "entities": [
+      "G7 Scout",
+      "marksman"
+    ],
+    "aliases": [
+      "G7"
+    ],
+    "text": "G7 Scout: marksman.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.triple_take.v1",
+    "category": "weapons",
+    "title": "Triple Take identity",
+    "entities": [
+      "Triple Take",
+      "marksman"
+    ],
+    "aliases": [
+      "Triple"
+    ],
+    "text": "Triple Take: marksman.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.30_30_repeater.v1",
+    "category": "weapons",
+    "title": "30-30 Repeater identity",
+    "entities": [
+      "30-30 Repeater",
+      "marksman"
+    ],
+    "aliases": [
+      "30-30"
+    ],
+    "text": "30-30 Repeater: marksman.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.bocek_2_0.v1",
+    "category": "weapons",
+    "title": "Bocek 2.0 identity",
+    "entities": [
+      "Bocek 2.0",
+      "marksman"
+    ],
+    "aliases": [
+      "Bocek"
+    ],
+    "text": "Bocek 2.0: marksman.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.charge_rifle.v1",
+    "category": "weapons",
+    "title": "Charge Rifle identity",
+    "entities": [
+      "Charge Rifle",
+      "sniper rifle"
+    ],
+    "aliases": [
+      "Charge"
+    ],
+    "text": "Charge Rifle: sniper rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.longbow_dmr.v1",
+    "category": "weapons",
+    "title": "Longbow DMR identity",
+    "entities": [
+      "Longbow DMR",
+      "sniper rifle"
+    ],
+    "aliases": [
+      "Longbow"
+    ],
+    "text": "Longbow DMR: sniper rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.kraber.v1",
+    "category": "weapons",
+    "title": "Kraber identity",
+    "entities": [
+      "Kraber",
+      "sniper rifle"
+    ],
+    "aliases": [],
+    "text": "Kraber: sniper rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.sentinel.v1",
+    "category": "weapons",
+    "title": "Sentinel identity",
+    "entities": [
+      "Sentinel",
+      "sniper rifle"
+    ],
+    "aliases": [],
+    "text": "Sentinel: sniper rifle.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.eva_8_auto.v1",
+    "category": "weapons",
+    "title": "EVA-8 Auto identity",
+    "entities": [
+      "EVA-8 Auto",
+      "shotgun"
+    ],
+    "aliases": [
+      "EVA-8"
+    ],
+    "text": "EVA-8 Auto: shotgun.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.mozambique.v1",
+    "category": "weapons",
+    "title": "Mozambique identity",
+    "entities": [
+      "Mozambique",
+      "shotgun"
+    ],
+    "aliases": [],
+    "text": "Mozambique: shotgun.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.peacekeeper.v1",
+    "category": "weapons",
+    "title": "Peacekeeper identity",
+    "entities": [
+      "Peacekeeper",
+      "shotgun"
+    ],
+    "aliases": [],
+    "text": "Peacekeeper: shotgun.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.re_45_auto.v1",
+    "category": "weapons",
+    "title": "RE-45 Auto identity",
+    "entities": [
+      "RE-45 Auto",
+      "pistol"
+    ],
+    "aliases": [
+      "RE-45"
+    ],
+    "text": "RE-45 Auto: pistol.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.p2020.v1",
+    "category": "weapons",
+    "title": "P2020 identity",
+    "entities": [
+      "P2020",
+      "pistol"
+    ],
+    "aliases": [],
+    "text": "P2020: pistol.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  },
+  {
+    "id": "weapon.wingman.v1",
+    "category": "weapons",
+    "title": "Wingman identity",
+    "entities": [
+      "Wingman",
+      "pistol"
+    ],
+    "aliases": [],
+    "text": "Wingman: pistol.",
+    "kind": "fact",
+    "evidence_requirements": [],
+    "source_url": "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
+    "source_type": "official_ea",
+    "verified_at": "2026-11-28",
+    "patch_scope": "cipher-2026-11",
+    "version": 1
+  }
+]
