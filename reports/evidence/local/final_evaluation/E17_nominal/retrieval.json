@@ -1,0 +1,106 @@
+{
+  "status": "ok",
+  "chunks": [
+    {
+      "title": "Crack, knock and push",
+      "text": "If a shield-cracked enemy is known to be isolated, push to exploit it. Otherwise favor a confirmed knock as a trigger for an aggressive push. Check supporting enemies, team readiness, route, cover, resources and zone; a knock is not an automatic safe push, and a crack alone does not establish isolation.",
+      "category": "coaching_tactics",
+      "entities": [
+        "enemy_knocked",
+        "shield break",
+        "push",
+        "enemy"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.push.v1",
+      "score": 0.57682
+    },
+    {
+      "title": "Knock versus squad wipe",
+      "text": "One knock alone cannot establish a squad wipe. Confirm elimination of the squad separately.",
+      "category": "combat_rules",
+      "entities": [
+        "knock",
+        "squad wipe"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "combat.knock_vs_wipe.v1",
+      "score": 0.57198
+    },
+    {
+      "title": "Damage, crack and knock",
+      "text": "Damage or a shield break alone does not establish a knock or elimination.",
+      "category": "combat_rules",
+      "entities": [
+        "damage",
+        "shield break",
+        "knock"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "combat.damage_vs_knock.v1",
+      "score": 0.5527
+    },
+    {
+      "title": "Revive, fences and bait",
+      "text": "Revive behind effective fences when they deter or slow enemy access and the team can cover. If an enemy is nearby, the author sometimes starts and cancels a revive to lure them into a favorable fight. A bait revive is deliberate and conditional, not a recommendation to ignore threats. Confirm proximity, protection and ability status before specific advice.",
+      "category": "coaching_tactics",
+      "entities": [
+        "player_downed",
+        "revive",
+        "Wattson",
+        "fences"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.revive.v1",
+      "score": 0.52328
+    },
+    {
+      "title": "Recoverable teammate knock versus doomed rescue",
+      "text": "A teammate getting knocked does not automatically justify disengagement, nor does it require an immediate rescue. Do not follow a reckless push into exposed terrain with active enemies. Author prefers remaining a stable anchor, taking favorable covered engagements and creating a chance to recover the teammate if possible. If a coordinated push overwhelms available cover, resources or escape routes, disengage rather than compound the loss. Judge actual enemy behavior and team readiness, not guessed ranks. Do not insult or blame teammates; identify controllable improvements.",
+      "category": "coaching_tactics",
+      "entities": [
+        "teammate down",
+        "revive",
+        "rescue",
+        "anchor"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.rescue_commitment.v1",
+      "score": 0.44959
+    }
+  ],
+  "query": "enemy knocked enemy True",
+  "latency_ms": 2.468,
+  "error": null,
+  "corpus_hash": "159f34cc7b7822569725a08fc027b2e885096d6e91a7b5025466155d71bb0cea"
+}

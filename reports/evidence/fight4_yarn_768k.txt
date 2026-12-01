@@ -1,0 +1,74 @@
+[tactical-input] format=compact; observations=7642; full_json_bytes=1611624; sent_json_bytes=806370; savings=50.0%; roundtrip=ok
+[tactical-context] text_tokens=498565; template_margin=1024; generation_budget=20000; context_limit=786432; estimated_required=519589
+[tactical] sending 0 images; max_tokens=20000; read timeout=3600.0s; thinking=off; diagnostics=/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/runs/model_debug/20261201T013208_tactical_bd68fa8d
+
+[tactical] 1936s; reasoning chars=0; final chars=0
+{
+  "status": "ok",
+  "summary": "The player executed a competent defensive reset and fight initiation but made two consequential errors regarding sustain timing and engagement discipline. The first error was initiating a Shield Cell while under active fire and without established cover or threat suppression, violating the 'heal behind usable cover' doctrine [coach.fight.heal.v1]. The second was switching to melee immediately after breaking an enemy shield without confirming the kill or having a safe fallback, risking exposure to the remaining squad. These decisions were likely driven by the visible 'LOW AMMO' state and the pressure of the fight rather than poor mechanical skill.",
+ 
+[tactical] 1951s; reasoning chars=0; final chars=692
+ "events": [
+    {
+      "claim": "Initiating Shield Cell while exposed and under fire is unsafe.",
+      "evidence_ids": [
+        "vis_104_36",
+        "vis_112_41",
+        "vis_117_38"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "claim": "Switching to melee immediately after shield break without a confirmed kill or clear path is risky.",
+      "evidence_ids": [
+        "vis_42
+[tactical] 1966s; reasoning chars=0; final chars=1084
+9_128",
+        "vis_431_130"
+      ],
+      "confidence": 0.85
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Prioritize shield regeneration using a Syringe or Shield Cell *only* after securing cover (e.g., behind the display counters or inside the building) and establishing threat suppression with your team, rather than healing while moving through open doorways.",
+      "evidence_ids": [
+        "vis_30_10",
+        "vis_30_11
+[tactical] 1981s; reasoning chars=0; final chars=1525
+"
+      ],
+      "knowledge_chunk_ids": [
+        "coach.fight.heal.v1",
+        "coach.fight.team_awareness.v1"
+      ],
+      "confidence": 0.95
+    },
+    {
+      "text": "When an enemy shield is broken and ammo is low, switch to a secondary weapon (Mastiff) or continue firing the Flatline from cover rather than committing to a melee attack unless the enemy is visibly out of range or downed.",
+      "evidence_ids": [
+        "vis_38_18",
+
+[tactical] 1996s; reasoning chars=0; final chars=1970
+        "vis_429_128"
+      ],
+      "knowledge_chunk_ids": [
+        "coach.fight.movement_disruption.v1"
+      ],
+      "confidence": 0.9
+    }
+  ],
+  "uncertainties": [
+    "Exact distance of the enemy from the player during the Shield Cell usage.",
+    "Whether the player had a clear line of sight to a safe retreat route at the moment of the melee switch.",
+    "The specific inventory state (e.g., remaining ammo count) of the Flatline and Mastiff at the critical moments."
+
+[tactical] 2011s; reasoning chars=0; final chars=2451
+  ],
+  "errors": []
+}
+[tactical] finish=stop; usage={'completion_tokens': 673, 'prompt_tokens': 498582, 'total_tokens': 499255, 'prompt_tokens_details': {'cached_tokens': 0}}; saved /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/runs/model_debug/20261201T013208_tactical_bd68fa8d/final.txt
+{
+  "status": "partial",
+  "report": "runs/fight4_yarn_768k/report.json"
+}

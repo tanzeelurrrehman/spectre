@@ -1,0 +1,12 @@
+results /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/runs/verification
+{
+  "passed": 25,
+  "total": 25,
+  "retrieval": {
+    "recall_at_5": 1.0,
+    "precision_at_5": 0.2666666666666667,
+    "mrr": 1.0,
+    "ndcg_at_5": 1.0,
+    "zero_result_correctness": 1.0
+  }
+}

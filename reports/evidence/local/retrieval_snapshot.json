@@ -1,0 +1,352 @@
+{
+  "status": "ok",
+  "chunks": [
+    {
+      "title": "Player state evidence",
+      "text": "A downed state differs from elimination. HUD bars alone may be misread; require distinct evidence for downed or deathboxed state.",
+      "category": "hud_semantics",
+      "entities": [
+        "downed",
+        "deathbox",
+        "alive"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "hud.downed.v1",
+      "score": 0.57994
+    },
+    {
+      "title": "Pre-aim, damage trade and immediate recovery",
+      "text": "Author favors pre-aiming from cover, brief damage trades, returning behind cover and starting a heal as early as safely possible during the retreat. Small shield recovery can change the next engagement even when a player is low on flesh health; do not evaluate aggression using HP alone. An opponent may underestimate recovery, but mental state is not directly observable. Applicable healing upgrades or amps can accelerate recovery only when confirmed. Cancel or delay healing if the enemy can reach or shoot the player before it is safe; do not invent exact healing durations or HP thresholds.",
+      "category": "coaching_tactics",
+      "entities": [
+        "heal",
+        "cover",
+        "shield cell",
+        "syringe",
+        "Wattson"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.heal_tempo.v1",
+      "score": 0.77793
+    },
+    {
+      "title": "Final three squads risk reassessment",
+      "text": "Author prefers aggressive play earlier in the match. When three squads remain, deliberately reassess map, enemy positions and the most defensible attack route, taking particular care against the final opposing squad. Earlier aggression does not remove the need for safe angles; late-game caution does not mean refusing a favorable fight. Do not infer remaining squads, safe positions or off-screen enemies without evidence. Evaluate actual cover and exposure rather than automatically abandoning favorable terrain on low health.",
+      "category": "coaching_macro",
+      "entities": [
+        "endgame",
+        "three squads",
+        "final squad",
+        "enemy positions"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.macro.final_three.v1",
+      "score": 0.48227
+    },
+    {
+      "title": "Ranked trio coverage",
+      "text": "Preferred trio Wattson + Gibraltar + Wraith. Slot 1 control/fortification: Wattson or Catalyst. Slot 2 instant protection: Gibraltar or Newcastle. Slot 3 escape: Wraith, Alter or Ash. Alter/Pathfinder can offer information with applicable recon upgrades. Favor complementary functions over fixed class labels.",
+      "category": "coaching_roles",
+      "entities": [
+        "Wattson",
+        "Catalyst",
+        "Gibraltar",
+        "Newcastle",
+        "Wraith",
+        "Alter",
+        "Ash",
+        "Pathfinder"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.role.trio.v1",
+      "score": 0.51509
+    },
+    {
+      "title": "Magazine and reserve",
+      "text": "Loaded rounds and reserve ammunition are different. Associate the display with the active slot; magazine fullness needs patch and configuration evidence.",
+      "category": "hud_semantics",
+      "entities": [
+        "ammo",
+        "magazine",
+        "reserve"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "hud.ammo.v1",
+      "score": 0.52482
+    },
+    {
+      "title": "Heal in combat behind cover",
+      "text": "Author favors repeated shoot/heal/shoot/heal cycles behind nearby usable cover, rather than always leaving the fight for a distant safe zone. Small heals can preserve tempo, especially with applicable Wattson healing upgrades. Check actual cover and timing; under immediate fire or without safe line-of-sight break, do not blindly heal.",
+      "category": "coaching_tactics",
+      "entities": [
+        "health",
+        "shield",
+        "healing",
+        "cover",
+        "Wattson"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.heal.v1",
+      "score": 0.71964
+    },
+    {
+      "title": "Post-fight reset order",
+      "text": "Author\u2019s firm default after a fight: instant armor swap, then revive, then heal. This is the requested order when accessible and safe; if a threat is still active or the swap is unavailable, call that uncertainty rather than claim reset happened. Loot and reposition after immediate recovery; author did not specify reload ordering.",
+      "category": "coaching_macro",
+      "entities": [
+        "armor swap",
+        "revive",
+        "heal",
+        "post fight"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.macro.reset.v1",
+      "score": 0.4646
+    },
+    {
+      "title": "Second entry and flexible roles",
+      "text": "Any proficient legend can follow an entry and trade damage. Choose according to other player preferences. Legend class does not dictate combat role; IGL is a mindset/decision skill, not a legend pick.",
+      "category": "coaching_roles",
+      "entities": [
+        "second entry",
+        "IGL",
+        "flex"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.role.second.v1",
+      "score": 0.32347
+    },
+    {
+      "title": "Partial observability",
+      "text": "An off-screen opponent is not confirmed absent; sampled frames cannot establish events between frames without additional evidence.",
+      "category": "hud_semantics",
+      "entities": [
+        "visibility",
+        "enemy",
+        "frames"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "evidence.visibility.v1",
+      "score": 0.50572
+    },
+    {
+      "title": "Dynamic teammate readiness and off-angles",
+      "text": "A teammate who was next to the player may have taken heavy damage, retreated or started healing. Reassess actual support before committing to a push or off-angle. Create different angles and isolate enemies through movement when feasible; avoid assuming an ally can trade if they cannot reach or see the fight in time. There is no universal safe teammate distance in the interview. Judge separation by terrain, line of sight, route and current readiness, and preserve an escape or return option.",
+      "category": "coaching_tactics",
+      "entities": [
+        "teammate",
+        "team spacing",
+        "crossfire",
+        "off angle"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.team_awareness.v1",
+      "score": 0.67642
+    },
+    {
+      "title": "Narrow-side ring rotation",
+      "text": "When a known next ring lies inside the current ring, author generally favors rotating on the side where the two boundaries are closest. The rationale is that fewer teams may need to travel through that smaller area, whereas the wide side may converge multiple rotations. This is a heuristic, not proof of enemy locations or a universal rule. Consider actual terrain, chokepoints, time, observed teams, available mobility and applicable scan information; rotate earlier when mountains or other barriers restrict paths. Do not assume scan access, ring geometry or enemy counts from missing evidence.",
+      "category": "coaching_macro",
+      "entities": [
+        "ring",
+        "zone",
+        "rotation",
+        "next circle"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.macro.ring_narrow_side.v1",
+      "score": 0.43491
+    },
+    {
+      "title": "Solo queue and beginner",
+      "text": "Solo queue: choose proficiency first; Alter, Wraith and Pathfinder are preferred independent mobility options. For true solo, skirmishers are natural candidates, but experienced Wattson play is viable. Beginners should participate in fights; camera-dependent play is not the author\u2019s preference. No blanket legend prohibition.",
+      "category": "coaching_roles",
+      "entities": [
+        "Alter",
+        "Wraith",
+        "Pathfinder",
+        "Wattson",
+        "Crypto",
+        "solo queue"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.role.solo.v1",
+      "score": 0.3013
+    },
+    {
+      "title": "Healing under pursuit and weapon draw timing",
+      "text": "Author heals behind usable cover, not next to an immediate enemy. When an enemy reaches or can attack the player during a heal, author generally cancels even very near completion to draw a weapon and fight. If distance and approach time plausibly permit finishing the heal and drawing the weapon before the threat arrives, completing it can be a calculated risk. Account for nonzero weapon draw time, not only heal time remaining. Half-second and one-second examples are illustrative, never fixed thresholds. Do not infer approach timing, cover, heal completion or the player\u2019s intent when evidence is inadequate.",
+      "category": "coaching_tactics",
+      "entities": [
+        "heal",
+        "battery",
+        "medkit",
+        "enemy approach"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.heal_interrupt.v1",
+      "score": 0.66396
+    },
+    {
+      "title": "Aggressive entry fragger",
+      "text": "Prefer Alter or Wraith for damage initiation followed by rapid phase/portal disengagement; other Skirmishers can work. Entry means make an opening and return safely, not force a solo fight. Experienced players may entry with Wattson.",
+      "category": "coaching_roles",
+      "entities": [
+        "Alter",
+        "Wraith",
+        "entry fragger"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.role.entry.v1",
+      "score": 0.27023
+    },
+    {
+      "title": "Mechanical movement and surprise angles",
+      "text": "Author uses mechanical movement to compensate for weaker aim, including fatigue wall bounces to change angle unexpectedly and create a close-range burst opportunity. Prefer useful cover and controlled exposure; movement is an option when terrain and player ability support it, not a substitute for cover in every fight. Against mechanically superior coordinated opponents, seek sequential engagements and brief damage windows rather than accepting a simultaneous aim duel. Opponent panic is a possible effect, not a confirmed mental state or a guaranteed result.",
+      "category": "coaching_tactics",
+      "entities": [
+        "movement",
+        "fatigue wall bounce",
+        "shotgun",
+        "aim"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.movement_disruption.v1",
+      "score": 0.55974
+    }
+  ],
+  "query": "player health low health (red screen, 'LOW HEALTH' indicator) player action using syringe (healing in progress) environment indoor retail space with display counters and bicycle wall art ui notification position revealed notification visible teammate state visible and moving near left counter environment Conduit jammer active (blue/purple visual effect) teammate state visible on right side player action syringe use completed (prompt to pick up node appears) environment Cataly",
+  "error": null,
+  "corpus_hash": "159f34cc7b7822569725a08fc027b2e885096d6e91a7b5025466155d71bb0cea",
+  "groups": [
+    {
+      "group": "evidence_rules",
+      "status": "ok",
+      "ids": [
+        "hud.downed.v1",
+        "hud.ammo.v1",
+        "evidence.visibility.v1"
+      ]
+    },
+    {
+      "group": "tactical_doctrine",
+      "status": "ok",
+      "ids": [
+        "coach.fight.heal_tempo.v1",
+        "coach.fight.heal.v1",
+        "coach.fight.team_awareness.v1",
+        "coach.fight.heal_interrupt.v1",
+        "coach.fight.movement_disruption.v1"
+      ]
+    },
+    {
+      "group": "macro_doctrine",
+      "status": "ok",
+      "ids": [
+        "coach.macro.final_three.v1",
+        "coach.macro.reset.v1",
+        "coach.macro.ring_narrow_side.v1"
+      ]
+    },
+    {
+      "group": "legend_context",
+      "status": "ok",
+      "ids": [
+        "coach.role.trio.v1",
+        "coach.role.second.v1",
+        "coach.role.solo.v1",
+        "coach.role.entry.v1"
+      ]
+    }
+  ]
+}

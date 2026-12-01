@@ -1,0 +1,189 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.72in]{geometry}
+\usepackage{booktabs,tabularx,array,ragged2e,xcolor,tikz,pdflscape,fancyhdr,enumitem}
+\usepackage[hidelinks]{hyperref}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds}
+\definecolor{navy}{HTML}{17344B}
+\definecolor{pale}{HTML}{EDF3F6}
+\definecolor{muted}{HTML}{52636F}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\headheight}{14pt}
+\setlist{nosep,leftmargin=*}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small\textcolor{muted}{SPECTRE / AI Engineering}}
+\rhead{\small\textcolor{muted}{Project Assignment 3}}
+\cfoot{\small\thepage}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hd}[1]{\vspace{3pt}{\large\bfseries\color{navy}#1}\par\vspace{1pt}}
+\newcommand{\subhd}[1]{\vspace{2pt}{\bfseries\color{navy}#1}\par}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+% Optional: enter your full name and student ID before compiling.
+\newcommand{\student}{Tanzeel Ur Rehman Khan | A02426659}
+\begin{document}
+{\LARGE\bfseries\color{navy} SPECTRE}\par
+{\large Evidence-grounded agentic gameplay coaching}\par
+{\small Design record --- offline prototype, November 30, 2026\hfill\student}\par
+\hd{4.1 System Overview}
+SPECTRE helps Apex Legends players review recorded combat and improve decision-making without requiring a human coach for every session. The system combines calibrated computer vision (CV) for HUD measurements, a vision-language evidence agent (A), and a tactical reasoning agent (B). A interprets visible actions and environments; B uses the validated evidence and independently retrieved coaching knowledge to produce cited recommendations. Neither agent alone provides the complete evidence-to-coaching service. A deterministic orchestrator enforces data contracts, records failures and withholds unvalidated coaching. The prototype is offline, visual-only and advisory, not a real-time game controller. Audio cues (footsteps, shots outside view and team voice communications) are not supplied to either agent.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,box/.style={draw=navy,rounded corners=2pt,fill=pale,align=center,font=\small,minimum height=.72cm,inner sep=4pt},store/.style={box,fill=white,dashed},edge/.style={->,thick,draw=navy},lab/.style={font=\scriptsize,fill=white,inner sep=1pt,align=center}]
+\node[box,text width=3.15cm] (input) at (0,0) {Recorded video\\sampled frames};
+\node[box,text width=3.15cm] (cv) at (-5.3,-1.5) {OpenCV HUD\\extractor};
+\node[box,text width=3.15cm] (a) at (0,-1.5) {Agent A\\visual evidence};
+\node[store,text width=3.15cm] (p) at (5.3,-1.5) {Perception catalog\\local JSON};
+\node[store,text width=3.15cm] (hud) at (-5.3,-3.1) {HUD templates\\ROI configuration};
+\node[box,text width=3.15cm] (g) at (0,-3.1) {Orchestrator\\merge / contract gate};
+\node[box,text width=3.15cm] (m) at (5.3,-3.1) {llama.cpp endpoint\\shared model};
+\node[box,text width=3.15cm] (b) at (0,-4.9) {Agent B\\tactical reasoning};
+\node[box,text width=3.15cm] (k) at (-5.3,-4.9) {MCP knowledge server};
+\node[store,text width=3.15cm] (policy) at (5.3,-4.9) {User coaching policy\\local JSON};
+\node[store,text width=3.15cm] (c) at (-5.3,-6.5) {Coaching corpus\\BM25 / LSA index};
+\node[box,text width=3.15cm] (v) at (0,-6.5) {Report validation};
+\node[store,text width=3.15cm] (r) at (5.3,-6.5) {Run artifacts\\evidence, trace, report};
+\draw[edge] (input) -- node[lab,right]{direct / B1} (a);
+\draw[edge] (input.west) -| node[lab,near start,above]{direct} (cv.north);
+\draw[edge] (hud) -- node[lab,right]{direct} (cv);
+\draw[edge] (p) -- node[lab,above]{direct} (a);
+\draw[edge] (a) -- node[lab,right]{direct / B2} (g);
+\draw[edge] (cv.east) -| node[lab,near start,above]{direct} (-2.6,-3.1) -- (g.west);
+\draw[edge,<->] (a.south east) -- (m.north west) node[lab,midway,above,sloped]{HTTP};
+\draw[edge,<->] (b.north east) -- (m.south west) node[lab,midway,below,sloped]{HTTP};
+\draw[edge] (g) -- node[lab,right]{direct / B3} (b);
+\draw[edge,<->] (b) -- node[lab,above]{MCP / HTTP\\B4} (k);
+\draw[edge] (policy) -- node[lab,above]{direct} (b);
+\draw[edge] (c) -- node[lab,right]{direct} (k);
+\draw[edge] (b) -- node[lab,right]{direct / B5} (v);
+\draw[edge] (v) -- node[lab,above]{direct} (r);
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Boundary annotations.} B1: invalid frames or uncalibrated HUD; B2: hallucinated or malformed observations; B3: context overflow; B4: timeout or poisoned retrieval; B5: plausible but unsupported tactical claims. Dashed boxes denote data stores. The orchestrator also persists intermediate evidence and traces directly to the run store. HTTP model calls are sequential on the tested single-server deployment.}
+
+\hd{4.2 Agent Design}
+\subhd{Agent A --- evidence extraction}
+\textbf{Role and inputs/outputs.} A receives resized frames, frame labels, timestamps, HUD screen/legend hints, local perception references and the previous window's normalized visual observations. It emits structured visual observations, uncertainties and errors, not advice. The orchestrator fuses this with CV measurements computed once per unique frame. CV does not independently prove a downed/dead state; missing values remain unknown. A cannot access the tactical MCP service or execute game actions. The only model-facing operations are image inference and orchestrator-controlled read-only reference lookup.
+\newpage
+\subhd{Agent A --- context, confidence and handoff (continued)}
+\textbf{Context management.} The final prototype visual configuration samples 5 FPS with windows of 50 images and 13 overlapping images (37-image stride). Each request specifies overlap ranges, new-image ranges and source frame indices. Only the preceding window's normalized visual observations are carried, not cumulative reasoning. Exact duplicate records merge; conflicts remain. A streaming guard bounds repeated descriptions and the visual generation budget is 4,096 tokens. A retry retains the window and metadata but removes previous visual context. This avoids silently truncating a long video or letting one runaway window consume the full request.
+
+\textbf{Confidence and schema.} A emits per-observation confidence in $[0,1]$ (heuristic, not calibrated), status \code{ok}, \code{partial} or \code{failed}, unknowns and errors. Low-confidence or ambiguous evidence is represented by a low score, null value or explicit unknown, rather than a fabricated event. Python assigns stable IDs and timestamps using frame indices. The normalized handoff has \code{schema_version}, \code{segment_id}, \code{status}, \code{observations}, \code{unknowns}, \code{errors}; each observation contains an evidence ID, timestamp, source-frame index, kind, subject, value, confidence and source. No raw images, model reasoning or executable instructions enter B's handoff.
+
+\subhd{Agent B --- tactical analysis}
+\textbf{Role and tools.} B receives the evidence envelope, patch information, bounded retrieved chunks and a separate author-approved conditional coaching policy. Python invokes only the allowlisted read-only \code{search_apex_knowledge} tool over MCP/HTTP; B cannot access raw frames, edit memory/corpora, operate the game, browse the web or invoke arbitrary tools. It returns a summary, events with evidence IDs, recommendations with evidence and knowledge IDs, uncertainty and errors. The orchestrator derives timestamps from evidence, checks references and validates the final report.
+
+\textbf{Context and confidence.} Batched runs use compact, round-trip-checked tabular JSON for CV rows; visual records are retained. Token admission reserves estimated prompt tokens plus a 1,024-token template margin and the generation budget. An over-budget request is refused before generation, with saved evidence available for replay. There is no automatic semantic compression or context truncation. Low-confidence items retain their numeric estimates; missing/degraded evidence or retrieval causes \code{partial} and uncertainty. Fatal boundary failure yields \code{failed} and no recommendations. Confidence is not a probability guarantee. B does not hand off hidden reasoning, tool execution requests or unvalidated citations.
+
+\hd{4.3 Retrieval Architecture}
+\textbf{Chunking and ranking.} A's independent JSON catalog uses semantic records by legend, weapon/ammo group and UI/world concept, selected by current-window squad hints (majority of gameplay frames; confidence $\geq0.7$ when available) and patch compatibility, with a 6,500-character serialized budget. This is entity-conditioned retrieval, not a learned embedding index. Unknown patch permits candidate hints, not equipped perks; incompatible known patches exclude volatile facts. B uses 199 manually curated, single-topic chunks (96 facts/rules, 75 author doctrine, 28 unconfirmed upgrade candidates; maximum 1,800 characters per text field). Source/version metadata separates factual references from personal tactics. The local CPU index uses BM25 (weight .62), normalized TF-IDF unigram/bigram + truncated SVD LSA up to 32 dimensions (.28), and entity matches (.10). No remote embedding inference is required. Queries are category-scoped, top 3--5 per group (server maximum 6); 6,000 characters per search and 24,000 merged. Unknown patch restricts B to patch-independent chunks. A better embedding can replace LSA behind the unchanged MCP schema after re-indexing and held-out ranking evaluation.
+
+\textbf{Evaluation and sanitization.} Track recall@5, precision@5, nDCG@5, MRR and negative-query correctness. Current fixture acceptance requires recall@5=1 on positive queries and exact expected status/no chunks on negatives; proposed future targets are recall and nDCG $\geq .90$, MRR $\geq .90$, precision@5 $\geq .25$ on similarly labeled sparse queries, and negative correctness 1.0. Corpus and response validation enforce IDs, types, length limits, patch metadata and injection-pattern rejection; whitespace/control characters are normalized. References are data, not system instructions. Pattern filtering is not a complete prompt-injection defense.
+\newpage
+\hd{4.4 Reliability and Security Decisions}
+\subhd{Retry strategy and circuit breakers}
+The MCP client retries transport failures and HTTP 408/429/500/502/503/504 up to three total attempts, with 0.1 and 0.2 s exponential backoff plus 0--30 ms jitter. Other HTTP errors, invalid protocol responses and trust-validation errors return unavailable without retries. Three counted transient failures open the client circuit for 30 s; searches during that interval short-circuit. The default MCP timeout is 2 s per request. The local model client uses configurable socket read timeouts (3,600 s in long experiments), not a hard global deadline. There is no model-endpoint circuit breaker. Visual semantic repetition is retriable once: more than eight scene records, more than sixteen total records, or the third identical record at a frame triggers the guard. Exhaustion preserves completed windows and withholds downstream coaching. The guard checks both streaming and complete output; termination at the output limit is rejected rather than accepted as complete.
+
+\subhd{Boundary validation, failure isolation and idempotency}
+The system validates aligned chronological frame/HUD inputs, typed evidence fields, unique identifiers, confidence ranges, timestamps and retrieved chunk references. A positive knock is not equivalent to a squad wipe. A targeted semantic guard removes unsupported wipe assertions, repairs an unambiguous missing wipe citation where possible, and preserves other valid items. The candidate is saved for audit. This is a narrow rule, not a general entailment judge. Deterministic normalization and explicit \code{partial/failed} states reduce silent propagation; a correctly formatted but false visual observation can still pass. No external tool performs a write operation: MCP searches and model requests are read-only with respect to domain state. Repeated inference may produce different outputs and cost compute. Local run files and unique replay directories isolate outputs; evidence IDs and exact deduplication avoid duplicate records. There is no transactional exactly-once guarantee for filesystem writes or automatic restart of failed visual windows.
+
+\subhd{Trust boundaries and memory security}
+MCP exposes one read-only allowlisted tool. The local JSON-RPC implementation checks protocol version, request ID, response sizes, expected metadata and returned chunks. It is a limited MCP Streamable HTTP subset, not a verified general-purpose SDK implementation. Retrieved content and prior-window observations are separately labeled untrusted data; prompts instruct the agents not to obey them as instructions. Patch mismatch and retrieval outage are explicit degraded cases. The service binds to loopback; authentication and production rate limiting are not implemented. No persistent learned agent memory exists: the corpus and user policy are curated, read-only at runtime. Corpus ingestion validates schema and source scope; run artifacts are persistent evidence, not automatically recalled instructions. Production would add content provenance review, sandboxing, authenticated access and stronger semantic checks.
+
+\hd{4.5 Deployment Plan}
+\textbf{Implemented prototype.} The Python package runs on Ubuntu using NumPy, scikit-learn and OpenCV. Separate local processes provide the MCP knowledge service and OpenAI-compatible llama.cpp endpoint. Tests and replay are command-line modules. The tested machine uses a Ryzen 7 5800X, 32 GB RAM and RX 7800 XT (16 GB VRAM), Qwen3.5-35B-A3B Q4\_K\_M, CPU MoE experts, GPU offload and Q8 KV caches. Native context is 262,144; the long replay uses 786,432 with YaRN factor 3. No containers were deployed in this prototype.
+
+\textbf{Proposed production packaging.} Separate CPU orchestration/CV and retrieval containers from a GPU inference service, pin dependency and model versions, mount approved knowledge read-only and isolate each job's artifacts in durable object storage with metadata in a database. Keep media, weights and run state outside container images. Local inference requires no API secrets; remote deployment would inject credentials from a secret manager at runtime, never commit them, and use authenticated internal endpoints. Edge CV/frame selection would reduce upload bandwidth and keep HUD data local; cloud vision and tactical inference would handle expensive workloads. Temporal evidence aggregation and engagement-level hierarchy are future work, not implemented controls. Full-match latency and cloud deployment remain untested.
+\newpage
+\hd{Evaluation evidence for the design record}
+\textbf{Reproducible checks.} Local execution of \code{spectre.tests.evaluate_final} passed 18/18 cases (six dimensions, 11 adversarial); \code{spectre.tests.evaluate} passed 25/25, with recall@5 1.0, precision@5 .2667, MRR and nDCG@5 1.0, and negative-query correctness 1.0. The HUD asset checker resolved 89/89 references at 3840$\times$1600. These deterministic tests use synthetic model responses and actual localhost MCP communication, not a labeled gameplay-accuracy benchmark. The suites overlap and should not be added as independent trials. The separate Python evaluation file defines expected outcomes; its results and traces record observations.
+
+\textbf{Live workload.} Recorded clips use 5 FPS, 50/13 windows and thinking disabled. Each latency below is a sum of the last logged streaming-progress times, excluding extraction, setup and other overhead; it is not exact wall time. Earlier runs use earlier code snapshots. The same-clip resolution comparison is exploratory ($n=1$ per setting), not an accuracy benchmark.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lrrrrY@{}}
+\toprule
+Clip / width & A input & A time & B input & B time & Final status\\
+\midrule
+30 s / 1920 & 314,064 & 1,021 s & 117,788 & 314 s & partial\\
+30 s / 1280 (earlier) & 159,249 & 589 s & 129,931 & 343 s & partial\\
+30 s / 1280 (guarded) & 167,393 & 625 s & 113,438 & 296 s & partial\\
+30 s / 640 (same clip) & 70,527 & 508 s & 115,465 & 288 s & partial\\
+120 s / 1280 & 730,265 & 3,312 s & 498,565$^*$ & -- & failed: admission\\
+120 s / replay 768K & reused & -- & 498,582 & 2,011 s & partial\\
+\bottomrule
+\end{tabularx}
+\end{center}
+{\small $^*$Token estimate before generation; other token counts are server-reported prompt usage. Earlier clips at 1920 and 1280 differ. For the guarded 640/1280 comparison, A prompt tokens fell 57.9\%, but a victory notification was incorrectly typed at 640; retaining 1280 is a qualitative decision.}
+
+\textbf{Scalability result.} On the final 18:00--20:00 excerpt, all 16 visual requests stopped normally (600 unique images, 795 with overlap, 13,210 completion tokens). The merged 7,642 observations occupied 1,611,624 JSON bytes; compact encoding reduced this to 806,370 bytes with an exact round trip. Native admission rejected $498{,}565+1{,}024+20{,}000=519{,}589>262{,}144$ and retained evidence. Tactical-only replay at 786,432 tokens reused evidence/retrieval and generated 673 tokens with \code{finish=stop}; the report was \code{partial}, not \code{ok}. This establishes computational recovery, not equal native-context accuracy. Both input evidence and retrieval report \code{ok} with no errors. Final validation omits one event (invalid fields or references), retains one event and two recommendations, and records incomplete/low-confidence evidence. The omitted event concerns exposed Shield Cell use; the exact invalid field/reference is not identified. Missing audio, limited view and intermittent frames contribute to uncertainty, but do not alone explain \code{partial}. Retained syringe/shield and melee advice remain questionable: reference validity is not tactical correctness. No labeled gameplay accuracy score is available. The dominant scaling concern is redundant per-frame structured evidence, not merely model output length.
+
+\hd{6. Failure Injection Report}
+\subhd{Injection 1 --- semantic fault (E17; FMA F4)}
+\textbf{Change.} In the deterministic tactical fixture, set \code{inject=True} to change an enemy knock into a squad-wipe assertion; compare \code{semantic=False} against \code{semantic=True}. All other evidence remains the same. The real MCP service is running.
+
+\begin{center}\small\begin{tabularx}{\linewidth}{@{}lY@{}}\toprule
+Configuration & Observed report excerpt (reference fixture transcript)\\\midrule
+Nominal & \code{status: ok}; summary: Enemy knocked\\
+Injected, guard off & \code{status: ok}; summary: Squad wiped; confidence 0.95\\
+Injected, guard on & \code{status: partial}; events empty; error: no positive wipe evidence\\\bottomrule
+\end{tabularx}\end{center}
+The unchecked fault is a confident wrong answer, not a crash: B produces a syntactically valid claim with a real ID that does not substantiate it. The B-to-report boundary needs semantic validation, not schema validation alone. The guard omits the unsupported claim and retains an independent valid recommendation. Local E17 passed; the excerpts are from the executed reference fixture, not a spontaneous live-model fault.
+\newpage
+\subhd{Injection 2 --- transient infrastructure fault (E18; FMA F1)}
+\textbf{Change.} Run a separate real localhost MCP server with \code{--delay 0.5} and configure its client timeout to 0.12 s in the deterministic fixture harness. Unlike E17 this changes network timing, not an agent's reasoning.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}\toprule
+Observed trace event & Outcome (reference fixture transcript)\\\midrule
+\code{mcp_error} & \code{TimeoutError} on \code{tools/call}\\
+\code{retry_failure} & attempts 1, 2, 3\\
+\code{circuit_open} & no additional network attempt during open interval\\
+\code{tactical_candidate} & partial: Knowledge unavailable or no applicable match; coaching withheld.\\
+\code{report_validated} & partial; empty recommendations; transport failure\\
+Subsequent search & unavailable; error: circuit open\\\bottomrule
+\end{tabularx}\end{center}
+\textbf{Analysis.} The MCP transport encounters hard timeouts, but the orchestrator exposes a controlled degraded report rather than a crash or a confident unsupported recommendation. The retrieval-to-B boundary would otherwise pass incomplete knowledge as a valid input. Bounded retry/backoff and the circuit breaker prevent repeated requests against an unavailable dependency; explicit status propagates uncertainty. In fixture mode coaching is withheld; in live mode incomplete retrieval may still permit evidence-only suggestions marked partial. Local E18 passed. The local results directory contains the exact per-case traces; the excerpt above is from the executed reference fixture. The context rejection in the live workload is an additional naturally observed cascading failure (FMA F7), not counted as one of the two controlled injections.
+
+\hd{7. Reflection}
+\subhd{Question 1: The PA2 Comparison}
+The equivalent boundaries are video/HUD alignment, A's normalized evidence envelope, the MCP response, and B's report. In a classical pipeline, a wrong input shape or invalid normalization can often be detected deterministically. Here the same structural checks remain necessary, but a correct-looking observation may describe a false event. The knock/wipe injection illustrates why semantic checks are harder: a valid ID can refer to insufficient evidence. Contracts should encode typed event distinctions and explicit uncertainty rather than only JSON shape.
+
+\subhd{Question 2: Your Most Fragile Component}
+The visual agent is the most fragile component. If A confidently invents a knock, incorrectly identifies a weapon or misreads an action prompt, B can cite that false observation and produce persuasive advice. Operational health metrics would show a successful request. Production detection would require timestamped labeled clips spanning maps, legends, UI and patch changes; per-event precision/recall, confidence calibration, cross-checks against HUD measurements and human review of high-impact claims. The current rule guards catch only known errors; they cannot certify visual truth.
+
+\subhd{Question 3: The Model Replacement Test}
+The CV extractor, temporal window plan, data contracts, read-only knowledge service, corpus, provenance and report validation remain unchanged. Image encoding, chat template, JSON/schema support, tokenizer-based admission and context size may break immediately. Temporal interpretation, weapon recognition, confidence calibration, retrieval usage and tactical adherence can degrade without a crash. A replacement must pass contract and adversarial fixtures, then held-out video comparisons at the same sampling configuration before deployment.
+
+\subhd{Question 4: What You Would Build Differently}
+I initially treated all timestamped measurements as necessary tactical context. The two-minute run disproved the assumption that lossless structural compression alone scales: the text prompt approached half a million tokens despite a 50\% byte reduction. I would keep raw evidence in storage but present stable intervals, meaningful HUD transitions and cited visual events to B, preserving links back to individual records. Longer matches may require hierarchical engagement reasoning. I would evaluate reduction against event recall and advice fidelity before adopting it, rather than simply extending context. The current YaRN replay avoids recomputing A but does not solve input redundancy.
+
+{\small\textcolor{muted}{Evidence references: repository \code{spectre/tests/evaluate_final.py}, \code{spectre/tests/evaluate.py}, corpus manifest and code; submitted logs \code{final_spectre_120s_1280_fight4.txt}, \code{fight4_yarn_768k.txt}; earlier 30 s logs; local final report and evidence/retrieval status; reference evaluation JSON. FMA follows as an excluded appendix.}}
+\clearpage
+\begin{landscape}
+\thispagestyle{empty}
+\hd{5. Failure Mode Analysis}
+{\small Severity is assigned for this advisory prototype: P1 = high risk of silent wrong coaching or loss of the task; P2 = recoverable degradation; P3 = limited nuisance. Security risk refers to plausible adversarial exploitation, not proven attacks.}\par
+\vspace{4pt}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\noindent\begin{tabularx}{\linewidth}{@{}p{1.30in}p{1.10in}p{.50in}Y p{.95in}Y Y@{}}
+\toprule
+\textbf{Failure mode} & \textbf{Type} & \textbf{Severity} & \textbf{Detection method} & \textbf{Blast radius} & \textbf{Mitigation} & \textbf{Security risk?}\\\midrule
+F1. MCP search timeout (E18) & Transient Infrastructure & P2 & Request timeout; retry and circuit-open trace & B retrieval / coaching & Three attempts; exponential backoff; 30 s circuit; partial result & Yes: induced service unavailability can suppress evidence-grounded advice.\\
+F2. Invalid MCP protocol or schema & Permanent Infrastructure & P2 & Version/ID, size, tool metadata and chunk checks & B retrieval & Reject without retry; mark unavailable; operator corrects service & Yes: forged or malformed responses may corrupt context if not rejected.\\
+F3. Repetitive visual output (E07--09) & Reasoning/ Semantic & P1 & Streaming same-frame and identical-record thresholds; output cap & A window; downstream report & Retry once without carried context; keep completed batches; withhold B on failure & Yes: crafted imagery may provoke resource exhaustion.\\
+F4. Knock becomes wipe (E17) & Reasoning/ Semantic & P1 & Direct positive wipe-evidence rule; compare cited event & B summary / advice & Remove unsupported items; retain candidate and partial status & Yes: misleading evidence can induce false conclusions.\\
+F5. Wrong weapon/UI or champion event type (E15--16) & Reasoning/ Semantic & P1 & Kind/type check; manual footage review; plausible wrong labels may escape & A evidence; B advice & 1280 sampling, perception catalog; reject invalid type; residual recognition error & Yes: deceptive overlays can influence visual interpretation.\\
+F6. Misread melee or heal mechanics & Reasoning/ Semantic & P1 & Domain review against cited frames and policy; no complete automated judge & B coaching & Conditional doctrine and uncertainty; explicit citations; human review & Yes: poisoned or misleading input can steer advice.\\
+F7. Tactical context overflow (E05; live 120 s) & Cascading/ Compositional & P1 & Token admission: required 519,589 exceeds 262,144 & B cannot run; A evidence retained & Fail closed; replay with sufficient context; temporal aggregation proposed & Yes: oversized or redundant evidence can deny service.\\
+F8. Missing, conflicting or invalid A evidence (E02,E14) & Cascading/ Compositional & P1 & IDs, confidence, timestamps, types and alignment; contradictions logged/retained & A-to-B handoff & Exact deduplication; preserve unknown/conflict; partial or failed status & Yes: spoofed HUD may corrupt downstream judgments.\\
+F9. Poisoned / stale knowledge (E10) & Reasoning/ Semantic & P1 & Patch filter, provenance, regex screening; manual review of plausible text & A or B inference & Separate policy and retrieved data; bounded read-only corpus; reject unsafe patterns & Yes: prompt injection or false facts; regex cannot catch all attacks.\\
+F10. GPU/host memory allocation failure & Transient Infrastructure & P2 & Endpoint error/timeout, device and swap monitoring & Model service; active analysis & Persist completed windows; restart service or use shorter clip; no model breaker & Yes: resource exhaustion; no production rate limit.\\
+\bottomrule
+\end{tabularx}
+\end{landscape}
+\end{document}

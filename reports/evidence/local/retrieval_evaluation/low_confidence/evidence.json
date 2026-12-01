@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "ok",
+  "observations": [
+    {
+      "evidence_id": "ev_001",
+      "timestamp_s": 4,
+      "kind": "enemy_knocked",
+      "subject": "enemy",
+      "value": true,
+      "confidence": 0.4,
+      "source": "operator_label",
+      "frame_index": null
+    }
+  ],
+  "unknowns": [],
+  "errors": []
+}

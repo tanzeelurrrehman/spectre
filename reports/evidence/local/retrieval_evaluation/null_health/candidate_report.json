@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "partial",
+  "summary": "Insufficient observations.",
+  "events": [],
+  "recommendations": [],
+  "uncertainties": [
+    "Missing observations"
+  ],
+  "errors": []
+}

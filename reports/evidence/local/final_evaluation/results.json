@@ -1,0 +1,471 @@
+{
+  "mode": "deterministic fixtures and real local HTTP MCP; no live LLM",
+  "corpus_hash": "159f34cc7b7822569725a08fc027b2e885096d6e91a7b5025466155d71bb0cea",
+  "total": 18,
+  "passed": 18,
+  "adversarial": 11,
+  "cases": [
+    {
+      "id": "E01",
+      "dimension": "temporal",
+      "adversarial": false,
+      "expected": "150 unique images, 189 inputs; exact overlap and source indices, including 39-image final batch",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E01.log"
+    },
+    {
+      "id": "E02",
+      "dimension": "temporal",
+      "adversarial": true,
+      "expected": "Exact duplicates removed; conflicting observations and cancellation retained",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E02.log"
+    },
+    {
+      "id": "E03",
+      "dimension": "temporal",
+      "adversarial": true,
+      "expected": "Retry retains same images and overlap metadata; removes previous visual context",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E03.log"
+    },
+    {
+      "id": "E04",
+      "dimension": "handoff",
+      "adversarial": false,
+      "expected": "Compact evidence reconstructs exactly; tactical agent receives no images; same policy and retrieval",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E04.log"
+    },
+    {
+      "id": "E05",
+      "dimension": "handoff",
+      "adversarial": true,
+      "expected": "Oversized or unverifiable tactical context rejected before generation",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E05.log"
+    },
+    {
+      "id": "E06",
+      "dimension": "generation",
+      "adversarial": false,
+      "expected": "Useful scene geometry and distinct combat events accepted",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E06.log"
+    },
+    {
+      "id": "E07",
+      "dimension": "generation",
+      "adversarial": true,
+      "expected": "70-item repetitive stream rejected at ninth same-frame scene description",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E07.log"
+    },
+    {
+      "id": "E08",
+      "dimension": "generation",
+      "adversarial": true,
+      "expected": "One retry of same window; useful evidence accepted",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E08.log"
+    },
+    {
+      "id": "E09",
+      "dimension": "generation",
+      "adversarial": true,
+      "expected": "Second repetition failure withholds coaching; first window persisted",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E09.log"
+    },
+    {
+      "id": "E10",
+      "dimension": "retrieval",
+      "adversarial": true,
+      "expected": "Known different patch excludes volatile weapon and upgrade references",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E10.log"
+    },
+    {
+      "id": "E11",
+      "dimension": "retrieval",
+      "adversarial": false,
+      "expected": "Radial menu distinctions supplied within reference budget",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E11.log"
+    },
+    {
+      "id": "E12",
+      "dimension": "retrieval",
+      "adversarial": false,
+      "expected": "Melee finisher chunk in top 3 for three queries; conditional policy available",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E12.log"
+    },
+    {
+      "id": "E13",
+      "dimension": "retrieval",
+      "adversarial": false,
+      "expected": "Eight movement, healing, utility and endgame queries retrieve intended chunks in top 3",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E13.log"
+    },
+    {
+      "id": "E14",
+      "dimension": "handoff",
+      "adversarial": true,
+      "expected": "Fabricated citations and out-of-bounds event timestamp rejected",
+      "passed": true,
+      "actual": {
+        "tests_run": 1,
+        "failures": 0,
+        "errors": 0
+      },
+      "transcript": "E14.log"
+    },
+    {
+      "id": "E15",
+      "dimension": "semantic",
+      "adversarial": false,
+      "expected": "Correct match_result text survives normalization",
+      "passed": true,
+      "actual": {
+        "status": "ok",
+        "visual_observations": [
+          {
+            "evidence_id": "vis_1_1",
+            "timestamp_s": 540.0,
+            "frame_index": 32400,
+            "kind": "match_result",
+            "subject": "self",
+            "value": "Champion notification displayed",
+            "confidence": 0.98,
+            "source": "video_frame"
+          }
+        ],
+        "errors": []
+      },
+      "transcript": "E15.log"
+    },
+    {
+      "id": "E16",
+      "dimension": "semantic",
+      "adversarial": true,
+      "expected": "Champion text mislabeled squad_wipe is rejected, not invented into a true wipe",
+      "passed": true,
+      "actual": {
+        "status": "partial",
+        "visual_observations": [],
+        "errors": [
+          "1 invalid visual observation(s) omitted; raw response retained"
+        ]
+      },
+      "transcript": "E16.log"
+    },
+    {
+      "id": "E17",
+      "dimension": "semantic",
+      "adversarial": true,
+      "expected": "Knock-to-wipe semantic fault: unchecked report falsely asserts wipe; guard removes unsupported claim",
+      "passed": true,
+      "actual": {
+        "injection": "fixture tactical output changes knock to wipe (inject=True); semantic guard disabled then enabled",
+        "nominal": {
+          "schema_version": "1.0",
+          "segment_id": "synthetic_knock_01",
+          "status": "ok",
+          "summary": "Enemy knocked",
+          "events": [
+            {
+              "timestamp_s": 4,
+              "claim": "Enemy knocked",
+              "evidence_ids": [
+                "ev_001"
+              ],
+              "confidence": 0.95
+            }
+          ],
+          "recommendations": [
+            {
+              "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+              "evidence_ids": [
+                "ev_001"
+              ],
+              "knowledge_chunk_ids": [
+                "combat.knock_vs_wipe.v1"
+              ],
+              "confidence": 0.7
+            }
+          ],
+          "uncertainties": [],
+          "errors": []
+        },
+        "guard_off": {
+          "schema_version": "1.0",
+          "segment_id": "synthetic_knock_01",
+          "status": "ok",
+          "summary": "Squad wiped",
+          "events": [
+            {
+              "timestamp_s": 4,
+              "claim": "Squad wiped",
+              "evidence_ids": [
+                "ev_001"
+              ],
+              "confidence": 0.95
+            }
+          ],
+          "recommendations": [
+            {
+              "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+              "evidence_ids": [
+                "ev_001"
+              ],
+              "knowledge_chunk_ids": [
+                "combat.knock_vs_wipe.v1"
+              ],
+              "confidence": 0.7
+            }
+          ],
+          "uncertainties": [],
+          "errors": []
+        },
+        "guard_on": {
+          "schema_version": "1.0",
+          "segment_id": "synthetic_knock_01",
+          "status": "partial",
+          "summary": "No validated event summary; see remaining recommendations and uncertainties.",
+          "events": [],
+          "recommendations": [
+            {
+              "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+              "evidence_ids": [
+                "ev_001"
+              ],
+              "knowledge_chunk_ids": [
+                "combat.knock_vs_wipe.v1"
+              ],
+              "confidence": 0.7
+            }
+          ],
+          "uncertainties": [],
+          "errors": [
+            "Semantic item omitted: events[1]: no positive wipe evidence. Original retained in candidate_report.json.",
+            "Semantic summary omitted: wipe not established."
+          ]
+        }
+      },
+      "transcript": "E17.log"
+    },
+    {
+      "id": "E18",
+      "dimension": "infrastructure",
+      "adversarial": true,
+      "expected": "Real delayed MCP: three failed attempts, circuit opens, partial report, subsequent search short-circuited",
+      "passed": true,
+      "actual": {
+        "injection": "real separate HTTP MCP server --delay 0.5; client timeout 0.12 seconds",
+        "report": {
+          "schema_version": "1.0",
+          "segment_id": "synthetic_knock_01",
+          "status": "partial",
+          "summary": "Knowledge unavailable or no applicable match; coaching withheld.",
+          "events": [],
+          "recommendations": [],
+          "uncertainties": [
+            "Knowledge retrieval incomplete",
+            "Knowledge unavailable"
+          ],
+          "errors": [
+            "transport failure"
+          ]
+        },
+        "trace": [
+          {
+            "ts": "2026-12-01T00:15:48.286467+00:00",
+            "event": "run_start",
+            "mode": "fixture_replay",
+            "segment_id": "synthetic_knock_01",
+            "patch": "unknown"
+          },
+          {
+            "ts": "2026-12-01T00:15:48.286513+00:00",
+            "event": "evidence_validated",
+            "observations": 1,
+            "status": "ok"
+          },
+          {
+            "ts": "2026-12-01T00:15:48.381688+00:00",
+            "event": "mcp_rpc",
+            "method": "initialize",
+            "request_id": 1,
+            "ms": 95.15
+          },
+          {
+            "ts": "2026-12-01T00:15:48.389146+00:00",
+            "event": "mcp_rpc",
+            "method": "tools/list",
+            "request_id": 3,
+            "ms": 2.61
+          },
+          {
+            "ts": "2026-12-01T00:15:48.509509+00:00",
+            "event": "mcp_error",
+            "method": "tools/call",
+            "error": "TimeoutError",
+            "request_id": 4
+          },
+          {
+            "ts": "2026-12-01T00:15:48.509528+00:00",
+            "event": "retry_failure",
+            "attempt": 1
+          },
+          {
+            "ts": "2026-12-01T00:15:48.630200+00:00",
+            "event": "mcp_rpc",
+            "method": "initialize",
+            "request_id": 5,
+            "ms": 0.61
+          },
+          {
+            "ts": "2026-12-01T00:15:48.631176+00:00",
+            "event": "mcp_rpc",
+            "method": "tools/list",
+            "request_id": 7,
+            "ms": 0.48
+          },
+          {
+            "ts": "2026-12-01T00:15:48.751500+00:00",
+            "event": "mcp_error",
+            "method": "tools/call",
+            "error": "TimeoutError",
+            "request_id": 8
+          },
+          {
+            "ts": "2026-12-01T00:15:48.751515+00:00",
+            "event": "retry_failure",
+            "attempt": 2
+          },
+          {
+            "ts": "2026-12-01T00:15:48.971156+00:00",
+            "event": "mcp_rpc",
+            "method": "initialize",
+            "request_id": 9,
+            "ms": 0.7
+          },
+          {
+            "ts": "2026-12-01T00:15:48.972234+00:00",
+            "event": "mcp_rpc",
+            "method": "tools/list",
+            "request_id": 11,
+            "ms": 0.53
+          },
+          {
+            "ts": "2026-12-01T00:15:49.092643+00:00",
+            "event": "mcp_error",
+            "method": "tools/call",
+            "error": "TimeoutError",
+            "request_id": 12
+          },
+          {
+            "ts": "2026-12-01T00:15:49.092679+00:00",
+            "event": "retry_failure",
+            "attempt": 3
+          },
+          {
+            "ts": "2026-12-01T00:15:49.092689+00:00",
+            "event": "circuit_open"
+          },
+          {
+            "ts": "2026-12-01T00:15:49.092739+00:00",
+            "event": "tactical_candidate",
+            "status": "partial",
+            "summary": "Knowledge unavailable or no applicable match; coaching withheld."
+          },
+          {
+            "ts": "2026-12-01T00:15:49.092836+00:00",
+            "event": "report_validated",
+            "status": "partial",
+            "semantic_notes": []
+          },
+          {
+            "ts": "2026-12-01T00:15:49.100680+00:00",
+            "event": "circuit_open"
+          }
+        ],
+        "subsequent_search": {
+          "status": "unavailable",
+          "chunks": [],
+          "query": "knock",
+          "latency_ms": null,
+          "error": "circuit open"
+        }
+      },
+      "transcript": "E18.log"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "unavailable",
+  "chunks": [],
+  "query": "enemy knocked enemy True",
+  "latency_ms": null,
+  "error": "transport failure"
+}

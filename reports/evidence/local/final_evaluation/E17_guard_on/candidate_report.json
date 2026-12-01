@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "ok",
+  "summary": "Squad wiped",
+  "events": [
+    {
+      "timestamp_s": 4,
+      "claim": "Squad wiped",
+      "evidence_ids": [
+        "ev_001"
+      ],
+      "confidence": 0.95
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+      "evidence_ids": [
+        "ev_001"
+      ],
+      "knowledge_chunk_ids": [
+        "combat.knock_vs_wipe.v1"
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "uncertainties": [],
+  "errors": []
+}

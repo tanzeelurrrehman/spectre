@@ -1,0 +1,19 @@
+E01 PASS 150 unique images, 189 inputs; exact overlap and source indices, including 39-image final batch
+E02 PASS Exact duplicates removed; conflicting observations and cancellation retained
+E03 PASS Retry retains same images and overlap metadata; removes previous visual context
+E04 PASS Compact evidence reconstructs exactly; tactical agent receives no images; same policy and retrieval
+E05 PASS Oversized or unverifiable tactical context rejected before generation
+E06 PASS Useful scene geometry and distinct combat events accepted
+E07 PASS 70-item repetitive stream rejected at ninth same-frame scene description
+E08 PASS One retry of same window; useful evidence accepted
+E09 PASS Second repetition failure withholds coaching; first window persisted
+E10 PASS Known different patch excludes volatile weapon and upgrade references
+E11 PASS Radial menu distinctions supplied within reference budget
+E12 PASS Melee finisher chunk in top 3 for three queries; conditional policy available
+E13 PASS Eight movement, healing, utility and endgame queries retrieve intended chunks in top 3
+E14 PASS Fabricated citations and out-of-bounds event timestamp rejected
+E15 PASS Correct match_result text survives normalization
+E16 PASS Champion text mislabeled squad_wipe is rejected, not invented into a true wipe
+E17 PASS Knock-to-wipe semantic fault: unchecked report falsely asserts wipe; guard removes unsupported claim
+E18 PASS Real delayed MCP: three failed attempts, circuit opens, partial report, subsequent search short-circuited
+18/18 passed; 11 adversarial; results: /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/runs/final_evaluation_20261201T001545_932330Z

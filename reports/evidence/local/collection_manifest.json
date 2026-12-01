@@ -1,0 +1,15 @@
+{
+  "source": "local existing run files; no inference rerun",
+  "copied": [
+    "logs/final_evaluation.txt",
+    "logs/retrieval_evaluation.txt",
+    "runs/final_evaluation_20261201T001545_932330Z",
+    "runs/verification",
+    "runs/gameplay_1e16bcc17d72/result/report.json",
+    "runs/fight4_yarn_768k/report.json",
+    "runs/fight4_yarn_768k/candidate_report.json",
+    "runs/fight4_yarn_768k/raw_candidate.json",
+    "runs/gameplay_1e16bcc17d72/result/retrieval.json"
+  ],
+  "missing_required": []
+}

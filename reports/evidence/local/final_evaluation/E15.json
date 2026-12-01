@@ -1,0 +1,228 @@
+{
+  "injected_observation": {
+    "frame": 1,
+    "kind": "match_result",
+    "subject": "self",
+    "value": "Champion notification displayed",
+    "confidence": 0.98
+  },
+  "normalized_evidence": {
+    "schema_version": "1.0",
+    "segment_id": "input",
+    "status": "ok",
+    "observations": [
+      {
+        "evidence_id": "cv_32400_environment_screen",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "screen",
+        "subject": "environment",
+        "value": "gameplay",
+        "confidence": 0.95,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_self_legend",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "legend",
+        "subject": "self",
+        "value": "Wattson",
+        "confidence": 0.91,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_self_health",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "health",
+        "subject": "self",
+        "value": 5,
+        "confidence": 0.91,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_self_shield",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "shield",
+        "subject": "self",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_teammate1_legend",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "legend",
+        "subject": "teammate1",
+        "value": "Bangalore",
+        "confidence": 0.92,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_teammate1_health",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "health",
+        "subject": "teammate1",
+        "value": 100,
+        "confidence": 0.91,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_teammate1_shield",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "shield",
+        "subject": "teammate1",
+        "value": 75,
+        "confidence": 0.5,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_teammate2_legend",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "legend",
+        "subject": "teammate2",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_teammate2_health",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "health",
+        "subject": "teammate2",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32400_teammate2_shield",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "shield",
+        "subject": "teammate2",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "vis_1_1",
+        "timestamp_s": 540.0,
+        "frame_index": 32400,
+        "kind": "match_result",
+        "subject": "self",
+        "value": "Champion notification displayed",
+        "confidence": 0.98,
+        "source": "video_frame"
+      },
+      {
+        "evidence_id": "cv_32430_environment_screen",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "screen",
+        "subject": "environment",
+        "value": "gameplay",
+        "confidence": 0.95,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_self_legend",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "legend",
+        "subject": "self",
+        "value": "Wattson",
+        "confidence": 0.91,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_self_health",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "health",
+        "subject": "self",
+        "value": 5,
+        "confidence": 0.91,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_self_shield",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "shield",
+        "subject": "self",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_teammate1_legend",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "legend",
+        "subject": "teammate1",
+        "value": "Bangalore",
+        "confidence": 0.92,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_teammate1_health",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "health",
+        "subject": "teammate1",
+        "value": 100,
+        "confidence": 0.91,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_teammate1_shield",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "shield",
+        "subject": "teammate1",
+        "value": 75,
+        "confidence": 0.5,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_teammate2_legend",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "legend",
+        "subject": "teammate2",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_teammate2_health",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "health",
+        "subject": "teammate2",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      },
+      {
+        "evidence_id": "cv_32430_teammate2_shield",
+        "timestamp_s": 540.5,
+        "frame_index": 32430,
+        "kind": "shield",
+        "subject": "teammate2",
+        "value": null,
+        "confidence": 0.0,
+        "source": "hud_extractor"
+      }
+    ],
+    "unknowns": [],
+    "errors": []
+  }
+}

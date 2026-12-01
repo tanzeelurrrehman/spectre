@@ -1,0 +1,2082 @@
+[sampling] 5 FPS; 150 unique images; 4 batches; 189 total image inputs
+Loaded screen identifiers: ['spectate', 'inventory', 'map', 'summary', 'deathbox']
+self: loaded 28 templates
+tm1: loaded 28 templates
+tm2: loaded 28 templates
+1485.0s | SCREEN: gameplay | Score: 0.993
+1485.0s | self.legend: wattson | Score: 0.993
+1485.0s | teammate1.legend: catalyst | Score: 0.988
+1485.0s | teammate2.legend: conduit | Score: 0.972
+1485.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.974
+1485.0s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.955
+1485.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.967
+1485.0s | self.health: 98 | Score: 1.000
+1485.0s | teammate1.health: 98 | Score: 1.000
+1485.0s | teammate2.health: 100 | Score: 1.000
+1485.2s | SCREEN: gameplay | Score: 0.982
+1485.2s | self.legend: wattson | Score: 0.982
+1485.2s | teammate1.legend: catalyst | Score: 0.981
+1485.2s | teammate2.legend: conduit | Score: 0.942
+1485.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.979
+1485.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.938
+1485.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.978
+1485.2s | self.health: 98 | Score: 1.000
+1485.2s | teammate1.health: 99 | Score: 1.000
+1485.2s | teammate2.health: 100 | Score: 1.000
+1485.4s | SCREEN: gameplay | Score: 0.933
+1485.4s | self.legend: wattson | Score: 0.933
+1485.4s | teammate1.legend: catalyst | Score: 0.975
+1485.4s | teammate2.legend: conduit | Score: 0.954
+1485.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1485.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.955
+1485.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.967
+1485.4s | self.health: 98 | Score: 1.000
+1485.4s | teammate1.health: 98 | Score: 1.000
+1485.4s | teammate2.health: 100 | Score: 1.000
+1485.6s | SCREEN: gameplay | Score: 0.930
+1485.6s | self.legend: wattson | Score: 0.930
+1485.6s | teammate1.legend: catalyst | Score: 0.965
+1485.6s | teammate2.legend: conduit | Score: 0.951
+1485.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.994
+1485.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1485.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.950
+1485.6s | self.health: 98 | Score: 1.000
+1485.6s | teammate1.health: 98 | Score: 1.000
+1485.6s | teammate2.health: 100 | Score: 1.000
+1485.8s | SCREEN: gameplay | Score: 0.944
+1485.8s | self.legend: wattson | Score: 0.944
+1485.8s | teammate1.legend: catalyst | Score: 0.978
+1485.8s | teammate2.legend: conduit | Score: 0.955
+1485.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.991
+1485.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.967
+1485.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1485.8s | self.health: 98 | Score: 1.000
+1485.8s | teammate1.health: 98 | Score: 1.000
+1485.8s | teammate2.health: 100 | Score: 1.000
+1486.0s | SCREEN: gameplay | Score: 0.940
+1486.0s | self.legend: wattson | Score: 0.940
+1486.0s | teammate1.legend: catalyst | Score: 0.982
+1486.0s | teammate2.legend: conduit | Score: 0.975
+1486.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.991
+1486.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.967
+1486.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1486.0s | self.health: 98 | Score: 1.000
+1486.0s | teammate1.health: 98 | Score: 1.000
+1486.0s | teammate2.health: 100 | Score: 1.000
+1486.2s | SCREEN: gameplay | Score: 0.948
+1486.2s | self.legend: wattson | Score: 0.948
+1486.2s | teammate1.legend: catalyst | Score: 0.966
+1486.2s | teammate2.legend: conduit | Score: 0.955
+1486.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1486.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1486.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1486.2s | self.health: 98 | Score: 1.000
+1486.2s | teammate1.health: 98 | Score: 1.000
+1486.2s | teammate2.health: 100 | Score: 1.000
+1486.4s | SCREEN: gameplay | Score: 0.935
+1486.4s | self.legend: wattson | Score: 0.935
+1486.4s | teammate1.legend: catalyst | Score: 0.988
+1486.4s | teammate2.legend: conduit | Score: 0.967
+1486.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1486.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1486.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1486.4s | self.health: 98 | Score: 1.000
+1486.4s | teammate1.health: 99 | Score: 1.000
+1486.4s | teammate2.health: 100 | Score: 1.000
+1486.6s | SCREEN: gameplay | Score: 0.935
+1486.6s | self.legend: wattson | Score: 0.935
+1486.6s | teammate1.legend: catalyst | Score: 0.963
+1486.6s | teammate2.legend: conduit | Score: 0.955
+1486.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1486.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1486.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1486.6s | self.health: 98 | Score: 1.000
+1486.6s | teammate1.health: 98 | Score: 1.000
+1486.6s | teammate2.health: 100 | Score: 1.000
+1486.8s | SCREEN: gameplay | Score: 0.930
+1486.8s | self.legend: wattson | Score: 0.930
+1486.8s | teammate1.legend: catalyst | Score: 0.967
+1486.8s | teammate2.legend: conduit | Score: 0.975
+1486.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1486.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.972
+1486.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1486.8s | self.health: 98 | Score: 1.000
+1486.8s | teammate1.health: 98 | Score: 1.000
+1486.8s | teammate2.health: 100 | Score: 1.000
+1487.0s | SCREEN: gameplay | Score: 0.936
+1487.0s | self.legend: wattson | Score: 0.936
+1487.0s | teammate1.legend: catalyst | Score: 0.873
+1487.0s | teammate2.legend: conduit | Score: 0.928
+1487.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.997
+1487.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 1.000
+1487.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 1.000
+1487.0s | self.health: 98 | Score: 1.000
+1487.0s | teammate1.health: 99 | Score: 1.000
+1487.0s | teammate2.health: 100 | Score: 1.000
+1487.2s | SCREEN: gameplay | Score: 0.932
+1487.2s | self.legend: wattson | Score: 0.932
+1487.2s | teammate1.legend: catalyst | Score: 0.868
+1487.2s | teammate2.legend: conduit | Score: 0.933
+1487.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1487.2s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.972
+1487.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 1.000
+1487.2s | self.health: 98 | Score: 1.000
+1487.2s | teammate1.health: 99 | Score: 1.000
+1487.2s | teammate2.health: 100 | Score: 1.000
+1487.4s | SCREEN: gameplay | Score: 0.941
+1487.4s | self.legend: wattson | Score: 0.941
+1487.4s | teammate1.legend: catalyst | Score: 0.929
+1487.4s | teammate2.legend: conduit | Score: 0.976
+1487.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.991
+1487.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1487.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.967
+1487.4s | self.health: 98 | Score: 1.000
+1487.4s | teammate1.health: 99 | Score: 1.000
+1487.4s | teammate2.health: 100 | Score: 1.000
+1487.6s | SCREEN: gameplay | Score: 0.931
+1487.6s | self.legend: wattson | Score: 0.931
+1487.6s | teammate1.legend: catalyst | Score: 0.888
+1487.6s | teammate2.legend: conduit | Score: 0.954
+1487.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1487.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 1.000
+1487.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.983
+1487.6s | self.health: 98 | Score: 1.000
+1487.6s | teammate1.health: 98 | Score: 1.000
+1487.6s | teammate2.health: 100 | Score: 1.000
+1487.8s | SCREEN: gameplay | Score: 0.930
+1487.8s | self.legend: wattson | Score: 0.930
+1487.8s | teammate1.legend: catalyst | Score: 0.884
+1487.8s | teammate2.legend: conduit | Score: 0.949
+1487.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1487.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 1.000
+1487.8s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.989
+1487.8s | self.health: 98 | Score: 1.000
+1487.8s | teammate1.health: 98 | Score: 1.000
+1487.8s | teammate2.health: 100 | Score: 1.000
+1488.0s | SCREEN: gameplay | Score: 0.989
+1488.0s | self.legend: wattson | Score: 0.989
+1488.0s | teammate1.legend: catalyst | Score: 0.953
+1488.0s | teammate2.legend: conduit | Score: 0.934
+1488.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.976
+1488.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.955
+1488.0s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.989
+1488.0s | self.health: 98 | Score: 1.000
+1488.0s | teammate1.health: 98 | Score: 1.000
+1488.0s | teammate2.health: 100 | Score: 1.000
+1488.2s | SCREEN: gameplay | Score: 0.974
+1488.2s | self.legend: wattson | Score: 0.974
+1488.2s | teammate1.legend: catalyst | Score: 0.981
+1488.2s | teammate2.legend: conduit | Score: 0.986
+1488.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.994
+1488.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.944
+1488.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1488.2s | self.health: 98 | Score: 1.000
+1488.2s | teammate1.health: 99 | Score: 1.000
+1488.2s | teammate2.health: 100 | Score: 1.000
+1488.4s | SCREEN: gameplay | Score: 0.991
+1488.4s | self.legend: wattson | Score: 0.991
+1488.4s | teammate1.legend: catalyst | Score: 0.982
+1488.4s | teammate2.legend: conduit | Score: 0.986
+1488.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.985
+1488.4s | teammate1.shield: {'type': 'purple', 'current': 46, 'max': 100, 'fill_percent': 36.5, 'variant_confirmed': False} | Score: 0.963
+1488.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1488.4s | self.health: 98 | Score: 1.000
+1488.4s | teammate1.health: 98 | Score: 1.000
+1488.4s | teammate2.health: 100 | Score: 1.000
+1488.6s | SCREEN: gameplay | Score: 0.991
+1488.6s | self.legend: wattson | Score: 0.991
+1488.6s | teammate1.legend: catalyst | Score: 0.949
+1488.6s | teammate2.legend: conduit | Score: 0.920
+1488.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.994
+1488.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.955
+1488.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.994
+1488.6s | self.health: 98 | Score: 1.000
+1488.6s | teammate1.health: 98 | Score: 1.000
+1488.6s | teammate2.health: 100 | Score: 1.000
+1488.8s | SCREEN: gameplay | Score: 0.988
+1488.8s | self.legend: wattson | Score: 0.988
+1488.8s | teammate1.legend: catalyst | Score: 0.851
+1488.8s | teammate2.legend: conduit | Score: 0.916
+1488.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.988
+1488.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.989
+1488.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 1.000
+1488.8s | self.health: 98 | Score: 1.000
+1488.8s | teammate1.health: 99 | Score: 1.000
+1488.8s | teammate2.health: 100 | Score: 1.000
+1489.0s | SCREEN: gameplay | Score: 0.923
+1489.0s | self.legend: wattson | Score: 0.923
+1489.0s | teammate1.legend: catalyst | Score: 0.851
+1489.0s | teammate2.legend: conduit | Score: 0.916
+1489.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.988
+1489.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 1.000
+1489.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 1.000
+1489.0s | self.health: 98 | Score: 1.000
+1489.0s | teammate1.health: 99 | Score: 1.000
+1489.0s | teammate2.health: 100 | Score: 1.000
+1489.2s | SCREEN: gameplay | Score: 0.924
+1489.2s | self.legend: wattson | Score: 0.924
+1489.2s | teammate1.legend: None | Score: 0.849
+1489.2s | teammate2.legend: conduit | Score: 0.917
+1489.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.976
+1489.2s | teammate1.shield: {'type': 'purple', 'current': 99, 'max': 100, 'fill_percent': 79.4, 'variant_confirmed': False} | Score: 0.995
+1489.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.989
+1489.2s | self.health: 98 | Score: 1.000
+1489.2s | teammate1.health: 98 | Score: 1.000
+1489.2s | teammate2.health: 100 | Score: 1.000
+1489.4s | SCREEN: gameplay | Score: 0.991
+1489.4s | self.legend: wattson | Score: 0.991
+1489.4s | teammate1.legend: catalyst | Score: 0.981
+1489.4s | teammate2.legend: conduit | Score: 0.986
+1489.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.971
+1489.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.961
+1489.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.950
+1489.4s | self.health: 98 | Score: 1.000
+1489.4s | teammate1.health: 98 | Score: 1.000
+1489.4s | teammate2.health: 99 | Score: 1.000
+1489.6s | SCREEN: gameplay | Score: 0.938
+1489.6s | self.legend: wattson | Score: 0.938
+1489.6s | teammate1.legend: catalyst | Score: 0.977
+1489.6s | teammate2.legend: conduit | Score: 0.986
+1489.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1489.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.967
+1489.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.950
+1489.6s | self.health: 98 | Score: 1.000
+1489.6s | teammate1.health: 98 | Score: 1.000
+1489.6s | teammate2.health: 100 | Score: 1.000
+1489.8s | SCREEN: gameplay | Score: 0.981
+1489.8s | self.legend: wattson | Score: 0.981
+1489.8s | teammate1.legend: catalyst | Score: 0.878
+1489.8s | teammate2.legend: conduit | Score: 0.983
+1489.8s | self.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.9, 'variant_confirmed': False} | Score: 0.981
+1489.8s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.983
+1489.8s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.949
+1489.8s | self.health: 98 | Score: 1.000
+1489.8s | teammate1.health: 99 | Score: 1.000
+1489.8s | teammate2.health: 100 | Score: 1.000
+1490.0s | SCREEN: gameplay | Score: 0.993
+1490.0s | self.legend: wattson | Score: 0.993
+1490.0s | teammate1.legend: catalyst | Score: 0.975
+1490.0s | teammate2.legend: conduit | Score: 0.989
+1490.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.976
+1490.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.955
+1490.0s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.961
+1490.0s | self.health: 98 | Score: 1.000
+1490.0s | teammate1.health: 98 | Score: 1.000
+1490.0s | teammate2.health: 100 | Score: 1.000
+1490.2s | SCREEN: gameplay | Score: 0.931
+1490.2s | self.legend: wattson | Score: 0.931
+1490.2s | teammate1.legend: catalyst | Score: 0.903
+1490.2s | teammate2.legend: conduit | Score: 0.986
+1490.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.979
+1490.2s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 1.000
+1490.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1490.2s | self.health: 98 | Score: 1.000
+1490.2s | teammate1.health: 98 | Score: 1.000
+1490.2s | teammate2.health: 100 | Score: 1.000
+1490.4s | SCREEN: gameplay | Score: 0.933
+1490.4s | self.legend: wattson | Score: 0.933
+1490.4s | teammate1.legend: catalyst | Score: 0.867
+1490.4s | teammate2.legend: conduit | Score: 0.929
+1490.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.994
+1490.4s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 1.000
+1490.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.994
+1490.4s | self.health: 98 | Score: 1.000
+1490.4s | teammate1.health: 99 | Score: 1.000
+1490.4s | teammate2.health: 100 | Score: 1.000
+1490.6s | SCREEN: gameplay | Score: 0.959
+1490.6s | self.legend: wattson | Score: 0.959
+1490.6s | teammate1.legend: catalyst | Score: 0.874
+1490.6s | teammate2.legend: conduit | Score: 0.932
+1490.6s | self.shield: {'type': 'purple', 'current': 24, 'max': 100, 'fill_percent': 18.9, 'variant_confirmed': False} | Score: 1.000
+1490.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.983
+1490.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.989
+1490.6s | self.health: 98 | Score: 1.000
+1490.6s | teammate1.health: 98 | Score: 1.000
+1490.6s | teammate2.health: 100 | Score: 1.000
+1490.8s | SCREEN: gameplay | Score: 0.931
+1490.8s | self.legend: wattson | Score: 0.931
+1490.8s | teammate1.legend: catalyst | Score: 0.873
+1490.8s | teammate2.legend: conduit | Score: 0.940
+1490.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.994
+1490.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.978
+1490.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 1.000
+1490.8s | self.health: 98 | Score: 1.000
+1490.8s | teammate1.health: 98 | Score: 1.000
+1490.8s | teammate2.health: 100 | Score: 1.000
+1491.0s | SCREEN: gameplay | Score: 0.931
+1491.0s | self.legend: wattson | Score: 0.931
+1491.0s | teammate1.legend: catalyst | Score: 0.874
+1491.0s | teammate2.legend: conduit | Score: 0.940
+1491.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.991
+1491.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.978
+1491.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 1.000
+1491.0s | self.health: 98 | Score: 1.000
+1491.0s | teammate1.health: 98 | Score: 1.000
+1491.0s | teammate2.health: 100 | Score: 1.000
+1491.2s | SCREEN: gameplay | Score: 0.965
+1491.2s | self.legend: wattson | Score: 0.965
+1491.2s | teammate1.legend: catalyst | Score: 0.967
+1491.2s | teammate2.legend: conduit | Score: 0.990
+1491.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.973
+1491.2s | teammate1.shield: {'type': 'purple', 'current': 72, 'max': 100, 'fill_percent': 57.9, 'variant_confirmed': False} | Score: 0.932
+1491.2s | teammate2.shield: {'type': 'purple', 'current': 24, 'max': 100, 'fill_percent': 19.0, 'variant_confirmed': False} | Score: 1.000
+1491.2s | self.health: 98 | Score: 1.000
+1491.2s | teammate1.health: 98 | Score: 1.000
+1491.2s | teammate2.health: 100 | Score: 1.000
+1491.4s | SCREEN: gameplay | Score: 0.967
+1491.4s | self.legend: wattson | Score: 0.967
+1491.4s | teammate1.legend: catalyst | Score: 0.980
+1491.4s | teammate2.legend: conduit | Score: 0.990
+1491.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.973
+1491.4s | teammate1.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 56.2, 'variant_confirmed': False} | Score: 0.953
+1491.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.994
+1491.4s | self.health: 98 | Score: 1.000
+1491.4s | teammate1.health: 99 | Score: 1.000
+1491.4s | teammate2.health: 100 | Score: 1.000
+1491.6s | SCREEN: gameplay | Score: 0.940
+1491.6s | self.legend: wattson | Score: 0.940
+1491.6s | teammate1.legend: catalyst | Score: 0.975
+1491.6s | teammate2.legend: conduit | Score: 0.988
+1491.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.979
+1491.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1491.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.978
+1491.6s | self.health: 98 | Score: 1.000
+1491.6s | teammate1.health: 98 | Score: 1.000
+1491.6s | teammate2.health: 100 | Score: 1.000
+1491.8s | SCREEN: gameplay | Score: 0.982
+1491.8s | self.legend: wattson | Score: 0.982
+1491.8s | teammate1.legend: catalyst | Score: 0.984
+1491.8s | teammate2.legend: conduit | Score: 0.989
+1491.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.988
+1491.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.955
+1491.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1491.8s | self.health: 98 | Score: 1.000
+1491.8s | teammate1.health: 98 | Score: 1.000
+1491.8s | teammate2.health: 100 | Score: 1.000
+1492.0s | SCREEN: gameplay | Score: 0.980
+1492.0s | self.legend: wattson | Score: 0.980
+1492.0s | teammate1.legend: catalyst | Score: 0.924
+1492.0s | teammate2.legend: conduit | Score: 0.935
+1492.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.976
+1492.0s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.966
+1492.0s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.961
+1492.0s | self.health: 98 | Score: 1.000
+1492.0s | teammate1.health: 98 | Score: 1.000
+1492.0s | teammate2.health: 100 | Score: 1.000
+1492.2s | SCREEN: gameplay | Score: 0.991
+1492.2s | self.legend: wattson | Score: 0.991
+1492.2s | teammate1.legend: catalyst | Score: 0.986
+1492.2s | teammate2.legend: conduit | Score: 0.989
+1492.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.973
+1492.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.927
+1492.2s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.955
+1492.2s | self.health: 98 | Score: 1.000
+1492.2s | teammate1.health: 99 | Score: 1.000
+1492.2s | teammate2.health: 100 | Score: 1.000
+1492.4s | SCREEN: gameplay | Score: 0.922
+1492.4s | self.legend: wattson | Score: 0.922
+1492.4s | teammate1.legend: None | Score: 0.845
+1492.4s | teammate2.legend: conduit | Score: 0.987
+1492.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.988
+1492.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 1.000
+1492.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.989
+1492.4s | self.health: 98 | Score: 1.000
+1492.4s | teammate1.health: 99 | Score: 1.000
+1492.4s | teammate2.health: 100 | Score: 1.000
+1492.6s | SCREEN: gameplay | Score: 0.988
+1492.6s | self.legend: wattson | Score: 0.988
+1492.6s | teammate1.legend: catalyst | Score: 0.982
+1492.6s | teammate2.legend: conduit | Score: 0.979
+1492.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.991
+1492.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.3, 'variant_confirmed': False} | Score: 0.966
+1492.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.994
+1492.6s | self.health: 98 | Score: 1.000
+1492.6s | teammate1.health: 99 | Score: 1.000
+1492.6s | teammate2.health: 100 | Score: 1.000
+1492.8s | SCREEN: gameplay | Score: 0.961
+1492.8s | self.legend: wattson | Score: 0.961
+1492.8s | teammate1.legend: catalyst | Score: 0.977
+1492.8s | teammate2.legend: conduit | Score: 0.991
+1492.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 1.000
+1492.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1492.8s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.960
+1492.8s | self.health: 98 | Score: 1.000
+1492.8s | teammate1.health: 98 | Score: 1.000
+1492.8s | teammate2.health: 100 | Score: 1.000
+1493.0s | SCREEN: gameplay | Score: 0.984
+1493.0s | self.legend: wattson | Score: 0.984
+1493.0s | teammate1.legend: catalyst | Score: 0.977
+1493.0s | teammate2.legend: conduit | Score: 0.992
+1493.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.985
+1493.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.955
+1493.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1493.0s | self.health: 98 | Score: 1.000
+1493.0s | teammate1.health: 98 | Score: 1.000
+1493.0s | teammate2.health: 100 | Score: 1.000
+1493.2s | SCREEN: gameplay | Score: 0.980
+1493.2s | self.legend: wattson | Score: 0.980
+1493.2s | teammate1.legend: catalyst | Score: 0.986
+1493.2s | teammate2.legend: conduit | Score: 0.993
+1493.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.985
+1493.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1493.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.944
+1493.2s | self.health: 98 | Score: 1.000
+1493.2s | teammate1.health: 99 | Score: 1.000
+1493.2s | teammate2.health: 100 | Score: 1.000
+1493.4s | SCREEN: gameplay | Score: 0.934
+1493.4s | self.legend: wattson | Score: 0.934
+1493.4s | teammate1.legend: catalyst | Score: 0.975
+1493.4s | teammate2.legend: conduit | Score: 0.987
+1493.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 1.000
+1493.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1493.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.967
+1493.4s | self.health: 98 | Score: 1.000
+1493.4s | teammate1.health: 99 | Score: 1.000
+1493.4s | teammate2.health: 100 | Score: 1.000
+1493.6s | SCREEN: gameplay | Score: 0.934
+1493.6s | self.legend: wattson | Score: 0.934
+1493.6s | teammate1.legend: catalyst | Score: 0.871
+1493.6s | teammate2.legend: conduit | Score: 0.933
+1493.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 1.000
+1493.6s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.994
+1493.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.989
+1493.6s | self.health: 98 | Score: 1.000
+1493.6s | teammate1.health: 98 | Score: 1.000
+1493.6s | teammate2.health: 100 | Score: 1.000
+1493.8s | SCREEN: gameplay | Score: 0.989
+1493.8s | self.legend: wattson | Score: 0.989
+1493.8s | teammate1.legend: catalyst | Score: 0.976
+1493.8s | teammate2.legend: conduit | Score: 0.990
+1493.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.985
+1493.8s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.961
+1493.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1493.8s | self.health: 98 | Score: 1.000
+1493.8s | teammate1.health: 98 | Score: 1.000
+1493.8s | teammate2.health: 100 | Score: 1.000
+1494.0s | SCREEN: gameplay | Score: 0.983
+1494.0s | self.legend: wattson | Score: 0.983
+1494.0s | teammate1.legend: catalyst | Score: 0.977
+1494.0s | teammate2.legend: conduit | Score: 0.991
+1494.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.970
+1494.0s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.955
+1494.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1494.0s | self.health: 98 | Score: 1.000
+1494.0s | teammate1.health: 98 | Score: 1.000
+1494.0s | teammate2.health: 100 | Score: 1.000
+1494.2s | SCREEN: gameplay | Score: 0.972
+1494.2s | self.legend: wattson | Score: 0.972
+1494.2s | teammate1.legend: catalyst | Score: 0.980
+1494.2s | teammate2.legend: conduit | Score: 0.983
+1494.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.982
+1494.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.955
+1494.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.955
+1494.2s | self.health: 98 | Score: 1.000
+1494.2s | teammate1.health: 99 | Score: 1.000
+1494.2s | teammate2.health: 100 | Score: 1.000
+1494.4s | SCREEN: gameplay | Score: 0.989
+1494.4s | self.legend: wattson | Score: 0.989
+1494.4s | teammate1.legend: catalyst | Score: 0.958
+1494.4s | teammate2.legend: conduit | Score: 0.981
+1494.4s | self.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.970
+1494.4s | teammate1.shield: {'type': 'purple', 'current': 100, 'max': 100, 'fill_percent': 80.3, 'variant_confirmed': False} | Score: 0.989
+1494.4s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.961
+1494.4s | self.health: 98 | Score: 1.000
+1494.4s | teammate1.health: 98 | Score: 1.000
+1494.4s | teammate2.health: 100 | Score: 1.000
+1494.6s | SCREEN: gameplay | Score: 0.958
+1494.6s | self.legend: wattson | Score: 0.958
+1494.6s | teammate1.legend: catalyst | Score: 0.965
+1494.6s | teammate2.legend: conduit | Score: 0.986
+1494.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.959
+1494.6s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.960
+1494.6s | teammate2.shield: {'type': 'purple', 'current': 23, 'max': 100, 'fill_percent': 18.5, 'variant_confirmed': False} | Score: 1.000
+1494.6s | self.health: 98 | Score: 1.000
+1494.6s | teammate1.health: 98 | Score: 1.000
+1494.6s | teammate2.health: 100 | Score: 1.000
+1494.8s | SCREEN: gameplay | Score: 0.986
+1494.8s | self.legend: wattson | Score: 0.986
+1494.8s | teammate1.legend: catalyst | Score: 0.970
+1494.8s | teammate2.legend: conduit | Score: 0.987
+1494.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.968
+1494.8s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.955
+1494.8s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.955
+1494.8s | self.health: 98 | Score: 1.000
+1494.8s | teammate1.health: 99 | Score: 1.000
+1494.8s | teammate2.health: 100 | Score: 1.000
+1495.0s | SCREEN: gameplay | Score: 0.981
+1495.0s | self.legend: wattson | Score: 0.981
+1495.0s | teammate1.legend: catalyst | Score: 0.962
+1495.0s | teammate2.legend: conduit | Score: 0.984
+1495.0s | self.shield: {'type': 'purple', 'current': 72, 'max': 100, 'fill_percent': 57.9, 'variant_confirmed': False} | Score: 0.975
+1495.0s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.972
+1495.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1495.0s | self.health: 98 | Score: 1.000
+1495.0s | teammate1.health: 98 | Score: 1.000
+1495.0s | teammate2.health: 100 | Score: 1.000
+1495.2s | SCREEN: gameplay | Score: 0.974
+1495.2s | self.legend: wattson | Score: 0.974
+1495.2s | teammate1.legend: catalyst | Score: 0.959
+1495.2s | teammate2.legend: conduit | Score: 0.981
+1495.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.979
+1495.2s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.983
+1495.2s | teammate2.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 77.2, 'variant_confirmed': False} | Score: 0.944
+1495.2s | self.health: 98 | Score: 1.000
+1495.2s | teammate1.health: 98 | Score: 1.000
+1495.2s | teammate2.health: 100 | Score: 1.000
+1495.4s | SCREEN: gameplay | Score: 0.971
+1495.4s | self.legend: wattson | Score: 0.971
+1495.4s | teammate1.legend: catalyst | Score: 0.944
+1495.4s | teammate2.legend: conduit | Score: 0.975
+1495.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.979
+1495.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.967
+1495.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.983
+1495.4s | self.health: 98 | Score: 1.000
+1495.4s | teammate1.health: 98 | Score: 1.000
+1495.4s | teammate2.health: 100 | Score: 1.000
+1495.6s | SCREEN: gameplay | Score: 0.969
+1495.6s | self.legend: wattson | Score: 0.969
+1495.6s | teammate1.legend: catalyst | Score: 0.945
+1495.6s | teammate2.legend: conduit | Score: 0.981
+1495.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.979
+1495.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1495.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.972
+1495.6s | self.health: 98 | Score: 1.000
+1495.6s | teammate1.health: 98 | Score: 1.000
+1495.6s | teammate2.health: 100 | Score: 1.000
+1495.8s | SCREEN: gameplay | Score: 0.972
+1495.8s | self.legend: wattson | Score: 0.972
+1495.8s | teammate1.legend: catalyst | Score: 0.954
+1495.8s | teammate2.legend: conduit | Score: 0.988
+1495.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.979
+1495.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.961
+1495.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1495.8s | self.health: 98 | Score: 1.000
+1495.8s | teammate1.health: 98 | Score: 1.000
+1495.8s | teammate2.health: 100 | Score: 1.000
+1496.0s | SCREEN: gameplay | Score: 0.975
+1496.0s | self.legend: wattson | Score: 0.975
+1496.0s | teammate1.legend: catalyst | Score: 0.962
+1496.0s | teammate2.legend: conduit | Score: 0.988
+1496.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1496.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.950
+1496.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1496.0s | self.health: 98 | Score: 1.000
+1496.0s | teammate1.health: 98 | Score: 1.000
+1496.0s | teammate2.health: 100 | Score: 1.000
+1496.2s | SCREEN: gameplay | Score: 0.977
+1496.2s | self.legend: wattson | Score: 0.977
+1496.2s | teammate1.legend: catalyst | Score: 0.968
+1496.2s | teammate2.legend: conduit | Score: 0.988
+1496.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.988
+1496.2s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.960
+1496.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.972
+1496.2s | self.health: 98 | Score: 1.000
+1496.2s | teammate1.health: 98 | Score: 1.000
+1496.2s | teammate2.health: 100 | Score: 1.000
+1496.4s | SCREEN: gameplay | Score: 0.978
+1496.4s | self.legend: wattson | Score: 0.978
+1496.4s | teammate1.legend: catalyst | Score: 0.967
+1496.4s | teammate2.legend: conduit | Score: 0.988
+1496.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.965
+1496.4s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.960
+1496.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.983
+1496.4s | self.health: 98 | Score: 1.000
+1496.4s | teammate1.health: 98 | Score: 1.000
+1496.4s | teammate2.health: 100 | Score: 1.000
+1496.6s | SCREEN: gameplay | Score: 0.977
+1496.6s | self.legend: wattson | Score: 0.977
+1496.6s | teammate1.legend: catalyst | Score: 0.993
+1496.6s | teammate2.legend: conduit | Score: 0.989
+1496.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.976
+1496.6s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.961
+1496.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1496.6s | self.health: 98 | Score: 1.000
+1496.6s | teammate1.health: 98 | Score: 1.000
+1496.6s | teammate2.health: 100 | Score: 1.000
+1496.8s | SCREEN: gameplay | Score: 0.975
+1496.8s | self.legend: wattson | Score: 0.975
+1496.8s | teammate1.legend: catalyst | Score: 0.961
+1496.8s | teammate2.legend: conduit | Score: 0.987
+1496.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1496.8s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.949
+1496.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1496.8s | self.health: 98 | Score: 1.000
+1496.8s | teammate1.health: 98 | Score: 1.000
+1496.8s | teammate2.health: 100 | Score: 1.000
+1497.0s | SCREEN: gameplay | Score: 0.974
+1497.0s | self.legend: wattson | Score: 0.974
+1497.0s | teammate1.legend: catalyst | Score: 0.958
+1497.0s | teammate2.legend: conduit | Score: 0.986
+1497.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1497.0s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.955
+1497.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.961
+1497.0s | self.health: 98 | Score: 1.000
+1497.0s | teammate1.health: 98 | Score: 1.000
+1497.0s | teammate2.health: 100 | Score: 1.000
+1497.2s | SCREEN: gameplay | Score: 0.973
+1497.2s | self.legend: wattson | Score: 0.973
+1497.2s | teammate1.legend: catalyst | Score: 0.955
+1497.2s | teammate2.legend: conduit | Score: 0.985
+1497.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1497.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1497.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1497.2s | self.health: 98 | Score: 1.000
+1497.2s | teammate1.health: 99 | Score: 1.000
+1497.2s | teammate2.health: 100 | Score: 1.000
+1497.4s | SCREEN: gameplay | Score: 0.973
+1497.4s | self.legend: wattson | Score: 0.973
+1497.4s | teammate1.legend: catalyst | Score: 0.956
+1497.4s | teammate2.legend: conduit | Score: 0.985
+1497.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1497.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1497.4s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1497.4s | self.health: 98 | Score: 1.000
+1497.4s | teammate1.health: 99 | Score: 1.000
+1497.4s | teammate2.health: 100 | Score: 1.000
+1497.6s | SCREEN: gameplay | Score: 0.973
+1497.6s | self.legend: wattson | Score: 0.973
+1497.6s | teammate1.legend: catalyst | Score: 0.956
+1497.6s | teammate2.legend: conduit | Score: 0.985
+1497.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1497.6s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1497.6s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1497.6s | self.health: 98 | Score: 1.000
+1497.6s | teammate1.health: 99 | Score: 1.000
+1497.6s | teammate2.health: 100 | Score: 1.000
+1497.8s | SCREEN: gameplay | Score: 0.974
+1497.8s | self.legend: wattson | Score: 0.974
+1497.8s | teammate1.legend: catalyst | Score: 0.956
+1497.8s | teammate2.legend: conduit | Score: 0.986
+1497.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1497.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1497.8s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.956
+1497.8s | self.health: 98 | Score: 1.000
+1497.8s | teammate1.health: 99 | Score: 1.000
+1497.8s | teammate2.health: 100 | Score: 1.000
+1498.0s | SCREEN: gameplay | Score: 0.974
+1498.0s | self.legend: wattson | Score: 0.974
+1498.0s | teammate1.legend: catalyst | Score: 0.955
+1498.0s | teammate2.legend: conduit | Score: 0.985
+1498.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1498.0s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1498.0s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.950
+1498.0s | self.health: 98 | Score: 1.000
+1498.0s | teammate1.health: 99 | Score: 1.000
+1498.0s | teammate2.health: 99 | Score: 1.000
+1498.2s | SCREEN: gameplay | Score: 0.974
+1498.2s | self.legend: wattson | Score: 0.974
+1498.2s | teammate1.legend: catalyst | Score: 0.956
+1498.2s | teammate2.legend: conduit | Score: 0.984
+1498.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.974
+1498.2s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1498.2s | teammate2.shield: {'type': 'purple', 'current': 98, 'max': 100, 'fill_percent': 78.0, 'variant_confirmed': False} | Score: 0.978
+1498.2s | self.health: 98 | Score: 1.000
+1498.2s | teammate1.health: 98 | Score: 1.000
+1498.2s | teammate2.health: 100 | Score: 1.000
+1498.4s | SCREEN: gameplay | Score: 0.965
+1498.4s | self.legend: wattson | Score: 0.965
+1498.4s | teammate1.legend: catalyst | Score: 0.939
+1498.4s | teammate2.legend: conduit | Score: 0.977
+1498.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.974
+1498.4s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1498.4s | teammate2.shield: {'type': 'purple', 'current': 84, 'max': 100, 'fill_percent': 66.8, 'variant_confirmed': False} | Score: 0.981
+1498.4s | self.health: 98 | Score: 1.000
+1498.4s | teammate1.health: 98 | Score: 1.000
+1498.4s | teammate2.health: 100 | Score: 1.000
+1498.6s | SCREEN: gameplay | Score: 0.976
+1498.6s | self.legend: wattson | Score: 0.976
+1498.6s | teammate1.legend: catalyst | Score: 0.973
+1498.6s | teammate2.legend: conduit | Score: 0.991
+1498.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.979
+1498.6s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.955
+1498.6s | teammate2.shield: {'type': 'purple', 'current': 84, 'max': 100, 'fill_percent': 66.8, 'variant_confirmed': False} | Score: 0.955
+1498.6s | self.health: 98 | Score: 1.000
+1498.6s | teammate1.health: 99 | Score: 1.000
+1498.6s | teammate2.health: 100 | Score: 1.000
+1498.8s | SCREEN: gameplay | Score: 0.975
+1498.8s | self.legend: wattson | Score: 0.975
+1498.8s | teammate1.legend: catalyst | Score: 0.966
+1498.8s | teammate2.legend: conduit | Score: 0.995
+1498.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.979
+1498.8s | teammate1.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.7, 'variant_confirmed': False} | Score: 0.956
+1498.8s | teammate2.shield: {'type': 'purple', 'current': 24, 'max': 100, 'fill_percent': 19.0, 'variant_confirmed': False} | Score: 1.000
+1498.8s | self.health: 98 | Score: 1.000
+1498.8s | teammate1.health: 99 | Score: 1.000
+1498.8s | teammate2.health: 100 | Score: 1.000
+1499.0s | SCREEN: gameplay | Score: 0.966
+1499.0s | self.legend: wattson | Score: 0.966
+1499.0s | teammate1.legend: catalyst | Score: 0.985
+1499.0s | teammate2.legend: conduit | Score: 0.986
+1499.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.985
+1499.0s | teammate1.shield: {'type': 'purple', 'current': 96, 'max': 100, 'fill_percent': 76.8, 'variant_confirmed': False} | Score: 0.955
+1499.0s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.969
+1499.0s | self.health: 98 | Score: 1.000
+1499.0s | teammate1.health: 99 | Score: 1.000
+1499.0s | teammate2.health: 100 | Score: 1.000
+1499.2s | SCREEN: gameplay | Score: 0.991
+1499.2s | self.legend: wattson | Score: 0.991
+1499.2s | teammate1.legend: catalyst | Score: 0.981
+1499.2s | teammate2.legend: conduit | Score: 0.984
+1499.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.965
+1499.2s | teammate1.shield: {'type': 'purple', 'current': 84, 'max': 100, 'fill_percent': 67.0, 'variant_confirmed': False} | Score: 0.922
+1499.2s | teammate2.shield: {'type': 'purple', 'current': 48, 'max': 100, 'fill_percent': 38.8, 'variant_confirmed': False} | Score: 0.955
+1499.2s | self.health: 98 | Score: 1.000
+1499.2s | teammate1.health: 99 | Score: 1.000
+1499.2s | teammate2.health: 100 | Score: 1.000
+1499.4s | SCREEN: gameplay | Score: 0.977
+1499.4s | self.legend: wattson | Score: 0.977
+1499.4s | teammate1.legend: catalyst | Score: 0.944
+1499.4s | teammate2.legend: conduit | Score: 0.971
+1499.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.968
+1499.4s | teammate1.shield: {'type': 'purple', 'current': 32, 'max': 100, 'fill_percent': 25.3, 'variant_confirmed': False} | Score: 0.879
+1499.4s | teammate2.shield: {'type': 'purple', 'current': 48, 'max': 100, 'fill_percent': 38.8, 'variant_confirmed': False} | Score: 0.978
+1499.4s | self.health: 98 | Score: 1.000
+1499.4s | teammate1.health: 98 | Score: 1.000
+1499.4s | teammate2.health: 100 | Score: 1.000
+1499.6s | SCREEN: gameplay | Score: 0.964
+1499.6s | self.legend: wattson | Score: 0.964
+1499.6s | teammate1.legend: catalyst | Score: 0.928
+1499.6s | teammate2.legend: conduit | Score: 0.964
+1499.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.970
+1499.6s | teammate1.shield: {'type': 'purple', 'current': 83, 'max': 100, 'fill_percent': 66.5, 'variant_confirmed': False} | Score: 0.955
+1499.6s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.985
+1499.6s | self.health: 98 | Score: 1.000
+1499.6s | teammate1.health: 98 | Score: 1.000
+1499.6s | teammate2.health: 100 | Score: 1.000
+1499.8s | SCREEN: gameplay | Score: 0.964
+1499.8s | self.legend: wattson | Score: 0.964
+1499.8s | teammate1.legend: catalyst | Score: 0.927
+1499.8s | teammate2.legend: conduit | Score: 0.963
+1499.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.967
+1499.8s | teammate1.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 56.2, 'variant_confirmed': False} | Score: 0.977
+1499.8s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.992
+1499.8s | self.health: 98 | Score: 1.000
+1499.8s | teammate1.health: 98 | Score: 1.000
+1499.8s | teammate2.health: 100 | Score: 1.000
+1500.0s | SCREEN: gameplay | Score: 0.966
+1500.0s | self.legend: wattson | Score: 0.966
+1500.0s | teammate1.legend: catalyst | Score: 0.929
+1500.0s | teammate2.legend: conduit | Score: 0.960
+1500.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.971
+1500.0s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 45.1, 'variant_confirmed': False} | Score: 0.952
+1500.0s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.985
+1500.0s | self.health: 98 | Score: 1.000
+1500.0s | teammate1.health: 98 | Score: 1.000
+1500.0s | teammate2.health: 100 | Score: 1.000
+1500.2s | SCREEN: gameplay | Score: 0.966
+1500.2s | self.legend: wattson | Score: 0.966
+1500.2s | teammate1.legend: catalyst | Score: 0.916
+1500.2s | teammate2.legend: conduit | Score: 0.961
+1500.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1500.2s | teammate1.shield: {'type': 'purple', 'current': 55, 'max': 100, 'fill_percent': 44.2, 'variant_confirmed': False} | Score: 0.961
+1500.2s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.992
+1500.2s | self.health: 98 | Score: 1.000
+1500.2s | teammate1.health: 98 | Score: 1.000
+1500.2s | teammate2.health: 100 | Score: 1.000
+1500.4s | SCREEN: gameplay | Score: 0.971
+1500.4s | self.legend: wattson | Score: 0.971
+1500.4s | teammate1.legend: catalyst | Score: 0.930
+1500.4s | teammate2.legend: conduit | Score: 0.973
+1500.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 98.0, 'variant_confirmed': True} | Score: 0.979
+1500.4s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.951
+1500.4s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.962
+1500.4s | self.health: 98 | Score: 1.000
+1500.4s | teammate1.health: 98 | Score: 1.000
+1500.4s | teammate2.health: 100 | Score: 1.000
+1500.6s | SCREEN: gameplay | Score: 0.992
+1500.6s | self.legend: wattson | Score: 0.992
+1500.6s | teammate1.legend: catalyst | Score: 0.979
+1500.6s | teammate2.legend: conduit | Score: 0.961
+1500.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.970
+1500.6s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.941
+1500.6s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 1.000
+1500.6s | self.health: 98 | Score: 1.000
+1500.6s | teammate1.health: 98 | Score: 1.000
+1500.6s | teammate2.health: 100 | Score: 1.000
+1500.8s | SCREEN: gameplay | Score: 0.977
+1500.8s | self.legend: wattson | Score: 0.977
+1500.8s | teammate1.legend: catalyst | Score: 0.980
+1500.8s | teammate2.legend: conduit | Score: 0.975
+1500.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.982
+1500.8s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.981
+1500.8s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.992
+1500.8s | self.health: 98 | Score: 1.000
+1500.8s | teammate1.health: 98 | Score: 1.000
+1500.8s | teammate2.health: 100 | Score: 1.000
+1501.0s | SCREEN: gameplay | Score: 0.977
+1501.0s | self.legend: wattson | Score: 0.977
+1501.0s | teammate1.legend: catalyst | Score: 0.962
+1501.0s | teammate2.legend: conduit | Score: 0.991
+1501.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.982
+1501.0s | teammate1.shield: {'type': 'purple', 'current': 55, 'max': 100, 'fill_percent': 44.2, 'variant_confirmed': False} | Score: 0.951
+1501.0s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.960
+1501.0s | self.health: 98 | Score: 1.000
+1501.0s | teammate1.health: 98 | Score: 1.000
+1501.0s | teammate2.health: 100 | Score: 1.000
+1501.2s | SCREEN: gameplay | Score: 0.989
+1501.2s | self.legend: wattson | Score: 0.989
+1501.2s | teammate1.legend: catalyst | Score: 0.988
+1501.2s | teammate2.legend: conduit | Score: 0.987
+1501.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.973
+1501.2s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.941
+1501.2s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.952
+1501.2s | self.health: 98 | Score: 1.000
+1501.2s | teammate1.health: 98 | Score: 1.000
+1501.2s | teammate2.health: 100 | Score: 1.000
+1501.4s | SCREEN: gameplay | Score: 0.992
+1501.4s | self.legend: wattson | Score: 0.992
+1501.4s | teammate1.legend: catalyst | Score: 0.987
+1501.4s | teammate2.legend: conduit | Score: 0.989
+1501.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.979
+1501.4s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.950
+1501.4s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.953
+1501.4s | self.health: 98 | Score: 1.000
+1501.4s | teammate1.health: 98 | Score: 1.000
+1501.4s | teammate2.health: 100 | Score: 1.000
+1501.6s | SCREEN: gameplay | Score: 0.993
+1501.6s | self.legend: wattson | Score: 0.993
+1501.6s | teammate1.legend: catalyst | Score: 0.973
+1501.6s | teammate2.legend: conduit | Score: 0.988
+1501.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.970
+1501.6s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.913
+1501.6s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.961
+1501.6s | self.health: 98 | Score: 1.000
+1501.6s | teammate1.health: 98 | Score: 1.000
+1501.6s | teammate2.health: 100 | Score: 1.000
+1501.8s | SCREEN: gameplay | Score: 0.991
+1501.8s | self.legend: wattson | Score: 0.991
+1501.8s | teammate1.legend: catalyst | Score: 0.961
+1501.8s | teammate2.legend: conduit | Score: 0.991
+1501.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.973
+1501.8s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.951
+1501.8s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.961
+1501.8s | self.health: 98 | Score: 1.000
+1501.8s | teammate1.health: 98 | Score: 1.000
+1501.8s | teammate2.health: 100 | Score: 1.000
+1502.0s | SCREEN: gameplay | Score: 0.989
+1502.0s | self.legend: wattson | Score: 0.989
+1502.0s | teammate1.legend: catalyst | Score: 0.905
+1502.0s | teammate2.legend: conduit | Score: 0.969
+1502.0s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.973
+1502.0s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.942
+1502.0s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.985
+1502.0s | self.health: 98 | Score: 1.000
+1502.0s | teammate1.health: 98 | Score: 1.000
+1502.0s | teammate2.health: 100 | Score: 1.000
+1502.2s | SCREEN: gameplay | Score: 0.980
+1502.2s | self.legend: wattson | Score: 0.980
+1502.2s | teammate1.legend: catalyst | Score: 0.967
+1502.2s | teammate2.legend: conduit | Score: 0.981
+1502.2s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.4, 'variant_confirmed': True} | Score: 0.973
+1502.2s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.932
+1502.2s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.968
+1502.2s | self.health: 98 | Score: 1.000
+1502.2s | teammate1.health: 99 | Score: 1.000
+1502.2s | teammate2.health: 100 | Score: 1.000
+1502.4s | SCREEN: gameplay | Score: 0.992
+1502.4s | self.legend: wattson | Score: 0.992
+1502.4s | teammate1.legend: catalyst | Score: 0.985
+1502.4s | teammate2.legend: conduit | Score: 0.992
+1502.4s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.956
+1502.4s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.942
+1502.4s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.960
+1502.4s | self.health: 98 | Score: 1.000
+1502.4s | teammate1.health: 99 | Score: 1.000
+1502.4s | teammate2.health: 100 | Score: 1.000
+1502.6s | SCREEN: gameplay | Score: 0.992
+1502.6s | self.legend: wattson | Score: 0.992
+1502.6s | teammate1.legend: catalyst | Score: 0.984
+1502.6s | teammate2.legend: conduit | Score: 0.990
+1502.6s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.968
+1502.6s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.932
+1502.6s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.984
+1502.6s | self.health: 98 | Score: 1.000
+1502.6s | teammate1.health: 99 | Score: 1.000
+1502.6s | teammate2.health: 100 | Score: 1.000
+1502.8s | SCREEN: gameplay | Score: 0.992
+1502.8s | self.legend: wattson | Score: 0.992
+1502.8s | teammate1.legend: catalyst | Score: 0.941
+1502.8s | teammate2.legend: conduit | Score: 0.982
+1502.8s | self.shield: {'type': 'purpleAmped', 'current': 122, 'max': 125, 'fill_percent': 97.7, 'variant_confirmed': True} | Score: 0.968
+1502.8s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.960
+1502.8s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.969
+1502.8s | self.health: 98 | Score: 1.000
+1502.8s | teammate1.health: 99 | Score: 1.000
+1502.8s | teammate2.health: 100 | Score: 1.000
+1503.0s | SCREEN: gameplay | Score: 0.976
+1503.0s | self.legend: wattson | Score: 0.976
+1503.0s | teammate1.legend: catalyst | Score: 0.971
+1503.0s | teammate2.legend: conduit | Score: 0.985
+1503.0s | self.shield: {'type': 'purple', 'current': 97, 'max': 100, 'fill_percent': 77.9, 'variant_confirmed': False} | Score: 0.993
+1503.0s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 45.1, 'variant_confirmed': False} | Score: 0.971
+1503.0s | teammate2.shield: {'type': 'purple', 'current': 70, 'max': 100, 'fill_percent': 55.6, 'variant_confirmed': False} | Score: 0.984
+1503.0s | self.health: 98 | Score: 1.000
+1503.0s | teammate1.health: 98 | Score: 1.000
+1503.0s | teammate2.health: 99 | Score: 1.000
+1503.2s | SCREEN: gameplay | Score: 0.908
+1503.2s | self.legend: wattson | Score: 0.908
+1503.2s | teammate1.legend: None | Score: 0.819
+1503.2s | teammate2.legend: conduit | Score: 0.893
+1503.2s | self.shield: {'type': 'purple', 'current': 60, 'max': 100, 'fill_percent': 48.1, 'variant_confirmed': False} | Score: 1.000
+1503.2s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 1.000
+1503.2s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 1.000
+1503.2s | self.health: 98 | Score: 1.000
+1503.2s | teammate1.health: 98 | Score: 1.000
+1503.2s | teammate2.health: 100 | Score: 1.000
+1503.4s | SCREEN: gameplay | Score: 0.962
+1503.4s | self.legend: wattson | Score: 0.962
+1503.4s | teammate1.legend: None | Score: 0.826
+1503.4s | teammate2.legend: conduit | Score: 0.924
+1503.4s | self.shield: {'type': 'purple', 'current': 34, 'max': 100, 'fill_percent': 26.9, 'variant_confirmed': False} | Score: 0.989
+1503.4s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 1.000
+1503.4s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 1.000
+1503.4s | self.health: 98 | Score: 1.000
+1503.4s | teammate1.health: 99 | Score: 1.000
+1503.4s | teammate2.health: 100 | Score: 1.000
+1503.6s | SCREEN: gameplay | Score: 0.938
+1503.6s | self.legend: wattson | Score: 0.938
+1503.6s | teammate1.legend: catalyst | Score: 0.901
+1503.6s | teammate2.legend: conduit | Score: 0.930
+1503.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1503.6s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 45.1, 'variant_confirmed': False} | Score: 1.000
+1503.6s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 1.000
+1503.6s | self.health: 98 | Score: 1.000
+1503.6s | teammate1.health: 98 | Score: 1.000
+1503.6s | teammate2.health: 100 | Score: 1.000
+1503.8s | SCREEN: gameplay | Score: 0.910
+1503.8s | self.legend: wattson | Score: 0.910
+1503.8s | teammate1.legend: catalyst | Score: 0.951
+1503.8s | teammate2.legend: conduit | Score: 0.972
+1503.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1503.8s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 0.970
+1503.8s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.969
+1503.8s | self.health: 70 | Score: 1.000
+1503.8s | teammate1.health: 98 | Score: 1.000
+1503.8s | teammate2.health: 100 | Score: 1.000
+1504.0s | SCREEN: unknown | Score: 0.880
+1504.2s | SCREEN: gameplay | Score: 0.928
+1504.2s | self.legend: wattson | Score: 0.928
+1504.2s | teammate1.legend: catalyst | Score: 0.931
+1504.2s | teammate2.legend: conduit | Score: 0.958
+1504.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1504.2s | teammate1.shield: {'type': 'purple', 'current': 56, 'max': 100, 'fill_percent': 44.6, 'variant_confirmed': False} | Score: 1.000
+1504.2s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.954
+1504.2s | self.health: 70 | Score: 1.000
+1504.2s | teammate1.health: 98 | Score: 1.000
+1504.2s | teammate2.health: 100 | Score: 1.000
+1504.4s | SCREEN: gameplay | Score: 0.947
+1504.4s | self.legend: wattson | Score: 0.947
+1504.4s | teammate1.legend: catalyst | Score: 0.952
+1504.4s | teammate2.legend: conduit | Score: 0.987
+1504.4s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1504.4s | teammate1.shield: {'type': 'purple', 'current': 45, 'max': 100, 'fill_percent': 35.6, 'variant_confirmed': False} | Score: 0.975
+1504.4s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.954
+1504.4s | self.health: 70 | Score: 1.000
+1504.4s | teammate1.health: 98 | Score: 1.000
+1504.4s | teammate2.health: 100 | Score: 1.000
+1504.6s | SCREEN: gameplay | Score: 0.939
+1504.6s | self.legend: wattson | Score: 0.939
+1504.6s | teammate1.legend: catalyst | Score: 0.948
+1504.6s | teammate2.legend: conduit | Score: 0.971
+1504.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1504.6s | teammate1.shield: {'type': 'white', 'current': 9, 'max': 50, 'fill_percent': 7.3, 'variant_confirmed': False} | Score: 1.000
+1504.6s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1504.6s | self.health: 34 | Score: 1.000
+1504.6s | teammate1.health: 98 | Score: 1.000
+1504.6s | teammate2.health: 100 | Score: 1.000
+1504.8s | SCREEN: gameplay | Score: 0.982
+1504.8s | self.legend: wattson | Score: 0.982
+1504.8s | teammate1.legend: catalyst | Score: 0.960
+1504.8s | teammate2.legend: conduit | Score: 0.982
+1504.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1504.8s | teammate1.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1504.8s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.945
+1504.8s | self.health: 12 | Score: 1.000
+1504.8s | teammate1.health: 99 | Score: 1.000
+1504.8s | teammate2.health: 100 | Score: 1.000
+1505.0s | SCREEN: gameplay | Score: 0.920
+1505.0s | self.legend: wattson | Score: 0.920
+1505.0s | teammate1.legend: catalyst | Score: 0.964
+1505.0s | teammate2.legend: conduit | Score: 0.984
+1505.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1505.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1505.0s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.953
+1505.0s | self.health: 12 | Score: 1.000
+1505.0s | teammate1.health: 98 | Score: 1.000
+1505.0s | teammate2.health: 100 | Score: 1.000
+1505.2s | SCREEN: gameplay | Score: 0.984
+1505.2s | self.legend: wattson | Score: 0.984
+1505.2s | teammate1.legend: catalyst | Score: 0.983
+1505.2s | teammate2.legend: conduit | Score: 0.986
+1505.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1505.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1505.2s | teammate2.shield: {'type': 'purple', 'current': 48, 'max': 100, 'fill_percent': 38.8, 'variant_confirmed': False} | Score: 0.955
+1505.2s | self.health: 12 | Score: 1.000
+1505.2s | teammate1.health: 99 | Score: 1.000
+1505.2s | teammate2.health: 99 | Score: 1.000
+1505.4s | SCREEN: unknown | Score: 0.870
+1505.6s | SCREEN: gameplay | Score: 0.983
+1505.6s | self.legend: wattson | Score: 0.983
+1505.6s | teammate1.legend: catalyst | Score: 0.943
+1505.6s | teammate2.legend: conduit | Score: 0.977
+1505.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1505.6s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1505.6s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 0.954
+1505.6s | self.health: 11 | Score: 1.000
+1505.6s | teammate1.health: 98 | Score: 1.000
+1505.6s | teammate2.health: 100 | Score: 1.000
+1505.8s | SCREEN: gameplay | Score: 0.946
+1505.8s | self.legend: wattson | Score: 0.946
+1505.8s | teammate1.legend: catalyst | Score: 0.935
+1505.8s | teammate2.legend: conduit | Score: 0.941
+1505.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1505.8s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1505.8s | teammate2.shield: {'type': 'purple', 'current': 71, 'max': 100, 'fill_percent': 56.5, 'variant_confirmed': False} | Score: 1.000
+1505.8s | self.health: 12 | Score: 1.000
+1505.8s | teammate1.health: 98 | Score: 1.000
+1505.8s | teammate2.health: 100 | Score: 1.000
+1506.0s | SCREEN: gameplay | Score: 0.970
+1506.0s | self.legend: wattson | Score: 0.970
+1506.0s | teammate1.legend: catalyst | Score: 0.967
+1506.0s | teammate2.legend: conduit | Score: 0.962
+1506.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1506.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1506.0s | teammate2.shield: {'type': 'purple', 'current': 58, 'max': 100, 'fill_percent': 46.1, 'variant_confirmed': False} | Score: 1.000
+1506.0s | self.health: 12 | Score: 1.000
+1506.0s | teammate1.health: 98 | Score: 1.000
+1506.0s | teammate2.health: 100 | Score: 1.000
+1506.2s | SCREEN: gameplay | Score: 0.972
+1506.2s | self.legend: wattson | Score: 0.972
+1506.2s | teammate1.legend: catalyst | Score: 0.975
+1506.2s | teammate2.legend: conduit | Score: 0.985
+1506.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1506.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1506.2s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.933
+1506.2s | self.health: 12 | Score: 1.000
+1506.2s | teammate1.health: 98 | Score: 1.000
+1506.2s | teammate2.health: 100 | Score: 1.000
+1506.4s | SCREEN: gameplay | Score: 0.979
+1506.4s | self.legend: wattson | Score: 0.979
+1506.4s | teammate1.legend: catalyst | Score: 0.976
+1506.4s | teammate2.legend: conduit | Score: 0.985
+1506.4s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1506.4s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1506.4s | teammate2.shield: {'type': 'purple', 'current': 48, 'max': 100, 'fill_percent': 38.8, 'variant_confirmed': False} | Score: 0.966
+1506.4s | self.health: 3 | Score: 0.889
+1506.4s | teammate1.health: 98 | Score: 1.000
+1506.4s | teammate2.health: 100 | Score: 1.000
+1506.6s | SCREEN: gameplay | Score: 0.943
+1506.6s | self.legend: wattson | Score: 0.943
+1506.6s | teammate1.legend: catalyst | Score: 0.961
+1506.6s | teammate2.legend: conduit | Score: 0.983
+1506.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1506.6s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1506.6s | teammate2.shield: {'type': 'purple', 'current': 48, 'max': 100, 'fill_percent': 38.8, 'variant_confirmed': False} | Score: 0.933
+1506.6s | self.health: 8 | Score: 1.000
+1506.6s | teammate1.health: 98 | Score: 1.000
+1506.6s | teammate2.health: 100 | Score: 1.000
+1506.8s | SCREEN: gameplay | Score: 0.988
+1506.8s | self.legend: wattson | Score: 0.988
+1506.8s | teammate1.legend: catalyst | Score: 0.968
+1506.8s | teammate2.legend: conduit | Score: 0.980
+1506.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1506.8s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1506.8s | teammate2.shield: {'type': 'purple', 'current': 24, 'max': 100, 'fill_percent': 19.0, 'variant_confirmed': False} | Score: 1.000
+1506.8s | self.health: 12 | Score: 1.000
+1506.8s | teammate1.health: 98 | Score: 1.000
+1506.8s | teammate2.health: 100 | Score: 1.000
+1507.0s | SCREEN: gameplay | Score: 0.978
+1507.0s | self.legend: wattson | Score: 0.978
+1507.0s | teammate1.legend: catalyst | Score: 0.943
+1507.0s | teammate2.legend: conduit | Score: 0.948
+1507.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1507.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1507.0s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 1.000
+1507.0s | self.health: 12 | Score: 1.000
+1507.0s | teammate1.health: 98 | Score: 1.000
+1507.0s | teammate2.health: 99 | Score: 1.000
+1507.2s | SCREEN: gameplay | Score: 0.992
+1507.2s | self.legend: wattson | Score: 0.992
+1507.2s | teammate1.legend: catalyst | Score: 0.987
+1507.2s | teammate2.legend: conduit | Score: 0.984
+1507.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1507.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1507.2s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.962
+1507.2s | self.health: 11 | Score: 1.000
+1507.2s | teammate1.health: 99 | Score: 1.000
+1507.2s | teammate2.health: 100 | Score: 1.000
+1507.4s | SCREEN: gameplay | Score: 0.951
+1507.4s | self.legend: wattson | Score: 0.951
+1507.4s | teammate1.legend: catalyst | Score: 0.984
+1507.4s | teammate2.legend: conduit | Score: 0.959
+1507.4s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1507.4s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 0.917
+1507.4s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.980
+1507.4s | self.health: 3 | Score: 1.000
+1507.4s | teammate1.health: 99 | Score: 1.000
+1507.4s | teammate2.health: 100 | Score: 1.000
+1507.6s | SCREEN: gameplay | Score: 0.944
+1507.6s | self.legend: wattson | Score: 0.944
+1507.6s | teammate1.legend: catalyst | Score: 0.970
+1507.6s | teammate2.legend: conduit | Score: 0.966
+1507.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1507.6s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1507.6s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.961
+1507.6s | self.health: 11 | Score: 1.000
+1507.6s | teammate1.health: 98 | Score: 1.000
+1507.6s | teammate2.health: 100 | Score: 1.000
+1507.8s | SCREEN: gameplay | Score: 0.969
+1507.8s | self.legend: wattson | Score: 0.969
+1507.8s | teammate1.legend: catalyst | Score: 0.938
+1507.8s | teammate2.legend: conduit | Score: 0.941
+1507.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1507.8s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1507.8s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.962
+1507.8s | self.health: 12 | Score: 1.000
+1507.8s | teammate1.health: 98 | Score: 1.000
+1507.8s | teammate2.health: 99 | Score: 1.000
+1508.0s | SCREEN: gameplay | Score: 0.965
+1508.0s | self.legend: wattson | Score: 0.965
+1508.0s | teammate1.legend: catalyst | Score: 0.917
+1508.0s | teammate2.legend: conduit | Score: 0.963
+1508.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1508.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1508.0s | teammate2.shield: {'type': 'purple', 'current': 49, 'max': 100, 'fill_percent': 39.2, 'variant_confirmed': False} | Score: 0.966
+1508.0s | self.health: 12 | Score: 1.000
+1508.0s | teammate1.health: 98 | Score: 1.000
+1508.0s | teammate2.health: 100 | Score: 1.000
+1508.2s | SCREEN: gameplay | Score: 0.966
+1508.2s | self.legend: wattson | Score: 0.966
+1508.2s | teammate1.legend: catalyst | Score: 0.919
+1508.2s | teammate2.legend: conduit | Score: 0.970
+1508.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1508.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1508.2s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.942
+1508.2s | self.health: 12 | Score: 1.000
+1508.2s | teammate1.health: 99 | Score: 1.000
+1508.2s | teammate2.health: 100 | Score: 1.000
+1508.4s | SCREEN: gameplay | Score: 0.969
+1508.4s | self.legend: wattson | Score: 0.969
+1508.4s | teammate1.legend: catalyst | Score: 0.945
+1508.4s | teammate2.legend: conduit | Score: 0.978
+1508.4s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1508.4s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1508.4s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.952
+1508.4s | self.health: 3 | Score: 1.000
+1508.4s | teammate1.health: 98 | Score: 1.000
+1508.4s | teammate2.health: 100 | Score: 1.000
+1508.6s | SCREEN: gameplay | Score: 0.963
+1508.6s | self.legend: wattson | Score: 0.963
+1508.6s | teammate1.legend: catalyst | Score: 0.983
+1508.6s | teammate2.legend: conduit | Score: 0.928
+1508.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1508.6s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1508.6s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.990
+1508.6s | self.health: 3 | Score: 0.556
+1508.6s | teammate1.health: 99 | Score: 1.000
+1508.6s | teammate2.health: 100 | Score: 1.000
+1508.8s | SCREEN: gameplay | Score: 0.959
+1508.8s | self.legend: wattson | Score: 0.959
+1508.8s | teammate1.legend: catalyst | Score: 0.941
+1508.8s | teammate2.legend: conduit | Score: 0.987
+1508.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1508.8s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1508.8s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.941
+1508.8s | self.health: 12 | Score: 1.000
+1508.8s | teammate1.health: 98 | Score: 1.000
+1508.8s | teammate2.health: 100 | Score: 1.000
+1509.0s | SCREEN: gameplay | Score: 0.973
+1509.0s | self.legend: wattson | Score: 0.973
+1509.0s | teammate1.legend: catalyst | Score: 0.941
+1509.0s | teammate2.legend: conduit | Score: 0.981
+1509.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1509.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1509.0s | teammate2.shield: {'type': 'purple', 'current': 57, 'max': 100, 'fill_percent': 45.3, 'variant_confirmed': False} | Score: 0.952
+1509.0s | self.health: 12 | Score: 1.000
+1509.0s | teammate1.health: 98 | Score: 1.000
+1509.0s | teammate2.health: 100 | Score: 1.000
+1509.2s | SCREEN: gameplay | Score: 0.977
+1509.2s | self.legend: wattson | Score: 0.977
+1509.2s | teammate1.legend: catalyst | Score: 0.957
+1509.2s | teammate2.legend: conduit | Score: 0.986
+1509.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1509.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1509.2s | teammate2.shield: {'type': 'purple', 'current': 40, 'max': 100, 'fill_percent': 32.3, 'variant_confirmed': False} | Score: 0.973
+1509.2s | self.health: 12 | Score: 1.000
+1509.2s | teammate1.health: 73 | Score: 1.000
+1509.2s | teammate2.health: 100 | Score: 1.000
+1509.4s | SCREEN: gameplay | Score: 0.975
+1509.4s | self.legend: wattson | Score: 0.975
+1509.4s | teammate1.legend: catalyst | Score: 0.975
+1509.4s | teammate2.legend: conduit | Score: 0.990
+1509.4s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1509.4s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1509.4s | teammate2.shield: {'type': 'purple', 'current': 40, 'max': 100, 'fill_percent': 32.3, 'variant_confirmed': False} | Score: 1.000
+1509.4s | self.health: 7 | Score: 1.000
+1509.4s | teammate1.health: 73 | Score: 1.000
+1509.4s | teammate2.health: 100 | Score: 1.000
+1509.6s | SCREEN: gameplay | Score: 0.981
+1509.6s | self.legend: wattson | Score: 0.981
+1509.6s | teammate1.legend: catalyst | Score: 0.917
+1509.6s | teammate2.legend: conduit | Score: 0.993
+1509.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1509.6s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1509.6s | teammate2.shield: {'type': 'purple', 'current': 40, 'max': 100, 'fill_percent': 32.3, 'variant_confirmed': False} | Score: 0.986
+1509.6s | self.health: 8 | Score: 0.889
+1509.6s | teammate1.health: 73 | Score: 1.000
+1509.6s | teammate2.health: 100 | Score: 1.000
+1509.8s | SCREEN: gameplay | Score: 0.985
+1509.8s | self.legend: wattson | Score: 0.985
+1509.8s | teammate1.legend: catalyst | Score: 0.915
+1509.8s | teammate2.legend: conduit | Score: 0.973
+1509.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1509.8s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1509.8s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1509.8s | self.health: 12 | Score: 1.000
+1509.8s | teammate1.health: 73 | Score: 1.000
+1509.8s | teammate2.health: 100 | Score: 1.000
+1510.0s | SCREEN: gameplay | Score: 0.962
+1510.0s | self.legend: wattson | Score: 0.962
+1510.0s | teammate1.legend: catalyst | Score: 0.942
+1510.0s | teammate2.legend: conduit | Score: 0.969
+1510.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1510.0s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.0s | self.health: 12 | Score: 1.000
+1510.0s | teammate1.health: 73 | Score: 1.000
+1510.0s | teammate2.health: 100 | Score: 1.000
+1510.2s | SCREEN: gameplay | Score: 0.962
+1510.2s | self.legend: wattson | Score: 0.962
+1510.2s | teammate1.legend: catalyst | Score: 0.866
+1510.2s | teammate2.legend: conduit | Score: 0.953
+1510.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1510.2s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.2s | self.health: 12 | Score: 1.000
+1510.2s | teammate1.health: 73 | Score: 1.000
+1510.2s | teammate2.health: 71 | Score: 1.000
+1510.4s | SCREEN: gameplay | Score: 0.961
+1510.4s | self.legend: wattson | Score: 0.961
+1510.4s | teammate1.legend: catalyst | Score: 0.883
+1510.4s | teammate2.legend: conduit | Score: 0.954
+1510.4s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.4s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1510.4s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.4s | self.health: 3 | Score: 1.000
+1510.4s | teammate1.health: 73 | Score: 1.000
+1510.4s | teammate2.health: 56 | Score: 1.000
+1510.6s | SCREEN: gameplay | Score: 0.970
+1510.6s | self.legend: wattson | Score: 0.970
+1510.6s | teammate1.legend: catalyst | Score: 0.904
+1510.6s | teammate2.legend: conduit | Score: 0.957
+1510.6s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.6s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1510.6s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.6s | self.health: 2 | Score: 1.000
+1510.6s | teammate1.health: 73 | Score: 1.000
+1510.6s | teammate2.health: 57 | Score: 1.000
+1510.8s | SCREEN: gameplay | Score: 0.958
+1510.8s | self.legend: wattson | Score: 0.958
+1510.8s | teammate1.legend: catalyst | Score: 0.934
+1510.8s | teammate2.legend: conduit | Score: 0.957
+1510.8s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.8s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1510.8s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1510.8s | self.health: 12 | Score: 1.000
+1510.8s | teammate1.health: 73 | Score: 1.000
+1510.8s | teammate2.health: 57 | Score: 1.000
+1511.0s | SCREEN: gameplay | Score: 0.981
+1511.0s | self.legend: wattson | Score: 0.981
+1511.0s | teammate1.legend: catalyst | Score: 0.944
+1511.0s | teammate2.legend: conduit | Score: 0.982
+1511.0s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1511.0s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1511.0s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1511.0s | self.health: 12 | Score: 1.000
+1511.0s | teammate1.health: 73 | Score: 1.000
+1511.0s | teammate2.health: 57 | Score: 1.000
+1511.2s | SCREEN: gameplay | Score: 0.976
+1511.2s | self.legend: wattson | Score: 0.976
+1511.2s | teammate1.legend: catalyst | Score: 0.944
+1511.2s | teammate2.legend: conduit | Score: 0.964
+1511.2s | self.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1511.2s | teammate1.shield: {'type': 'purple', 'current': 14, 'max': 100, 'fill_percent': 11.6, 'variant_confirmed': False} | Score: 1.000
+1511.2s | teammate2.shield: {'type': None, 'current': None, 'max': None, 'fill_percent': None, 'variant_confirmed': False} | Score: 0.000
+1511.2s | self.health: 12 | Score: 1.000
+1511.2s | teammate1.health: 73 | Score: 1.000
+1511.2s | teammate2.health: 57 | Score: 1.000
+1511.4s | SCREEN: unknown | Score: 0.346
+1511.6s | SCREEN: unknown | Score: 0.337
+1511.8s | SCREEN: unknown | Score: 0.346
+1512.0s | SCREEN: unknown | Score: 0.322
+1512.2s | SCREEN: unknown | Score: 0.320
+1512.4s | SCREEN: unknown | Score: 0.350
+1512.6s | SCREEN: unknown | Score: 0.377
+1512.8s | SCREEN: unknown | Score: 0.332
+1513.0s | SCREEN: unknown | Score: 0.341
+1513.2s | SCREEN: unknown | Score: 0.310
+1513.4s | SCREEN: unknown | Score: 0.351
+1513.6s | SCREEN: unknown | Score: 0.306
+1513.8s | SCREEN: unknown | Score: 0.501
+1514.0s | SCREEN: unknown | Score: 0.335
+1514.2s | SCREEN: unknown | Score: 0.342
+1514.4s | SCREEN: unknown | Score: 0.345
+1514.6s | SCREEN: unknown | Score: 0.345
+1514.8s | SCREEN: unknown | Score: 0.344
+
+Saved 150 observations.
+Output: /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/gameplay_61d3a4307078/hud.json
+[batch] 1/4 samples 1-50 of 150; previous visual observations=0
+[perception-rag] snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=7; weapon_groups=8; chars=6313; sha256=100c111d3d84019751eefd7b24a68f61f853e036275527cf9a9e191244c8f4f0
+[evidence] sending 50 images; max_tokens=4096; read timeout=3600.0s; thinking=off; diagnostics=/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224115_evidence_9cdea614
+
+[evidence] 84s; reasoning chars=0; final chars=0
+{
+  "status": "ok",
+  "observations": [
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "High ground platform with metal grating; transparent hardlight barrier ahead; open space beyond; distant orange tower structure",
+      "confidence": 0.95
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Sloped metallic ramp to left; grassy terrain below platform level",
+      "confidence": 0.9
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Hardlight mesh visible as translucent blue barrier blocking forward movement",
+      "confidence": 0.9
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Open sky and distant structures indicate elevated position with fallback routes downward",
+      "confidence": 0.85
+    },
+    {
+      "frame": 3,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Switched to Hemlok Burst AR",
+      "confidence": 0.95
+    },
+    {
+      "frame": 11,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Holstered Hemlok, switched to Wingman",
+      "confidence": 0.9
+    },
+    {
+     
+[evidence] 99s; reasoning chars=0; final chars=1287
+ "frame": 19,
+      "kind": "enemy_visible",
+      "subject": "enemy_1",
+      "value": "Enemy visible on lower slope, moving upward",
+      "confidence": 0.85
+    },
+    {
+      "frame": 20,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing Wingman at enemy on slope",
+      "confidence": 0.9
+    },
+    {
+      "frame": 22,
+      "kind": "enemy_knocked",
+      "subject": "enemy_1",
+      "value": "Enemy knocked down (88 damage notification)",
+      "confidence": 0.95
+    },
+    {
+      "frame": 24,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Second enemy knocked down (visible knock notification)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 27,
+      "kind": "teammate_movement",
+      "subject": "teammate1",
+      "value": "Catalyst running forward across platform",
+      "confidence": 0.85
+    },
+    {
+      "frame": 36,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson throwing device (likely fence node or pylon)",
+      "confidence": 0.8
+    },
+    {
+      "frame": 41,
+      "kind": "ui_menu",
+      "subject": "self",
+
+[evidence] 114s; reasoning chars=0; final chars=2413
+      "value": "Ping wheel open with 'DEFEND HERE' selected",
+      "confidence": 0.9
+    },
+    {
+      "frame": 45,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson deploying device (purple visual effect consistent with fence)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 46,
+      "kind": "teammate_movement",
+      "subject": "teammate2",
+      "value": "Conduit visible moving across platform",
+      "confidence": 0.8
+    },
+    {
+      "frame": 47,
+      "kind": "enemy_visible",
+      "subject": "enemy_3",
+      "value": "Multiple enemies visible on distant slope, moving laterally",
+      "confidence": 0.75
+    }
+  ],
+  "unknowns": [
+    "Exact enemy count beyond initial two knocked",
+    "Whether knocked enemies were finished or revived",
+    "Specific ability used by teammates",
+    "Full squad status of opposing teams"
+  ],
+  "errors": []
+}
+[evidence] finish=stop; usage={'completion_tokens': 1036, 'prompt_tokens': 17315, 'total_tokens': 18351, 'prompt_tokens_details': {'cached_tokens': 0}}; saved /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224115_evidence_9cdea614/final.txt
+[batch] 2/4 samples 38-87 of 150; previous visual observations=14
+[perception-rag] snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=7; weapon_groups=8; chars=6313; sha256=100c111d3d84019751eefd7b24a68f61f853e036275527cf9a9e191244c8f4f0
+[evidence] sending 50 images; max_tokens=4096; read timeout=3600.0s; thinking=off; diagnostics=/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224320_evidence_6401043e
+
+[evidence] 80s; reasoning chars=0; final chars=0
+{
+  "status": "partial",
+  "observations": [
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Elevated metallic platform with solar panel texture; transparent hardlight barrier ahead; open sky and distant structures",
+      "confidence": 0.95
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Sloped metallic ramp to left; grassy terrain below platform level",
+      "confidence": 0.9
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Hardlight mesh visible as translucent blue barrier blocking forward movement",
+      "confidence": 0.9
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Open sky and distant structures indicate elevated position with fallback routes downward",
+      "confidence": 0.85
+    },
+    {
+      "frame": 4,
+      "kind": "ui_menu",
+      "subject": "self",
+      "value": "Ping wheel open with 'DEFEND HERE' selected",
+      "confidence": 0.9
+    },
+    {
+      "frame": 8,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson deploying device (purple visual effect consistent with fence)",
+      "confidence": 0.85
+   
+[evidence] 95s; reasoning chars=0; final chars=1310
+ },
+    {
+      "frame": 15,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson deploying Interception Pylon (white device with lightning symbol)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 34,
+      "kind": "enemy_visible",
+      "subject": "enemy_1",
+      "value": "Enemy visible near large curved structure, taking cover",
+      "confidence": 0.85
+    },
+    {
+      "frame": 35,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing Hemlok Burst AR at enemy near structure",
+      "confidence": 0.9
+    },
+    {
+      "frame": 36,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Continued firing at enemy; damage numbers visible (20)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 37,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; enemy still visible behind cover",
+      "confidence": 0.85
+    },
+    {
+      "frame": 38,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing at enemy; damage numbers visible (20)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 39,
+      "kind": "firing
+[evidence] 110s; reasoning chars=0; final chars=2444
+",
+      "subject": "self",
+      "value": "Firing continues; enemy partially obscured by cover",
+      "confidence": 0.8
+    },
+    {
+      "frame": 40,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing at enemy; damage numbers visible (20)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 41,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; enemy still engaged behind cover",
+      "confidence": 0.8
+    },
+    {
+      "frame": 42,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing at enemy; damage numbers visible (20)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 43,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; enemy partially visible behind cover",
+      "confidence": 0.75
+    },
+    {
+      "frame": 44,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson fence active (blue electrical arcs visible)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 45,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Switched to Wingman pistol",
+      "confidence":
+[evidence] 125s; reasoning chars=0; final chars=3589
+ 0.9
+    },
+    {
+      "frame": 46,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Switched back to Hemlok Burst AR",
+      "confidence": 0.9
+    }
+  ],
+  "unknowns": [
+    "Exact enemy count beyond initial visible enemy",
+    "Whether enemy was knocked or eliminated",
+    "Full squad status of opposing teams",
+    "Whether teammates engaged enemies off-screen"
+  ],
+  "errors": []
+}
+[evidence] finish=stop; usage={'completion_tokens': 1261, 'prompt_tokens': 18686, 'total_tokens': 19947, 'prompt_tokens_details': {'cached_tokens': 1098}}; saved /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224320_evidence_6401043e/final.txt
+[batch] 3/4 samples 75-124 of 150; previous visual observations=20
+[perception-rag] snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=7; weapon_groups=8; chars=6313; sha256=100c111d3d84019751eefd7b24a68f61f853e036275527cf9a9e191244c8f4f0
+[evidence] sending 50 images; max_tokens=4096; read timeout=3600.0s; thinking=off; diagnostics=/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224529_evidence_d746b2e8
+
+[evidence] 82s; reasoning chars=0; final chars=0
+{
+  "status": "partial",
+  "observations": [
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Elevated metallic platform with large curved pipe structure; open grassy area ahead; distant building geometry",
+      "confidence": 0.9
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Large curved pipe provides partial cover; open sightlines to grassy area",
+      "confidence": 0.85
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Distant building with curved architecture visible; open sky above",
+      "confidence": 0.8
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Grassy terrain with visible pathways; elevated position with fallback routes",
+      "confidence": 0.75
+    },
+    {
+      "frame": 1,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing Hemlok Burst AR at enemy near pipe structure",
+      "confidence": 0.9
+    },
+    {
+      "frame": 2,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Continued firing; enemy partially visible behind pipe",
+      "confidence": 0.85
+
+[evidence] 97s; reasoning chars=0; final chars=1266
+    },
+    {
+      "frame": 3,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; damage numbers visible (20)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 4,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing at enemy; enemy still engaged behind cover",
+      "confidence": 0.8
+    },
+    {
+      "frame": 5,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; enemy partially obscured",
+      "confidence": 0.75
+    },
+    {
+      "frame": 6,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Switched to Wingman pistol",
+      "confidence": 0.9
+    },
+    {
+      "frame": 7,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson fence active (blue electrical arcs visible)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 8,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Switched back to Hemlok Burst AR",
+      "confidence": 0.9
+    },
+    {
+      "frame": 16,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing at enemy in
+[evidence] 112s; reasoning chars=0; final chars=2385
+ open grassy area",
+      "confidence": 0.85
+    },
+    {
+      "frame": 17,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; enemy visible in open",
+      "confidence": 0.8
+    },
+    {
+      "frame": 22,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Nemesis rifle visible (energy weapon with glowing effect)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 23,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing Nemesis at enemy near building",
+      "confidence": 0.85
+    },
+    {
+      "frame": 24,
+      "kind": "enemy_knocked",
+      "subject": "enemy_1",
+      "value": "Enemy knocked (ICEMAN notification visible)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 25,
+      "kind": "enemy_knocked",
+      "subject": "enemy_1",
+      "value": "Enemy knocked confirmed (assist notification visible)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 26,
+      "kind": "enemy_knocked",
+      "subject": "enemy_1",
+      "value": "Enemy knocked (ICEMAN knock notification persists)",
+      "confidence": 0.85
+    },
+    {
+
+[evidence] 127s; reasoning chars=0; final chars=3504
+      "frame": 27,
+      "kind": "enemy_knocked",
+      "subject": "enemy_1",
+      "value": "Enemy knocked (ICEMAN knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 28,
+      "kind": "enemy_knocked",
+      "subject": "enemy_1",
+      "value": "Enemy knocked (ICEMAN knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 36,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 37,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 38,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 39,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+   
+[evidence] 142s; reasoning chars=0; final chars=4615
+ {
+      "frame": 40,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 41,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 42,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 43,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 44,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 45,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.
+[evidence] 157s; reasoning chars=0; final chars=5730
+85
+    },
+    {
+      "frame": 46,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 47,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 48,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 49,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    },
+    {
+      "frame": 50,
+      "kind": "enemy_knocked",
+      "subject": "enemy_2",
+      "value": "Enemy knocked (NASTYNATSU knock notification visible)",
+      "confidence": 0.85
+    }
+  ],
+  "unknowns": [
+    "Whether knocked enemies were finished or revived",
+    "Full enemy squad status beyond visible knock notifications",
+    "Teammate engagement status off-screen",
+    "Exact number of remaining enemies
+[evidence] 172s; reasoning chars=0; final chars=6905
+"
+  ],
+  "errors": []
+}
+[evidence] finish=stop; usage={'completion_tokens': 2272, 'prompt_tokens': 19195, 'total_tokens': 21467, 'prompt_tokens_details': {'cached_tokens': 1098}}; saved /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224529_evidence_d746b2e8/final.txt
+[batch] 4/4 samples 112-150 of 150; previous visual observations=16
+[perception-rag] snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=7; weapon_groups=8; chars=6313; sha256=100c111d3d84019751eefd7b24a68f61f853e036275527cf9a9e191244c8f4f0
+[evidence] sending 39 images; max_tokens=4096; read timeout=3600.0s; thinking=off; diagnostics=/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224822_evidence_4d67f49e
+
+[evidence] 67s; reasoning chars=0; final chars=0
+{
+  "status": "partial",
+  "observations": [
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Grassy terrain with elevated metallic platform and large curved pipe structure; distant building geometry visible",
+      "confidence": 0.9
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Large curved pipe provides partial cover; open sightlines to grassy area ahead",
+      "confidence": 0.85
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Distant building with curved architecture visible; open sky above",
+      "confidence": 0.8
+    },
+    {
+      "frame": 1,
+      "kind": "scene_geometry",
+      "subject": "environment",
+      "value": "Grassy terrain with visible pathways; elevated position with fallback routes",
+      "confidence": 0.75
+    },
+    {
+      "frame": 1,
+      "kind": "enemy_knocked",
+      "subject": "enemy",
+      "value": "Assist knock notification visible (NASTYNATSU)",
+      "confidence": 0.95
+    },
+    {
+      "frame": 4,
+      "kind": "weapon_switch",
+      "subject": "self",
+[evidence] 82s; reasoning chars=0; final chars=1188
+
+      "value": "Switched to Wingman pistol",
+      "confidence": 0.9
+    },
+    {
+      "frame": 5,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing Wingman at enemy near building",
+      "confidence": 0.85
+    },
+    {
+      "frame": 10,
+      "kind": "weapon_switch",
+      "subject": "self",
+      "value": "Switched back to Hemlok Burst AR",
+      "confidence": 0.9
+    },
+    {
+      "frame": 11,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing Hemlok at enemy near building",
+      "confidence": 0.85
+    },
+    {
+      "frame": 14,
+      "kind": "ability_use",
+      "subject": "self",
+      "value": "Wattson fence deployed (yellow electrical arcs visible)",
+      "confidence": 0.9
+    },
+    {
+      "frame": 16,
+      "kind": "firing",
+      "subject": "self",
+      "value": "Firing continues; enemy visible near building",
+      "confidence": 0.8
+    },
+    {
+      "frame": 21,
+      "kind": "enemy_knocked",
+      "subject": "enemy",
+      "value": "Assist knock notification visible (BAD BAD BAD)",
+      "confidence": 0.95
+    },
+    {
+      "frame": 23,
+      "kind
+[evidence] 97s; reasoning chars=0; final chars=2319
+": "squad_wipe",
+      "subject": "environment",
+      "value": "Champion notification displayed",
+      "confidence": 0.98
+    }
+  ],
+  "unknowns": [
+    "Whether knocked enemies were finished or revived",
+    "Full enemy squad status beyond visible knock notifications",
+    "Teammate engagement status off-screen",
+    "Exact number of remaining enemies"
+  ],
+  "errors": []
+}
+[evidence] finish=stop; usage={'completion_tokens': 838, 'prompt_tokens': 15331, 'total_tokens': 16169, 'prompt_tokens_details': {'cached_tokens': 1098}}; saved /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T224822_evidence_4d67f49e/final.txt
+[tactical-input] format=compact; observations=1720; full_json_bytes=374830; sent_json_bytes=194680; savings=48.1%; roundtrip=ok
+[tactical-context] text_tokens=115448; template_margin=1024; generation_budget=20000; context_limit=262144; estimated_required=136472
+[tactical] sending 0 images; max_tokens=20000; read timeout=3600.0s; thinking=off; diagnostics=/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T225003_tactical_7a30db56
+
+[tactical] 258s; reasoning chars=0; final chars=0
+{
+  "status": "partial",
+  "summary": "The squad engaged an enemy on a lower slope from an elevated platform, utilizing Wattson's fences and pylons to control the area. While initial suppression was effective, the engagement dragged on in open sightlines as the player's health dropped critically low (12 HP, no shield) without securing a knock or wipe. The decision to remain in the open while under sustained fire, despite having fallback routes downward, prioritized damage output over survival and zone safety.",
+  "events": [
+    {
+      "claim": "Engagement on lower slope from elevated platform",
+      "evidence_ids": ["vis_19_7", "vis_20_8", "vis_36_10", "vis_45_12"],
+      "confidence": 0.95
+    },
+    {
+      "claim": "Prolonged exposure in open area with diminishing shield/health",
+      "evidence_ids": ["vis_72_22", "vis_73_23", "vis_74_24", "vis_189_1268"],
+      "confidence": 0.98
+   
+[tactical] 273s; reasoning chars=0; final chars=904
+ },
+    {
+      "claim": "Teammate Catalyst took heavy damage (Shield < 50)",
+      "evidence_ids": ["vis_234_235", "vis_1311_1312"],
+      "confidence": 0.97
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Prioritize the fallback route down the ramp immediately upon taking significant damage or if the enemy is not quickly eliminated.",
+      "evidence_ids": ["vis_1_2", "vis_4_4"],
+      "knowledge_chunk_ids": ["coach.fight.disengage.v1", "coach.terrain.cover.v1"],
+      "confidence": 0.95
+    },
+    {
+      "text": "Switch to the Wingman or Nemesis for shorter exposure bursts rather than sustaining fire with the Hemlok in the open.",
+      "evidence_ids": ["vis_11_6", "vis_80_29", "vis_96_46"],
+      "knowledge_chunk_ids": ["coach.loadout.burst_cover.v1"],
+      "confidence": 0.90
+    },
+    {
+[tactical] 288s; reasoning chars=0; final chars=1716
+
+      "text": "Do not commit to a revive or push if the enemy squad is not isolated; wait for a confirmed safe window.",
+      "evidence_ids": ["vis_234_235", "vis_1311_1312"],
+      "knowledge_chunk_ids": ["coach.fight.rescue_commitment.v1"],
+      "confidence": 0.92
+    }
+  ],
+  "uncertainties": [
+    "Exact number of remaining enemies off-screen; a single visible enemy does not guarantee no others.",
+    "Status of the enemy knocked (if any); a knock does not confirm a wipe or safety to push.",
+    "Teammate availability for support fire or revive; 'Catalyst running forward' does not confirm they are engaged or alive at the end of the clip."
+  ],
+  "errors": []
+}
+[tactical] finish=stop; usage={'completion_tokens': 744, 'prompt_tokens': 115465, 'total_tokens': 116209, 'prompt_tokens_details': {'cached_tokens': 0}}; saved /media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/model_debug/20261130T225003_tactical_7a30db56/final.txt
+{
+  "status": "partial",
+  "report": "/media/tony/New Volume/DOCUMENTS/UTAH/aiHarper/spectre/pa3/runs/gameplay_61d3a4307078/result/report.json"
+}

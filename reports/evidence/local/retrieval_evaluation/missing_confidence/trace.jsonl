@@ -1,0 +1,2 @@
+{"ts": "2026-12-01T00:15:54.429592+00:00", "event": "run_start", "mode": "fixture_replay", "segment_id": "synthetic_knock_01", "patch": "unknown"}
+{"ts": "2026-12-01T00:15:54.429614+00:00", "event": "boundary_rejected", "reason": "ContractError: evidence time/confidence"}

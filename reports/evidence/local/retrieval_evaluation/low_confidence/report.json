@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "partial",
+  "summary": "Enemy knocked",
+  "events": [
+    {
+      "timestamp_s": 4,
+      "claim": "Enemy knocked",
+      "evidence_ids": [
+        "ev_001"
+      ],
+      "confidence": 0.4
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+      "evidence_ids": [
+        "ev_001"
+      ],
+      "knowledge_chunk_ids": [
+        "combat.knock_vs_wipe.v1"
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "uncertainties": [
+    "Evidence incomplete/low confidence"
+  ],
+  "errors": []
+}

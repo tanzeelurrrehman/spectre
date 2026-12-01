@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "failed",
+  "summary": "Coaching withheld: boundary validation or execution failed.",
+  "events": [],
+  "recommendations": [],
+  "uncertainties": [
+    "No validated tactical report"
+  ],
+  "errors": [
+    "ContractError: evidence time/confidence"
+  ]
+}

@@ -1,0 +1,8 @@
+{"ts": "2026-12-01T00:15:47.336219+00:00", "event": "run_start", "mode": "fixture_replay", "segment_id": "synthetic_knock_01", "patch": "unknown"}
+{"ts": "2026-12-01T00:15:47.336251+00:00", "event": "evidence_validated", "observations": 1, "status": "ok"}
+{"ts": "2026-12-01T00:15:47.339658+00:00", "event": "mcp_rpc", "method": "initialize", "request_id": 1, "ms": 3.39}
+{"ts": "2026-12-01T00:15:47.346867+00:00", "event": "mcp_rpc", "method": "tools/list", "request_id": 3, "ms": 2.2}
+{"ts": "2026-12-01T00:15:47.358401+00:00", "event": "mcp_rpc", "method": "tools/call", "request_id": 4, "ms": 11.51}
+{"ts": "2026-12-01T00:15:47.358685+00:00", "event": "retrieved", "status": "ok", "ids": ["coach.fight.push.v1", "combat.knock_vs_wipe.v1", "combat.damage_vs_knock.v1", "coach.fight.revive.v1", "coach.fight.rescue_commitment.v1"], "corpus_hash": "159f34cc7b7822569725a08fc027b2e885096d6e91a7b5025466155d71bb0cea"}
+{"ts": "2026-12-01T00:15:47.358718+00:00", "event": "tactical_candidate", "status": "ok", "summary": "Squad wiped"}
+{"ts": "2026-12-01T00:15:47.358771+00:00", "event": "report_validated", "status": "ok", "semantic_notes": []}

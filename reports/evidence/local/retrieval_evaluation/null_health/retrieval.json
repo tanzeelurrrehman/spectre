@@ -1,0 +1,109 @@
+{
+  "status": "ok",
+  "chunks": [
+    {
+      "title": "Unknown health or shield",
+      "text": "Missing detector output is unknown, not zero health, downed or dead.",
+      "category": "hud_semantics",
+      "entities": [
+        "health",
+        "shield",
+        "null"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "hud.null.v1",
+      "score": 0.89496
+    },
+    {
+      "title": "Player state evidence",
+      "text": "A downed state differs from elimination. HUD bars alone may be misread; require distinct evidence for downed or deathboxed state.",
+      "category": "hud_semantics",
+      "entities": [
+        "downed",
+        "deathbox",
+        "alive"
+      ],
+      "source_url": null,
+      "source_type": "curated_rule",
+      "source_ref": null,
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "rule",
+      "chunk_id": "hud.downed.v1",
+      "score": 0.48265
+    },
+    {
+      "title": "Heal in combat behind cover",
+      "text": "Author favors repeated shoot/heal/shoot/heal cycles behind nearby usable cover, rather than always leaving the fight for a distant safe zone. Small heals can preserve tempo, especially with applicable Wattson healing upgrades. Check actual cover and timing; under immediate fire or without safe line-of-sight break, do not blindly heal.",
+      "category": "coaching_tactics",
+      "entities": [
+        "health",
+        "shield",
+        "healing",
+        "cover",
+        "Wattson"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.heal.v1",
+      "score": 0.37634
+    },
+    {
+      "title": "Pre-aim, damage trade and immediate recovery",
+      "text": "Author favors pre-aiming from cover, brief damage trades, returning behind cover and starting a heal as early as safely possible during the retreat. Small shield recovery can change the next engagement even when a player is low on flesh health; do not evaluate aggression using HP alone. An opponent may underestimate recovery, but mental state is not directly observable. Applicable healing upgrades or amps can accelerate recovery only when confirmed. Cancel or delay healing if the enemy can reach or shoot the player before it is safe; do not invent exact healing durations or HP thresholds.",
+      "category": "coaching_tactics",
+      "entities": [
+        "heal",
+        "cover",
+        "shield cell",
+        "syringe",
+        "Wattson"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.heal_tempo.v1",
+      "score": 0.37191
+    },
+    {
+      "title": "Healing under pursuit and weapon draw timing",
+      "text": "Author heals behind usable cover, not next to an immediate enemy. When an enemy reaches or can attack the player during a heal, author generally cancels even very near completion to draw a weapon and fight. If distance and approach time plausibly permit finishing the heal and drawing the weapon before the threat arrives, completing it can be a calculated risk. Account for nonzero weapon draw time, not only heal time remaining. Half-second and one-second examples are illustrative, never fixed thresholds. Do not infer approach timing, cover, heal completion or the player\u2019s intent when evidence is inadequate.",
+      "category": "coaching_tactics",
+      "entities": [
+        "heal",
+        "battery",
+        "medkit",
+        "enemy approach"
+      ],
+      "source_url": null,
+      "source_type": "user_tactical_policy",
+      "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+      "source_date": null,
+      "verified_at": null,
+      "patch_scope": "patch_independent",
+      "kind": "heuristic",
+      "chunk_id": "coach.fight.heal_interrupt.v1",
+      "score": 0.29105
+    }
+  ],
+  "query": "unknown health null HUD",
+  "latency_ms": 0.916,
+  "error": null,
+  "corpus_hash": "159f34cc7b7822569725a08fc027b2e885096d6e91a7b5025466155d71bb0cea"
+}

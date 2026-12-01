@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "partial",
+  "summary": "Knowledge unavailable or no applicable match; coaching withheld.",
+  "events": [],
+  "recommendations": [],
+  "uncertainties": [
+    "Knowledge retrieval incomplete",
+    "Knowledge unavailable"
+  ],
+  "errors": [
+    "transport failure"
+  ]
+}

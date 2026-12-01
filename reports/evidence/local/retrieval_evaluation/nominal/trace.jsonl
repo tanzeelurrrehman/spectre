@@ -1,0 +1,8 @@
+{"ts": "2026-12-01T00:15:54.407064+00:00", "event": "run_start", "mode": "fixture_replay", "segment_id": "synthetic_knock_01", "patch": "unknown"}
+{"ts": "2026-12-01T00:15:54.407104+00:00", "event": "evidence_validated", "observations": 1, "status": "ok"}
+{"ts": "2026-12-01T00:15:54.407527+00:00", "event": "mcp_rpc", "method": "initialize", "request_id": 1, "ms": 0.41}
+{"ts": "2026-12-01T00:15:54.408304+00:00", "event": "mcp_rpc", "method": "tools/list", "request_id": 3, "ms": 0.4}
+{"ts": "2026-12-01T00:15:54.409741+00:00", "event": "mcp_rpc", "method": "tools/call", "request_id": 4, "ms": 1.42}
+{"ts": "2026-12-01T00:15:54.409945+00:00", "event": "retrieved", "status": "ok", "ids": ["coach.fight.push.v1", "combat.knock_vs_wipe.v1", "combat.damage_vs_knock.v1", "coach.fight.revive.v1", "coach.fight.rescue_commitment.v1"], "corpus_hash": "159f34cc7b7822569725a08fc027b2e885096d6e91a7b5025466155d71bb0cea"}
+{"ts": "2026-12-01T00:15:54.409972+00:00", "event": "tactical_candidate", "status": "ok", "summary": "Enemy knocked"}
+{"ts": "2026-12-01T00:15:54.410125+00:00", "event": "report_validated", "status": "ok", "semantic_notes": []}

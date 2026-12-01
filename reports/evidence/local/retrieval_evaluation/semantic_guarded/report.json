@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "synthetic_knock_01",
+  "status": "partial",
+  "summary": "No validated event summary; see remaining recommendations and uncertainties.",
+  "events": [],
+  "recommendations": [
+    {
+      "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+      "evidence_ids": [
+        "ev_001"
+      ],
+      "knowledge_chunk_ids": [
+        "combat.knock_vs_wipe.v1"
+      ],
+      "confidence": 0.7
+    }
+  ],
+  "uncertainties": [],
+  "errors": [
+    "Semantic item omitted: events[1]: no positive wipe evidence. Original retained in candidate_report.json.",
+    "Semantic summary omitted: wipe not established."
+  ]
+}

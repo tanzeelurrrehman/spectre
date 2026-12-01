@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "segment_id": "input",
+  "status": "partial",
+  "summary": "Switching to melee immediately after shield break without a confirmed kill or clear path is risky.",
+  "events": [
+    {
+      "claim": "Switching to melee immediately after shield break without a confirmed kill or clear path is risky.",
+      "evidence_ids": [
+        "vis_429_128",
+        "vis_431_130"
+      ],
+      "confidence": 0.85,
+      "timestamp_s": 1165.59508957633
+    }
+  ],
+  "recommendations": [
+    {
+      "text": "Prioritize shield regeneration using a Syringe or Shield Cell *only* after securing cover (e.g., behind the display counters or inside the building) and establishing threat suppression with your team, rather than healing while moving through open doorways.",
+      "evidence_ids": [
+        "vis_30_10",
+        "vis_30_11"
+      ],
+      "confidence": 0.95,
+      "knowledge_chunk_ids": [
+        "coach.fight.heal.v1",
+        "coach.fight.team_awareness.v1"
+      ]
+    },
+    {
+      "text": "When an enemy shield is broken and ammo is low, switch to a secondary weapon (Mastiff) or continue firing the Flatline from cover rather than committing to a melee attack unless the enemy is visibly out of range or downed.",
+      "evidence_ids": [
+        "vis_38_18",
+        "vis_429_128"
+      ],
+      "confidence": 0.9,
+      "knowledge_chunk_ids": [
+        "coach.fight.movement_disruption.v1"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Evidence incomplete/low confidence",
+    "Exact distance of the enemy from the player during the Shield Cell usage.",
+    "Whether the player had a clear line of sight to a safe retreat route at the moment of the melee switch.",
+    "The specific inventory state (e.g., remaining ammo count) of the Flatline and Mastiff at the critical moments."
+  ],
+  "errors": [
+    "1 item(s) omitted due to invalid fields or references; raw model response retained"
+  ]
+}
