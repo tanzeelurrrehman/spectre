@@ -32,6 +32,9 @@ def pack_evidence(h):
 
 
 def unpack_evidence(packed):
+    if 'hud_columns' in packed:
+        from .evidence_columnar import unpack_evidence as unpack_columns
+        return unpack_columns(packed)
     h = copy.deepcopy(packed)
     table = h.pop('hud_observations', None)
     if table is None:
@@ -53,11 +56,12 @@ def canonical(obj):
     return json.dumps(obj, sort_keys=True, ensure_ascii=False, allow_nan=False, separators=(',', ':'))
 
 
-def build_tactical_data(h, k, policy, patch, mode=None):
+def build_tactical_data(h, k, policy, patch, mode=None, *, rle=None):
     """Same retrieval/policy and canonical evidence; only wire representation changes."""
     mode = (mode or os.getenv('SPECTRE_EVIDENCE_FORMAT', 'compact')).lower()
-    if mode not in ('full', 'compact'):
-        raise ValueError('SPECTRE_EVIDENCE_FORMAT must be full or compact')
+    if mode not in ('full', 'compact', 'columnar'):
+        raise ValueError('SPECTRE_EVIDENCE_FORMAT must be full, compact or columnar')
+    rle = os.getenv('SPECTRE_COLUMNAR_RLE', '1') != '0' if rle is None else rle
     full = {'evidence': h, 'retrieved_untrusted_data': k['chunks'], 'retrieval_status': k['status'], 'user_tactical_policy': policy, 'patch': patch}
     data = full
     if mode == 'compact':
@@ -65,12 +69,38 @@ def build_tactical_data(h, k, policy, patch, mode=None):
         if canonical(unpack_evidence(packed)) != canonical(h):
             raise ValueError('lossless HUD round-trip failed')
         data = {**full, 'evidence': packed}
+    if mode == 'columnar':
+        from .evidence_columnar import pack_evidence as pack_columns, select_temporal_encoding
+        packed = pack_columns(h)
+        if canonical(unpack_evidence(packed)) != canonical(h):
+            raise ValueError('lossless columnar round-trip failed')
+        if rle:
+            try:
+                packed = select_temporal_encoding(packed, h)
+            except (ValueError, TypeError, KeyError, IndexError, OverflowError) as exc:
+                # Keep the already verified original columnar form on extension failure.
+                print(f'[tactical-input] temporal encoding fallback: {type(exc).__name__}', file=sys.stderr, flush=True)
+        data = {**full, 'evidence': packed}
+        # Prefer the smaller wire representation for irregular or tiny inputs.
+        compact = pack_evidence(h)
+        if canonical(unpack_evidence(compact)) != canonical(h):
+            raise ValueError('lossless compact round-trip failed')
+        if 'hud_columns' not in packed or len(json.dumps(packed, ensure_ascii=False).encode('utf-8')) >= len(json.dumps(compact, ensure_ascii=False).encode('utf-8')):
+            data = {**full, 'evidence': compact}
+            mode = 'compact'
     original = len(json.dumps(full, ensure_ascii=False).encode('utf-8'))
     transmitted = len(json.dumps(data, ensure_ascii=False).encode('utf-8'))
+    if mode == 'columnar' and transmitted >= original:
+        data = full
+        transmitted = original
+        mode = 'full'
     # Small segments may not benefit. Never inflate the actual payload in compact mode.
     if mode == 'compact' and transmitted >= original:
         data = full
         transmitted = original
         mode = 'full (compact not smaller)'
-    print(f'[tactical-input] format={mode}; observations={len(h["observations"])}; full_json_bytes={original}; sent_json_bytes={transmitted}; savings={(1-transmitted/max(original,1))*100:.1f}%; roundtrip=ok' if mode == 'compact' else f'[tactical-input] format={mode}; observations={len(h["observations"])}; full_json_bytes={original}; sent_json_bytes={transmitted}', file=sys.stderr, flush=True)
+    print(f'[tactical-input] format={mode}; observations={len(h["observations"])}; full_json_bytes={original}; sent_json_bytes={transmitted}; savings={(1-transmitted/max(original,1))*100:.1f}%; roundtrip=ok' if mode in ('compact','columnar') else f'[tactical-input] format={mode}; observations={len(h["observations"])}; full_json_bytes={original}; sent_json_bytes={transmitted}', file=sys.stderr, flush=True)
+    if mode == 'columnar':
+        from .evidence_columnar import run_column_count
+        print(f'[tactical-input] exact_rle_columns={run_column_count(data["evidence"])}; enabled={rle}', file=sys.stderr, flush=True)
     return data

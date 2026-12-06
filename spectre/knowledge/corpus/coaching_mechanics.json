@@ -157,15 +157,15 @@
       "low health",
       "cover"
     ],
-    "text": "Author heals behind usable cover, not next to an immediate enemy. When an enemy reaches or can attack the player during a heal, author generally cancels even very near completion to draw a weapon and fight. If distance and approach time plausibly permit finishing the heal and drawing the weapon before the threat arrives, completing it can be a calculated risk. Account for nonzero weapon draw time, not only heal time remaining. Half-second and one-second examples are illustrative, never fixed thresholds. Do not infer approach timing, cover, heal completion or the player’s intent when evidence is inadequate.",
+    "text": "Author takes calculated healing risks, including limited cover or open positions when a credible action window exists. Compare remaining heal time plus weapon readiness with earliest plausible meaningful enemy fire or arrival, not only walking distance. Generally cancel and draw a weapon when the threat can punish before recovery; finishing near completion is reasonable when the available window and expected benefit justify it. Half-second examples are illustrative; no fixed seconds or HP threshold determines safety. Do not infer actual threat timing, heal completion or intent without evidence.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience)",
+    "source_ref": "SPECTRE founder follow-up interview, 2026-11-30 (self-reported mechanical and tactical experience); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.retreat_feasibility.v1",

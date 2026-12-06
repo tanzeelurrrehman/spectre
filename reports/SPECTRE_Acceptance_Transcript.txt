@@ -1,0 +1,230 @@
+test_600_sample_piecewise (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_600_sample_piecewise) ... [tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=208863; savings=86.9%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=179945; savings=88.7%; roundtrip=ok
+[tactical-input] exact_rle_columns=15; enabled=True
+ok
+test_default_and_off_switch (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_default_and_off_switch) ... [tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=179945; savings=88.7%; roundtrip=ok
+[tactical-input] exact_rle_columns=15; enabled=True
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=208863; savings=86.9%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+ok
+test_fallback_on_roundtrip_error (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_fallback_on_roundtrip_error) ... [tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=208863; savings=86.9%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+[tactical-input] temporal encoding fallback: ValueError
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=208863; savings=86.9%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=True
+ok
+test_invalid_runs (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_invalid_runs) ... ok
+test_live_boundary_valid_citation (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_live_boundary_valid_citation) ... [tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=179945; savings=88.7%; roundtrip=ok
+[tactical-input] exact_rle_columns=15; enabled=True
+ok
+test_missing_extra_duplicate_shuffled (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_missing_extra_duplicate_shuffled) ... [tactical-input] format=columnar; observations=3910; full_json_bytes=797076; sent_json_bytes=134230; savings=83.2%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+[tactical-input] format=columnar; observations=3910; full_json_bytes=797076; sent_json_bytes=134230; savings=83.2%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=True
+ok
+test_no_gain (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_no_gain) ... [tactical-input] format=columnar; observations=37; full_json_bytes=7911; sent_json_bytes=3287; savings=58.5%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+[tactical-input] format=columnar; observations=37; full_json_bytes=7911; sent_json_bytes=3287; savings=58.5%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=True
+ok
+test_numeric_types_nested_values (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_numeric_types_nested_values) ... ok
+test_original_600_sample_fixture (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_original_600_sample_fixture) ... [tactical-input] format=columnar; observations=7817; full_json_bytes=1616757; sent_json_bytes=227876; savings=85.9%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1616757; sent_json_bytes=218299; savings=86.5%; roundtrip=ok
+[tactical-input] exact_rle_columns=3; enabled=True
+ok
+test_replay_and_measure_same_wire (spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_replay_and_measure_same_wire) ... [tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=179945; savings=88.7%; roundtrip=ok
+[tactical-input] exact_rle_columns=15; enabled=True
+[tactical-input] format=full; observations=7817; full_json_bytes=1593343; sent_json_bytes=1593343
+[tactical-input] format=compact; observations=7817; full_json_bytes=1593343; sent_json_bytes=770160; savings=51.7%; roundtrip=ok
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=208863; savings=86.9%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=False
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1593343; sent_json_bytes=179945; savings=88.7%; roundtrip=ok
+[tactical-input] exact_rle_columns=15; enabled=True
+ok
+test_600_samples (spectre.tests.test_evidence_columnar.ColumnarTests.test_600_samples) ... [tactical-input] format=full; observations=7817; full_json_bytes=1616745; sent_json_bytes=1616745
+[tactical-input] format=compact; observations=7817; full_json_bytes=1616745; sent_json_bytes=793562; savings=50.9%; roundtrip=ok
+[tactical-input] format=columnar; observations=7817; full_json_bytes=1616745; sent_json_bytes=218287; savings=86.5%; roundtrip=ok
+[tactical-input] exact_rle_columns=3; enabled=True
+Piecewise 600-sample fixture: 7817 observations; 208863 -> 179945 bytes
+Existing 600-sample fixture: 7817 observations; 227876 -> 218299 bytes
+{
+  "status": "partial",
+  "report": "/tmp/tmpkn0c76js/replay/report.json"
+}
+Synthetic benchmark JSON bytes: {'full': 1616745, 'compact': 793562, 'columnar': 218287}
+ok
+test_actual_tactical_agent_boundary (spectre.tests.test_evidence_columnar.ColumnarTests.test_actual_tactical_agent_boundary) ... [tactical-input] format=full; observations=1046; full_json_bytes=216764; sent_json_bytes=216764
+[tactical-input] format=compact; observations=1046; full_json_bytes=216764; sent_json_bytes=106165; savings=51.0%; roundtrip=ok
+[tactical-input] format=columnar; observations=1046; full_json_bytes=216764; sent_json_bytes=30427; savings=86.0%; roundtrip=ok
+[tactical-input] exact_rle_columns=0; enabled=True
+ok
+test_corrupt_column_rejected (spectre.tests.test_evidence_columnar.ColumnarTests.test_corrupt_column_rejected) ... ok
+test_exact_numeric_types (spectre.tests.test_evidence_columnar.ColumnarTests.test_exact_numeric_types) ... ok
+test_missing_vs_null_and_constant_changes (spectre.tests.test_evidence_columnar.ColumnarTests.test_missing_vs_null_and_constant_changes) ... ok
+test_no_hud_and_tiny (spectre.tests.test_evidence_columnar.ColumnarTests.test_no_hud_and_tiny) ... [tactical-input] format=full (compact not smaller); observations=1; full_json_bytes=430; sent_json_bytes=430
+[tactical-input] format=full; observations=1; full_json_bytes=430; sent_json_bytes=430
+[tactical-input] format=compact; observations=14; full_json_bytes=3125; sent_json_bytes=2219; savings=29.0%; roundtrip=ok
+ok
+test_unusual_order_and_duplicate (spectre.tests.test_evidence_columnar.ColumnarTests.test_unusual_order_and_duplicate) ... ok
+test_wrong_citation_not_repaired (spectre.tests.test_evidence_columnar.ColumnarTests.test_wrong_citation_not_repaired) ... ok
+test_actual_agent_boundary (spectre.tests.test_evidence_compact.CompactTests.test_actual_agent_boundary) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Bangalore; core=8; weapon_groups=8; chars=7579; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=64; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+[tactical-input] format=full; observations=656; full_json_bytes=127379; sent_json_bytes=127379
+[tactical-input] format=compact; observations=656; full_json_bytes=127379; sent_json_bytes=56519; savings=55.6%; roundtrip=ok
+ok
+test_extra_fields_and_no_cv (spectre.tests.test_evidence_compact.CompactTests.test_extra_fields_and_no_cv) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Bangalore; core=8; weapon_groups=8; chars=7579; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=2; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+ok
+test_fallback (spectre.tests.test_evidence_compact.CompactTests.test_fallback) ... [tactical-input] format=full (compact not smaller); observations=0; full_json_bytes=140; sent_json_bytes=140
+[tactical-input] format=full; observations=0; full_json_bytes=140; sent_json_bytes=140
+ok
+test_roundtrip_64 (spectre.tests.test_evidence_compact.CompactTests.test_roundtrip_64) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Bangalore; core=8; weapon_groups=8; chars=7579; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=64; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+ok
+test_installed_index_targeted_retrieval (spectre.tests.test_tactical_grounding.InstalledIntegration.test_installed_index_targeted_retrieval) ... ok
+test_installed_prompts (spectre.tests.test_tactical_grounding.InstalledIntegration.test_installed_prompts) ... ok
+test_catalog_and_reference (spectre.tests.test_tactical_grounding.QueryTests.test_catalog_and_reference) ... ok
+test_late_event_queries (spectre.tests.test_tactical_grounding.QueryTests.test_late_event_queries) ... ok
+test_no_evidence_loss_and_bounded (spectre.tests.test_tactical_grounding.QueryTests.test_no_evidence_loss_and_bounded) ... ok
+test_patch_and_outage (spectre.tests.test_tactical_grounding.QueryTests.test_patch_and_outage) ... ok
+test_query_injection_not_forwarded (spectre.tests.test_tactical_grounding.QueryTests.test_query_injection_not_forwarded) ... ok
+test_failed_split_is_not_success (spectre.tests.test_perception_recovery.RecoveryTests.test_failed_split_is_not_success) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] simulated repetition; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-retry] simulated repetition; splitting remaining 37 images; state retained
+[evidence-state] mode=state_split; images=18; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-state] mode=state_split; images=19; state_rows=3; skipped_overlap=13; verified_overlap_available=13
+ok
+test_failed_status_retries (spectre.tests.test_perception_recovery.RecoveryTests.test_failed_status_retries) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] visual response has no usable status/observations; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+ok
+test_first_batch_split (spectre.tests.test_perception_recovery.RecoveryTests.test_first_batch_split) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+[evidence-retry] simulated repetition; retrying 50 images with compact state; verified overlap omitted=0
+[evidence-state] mode=state_retry_all; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+[evidence-retry] simulated repetition; splitting remaining 50 images; state retained
+[evidence-state] mode=state_split; images=25; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+[evidence-state] mode=state_split; images=25; state_rows=3; skipped_overlap=0; verified_overlap_available=0
+ok
+test_invalid_local_label (spectre.tests.test_perception_recovery.RecoveryTests.test_invalid_local_label) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] simulated repetition; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-retry] simulated repetition; splitting remaining 37 images; state retained
+[evidence-state] mode=state_split; images=18; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+ok
+test_no_proof_retry_keeps_all_frames (spectre.tests.test_perception_recovery.RecoveryTests.test_no_proof_retry_keeps_all_frames) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+[evidence-retry] simulated repetition; retrying 50 images with compact state; verified overlap omitted=0
+[evidence-state] mode=state_retry_all; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+ok
+test_normal_keeps_all_images_and_causal_state (spectre.tests.test_perception_recovery.RecoveryTests.test_normal_keeps_all_images_and_causal_state) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+ok
+test_partial_propagates (spectre.tests.test_perception_recovery.RecoveryTests.test_partial_propagates) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] simulated repetition; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-retry] simulated repetition; splitting remaining 37 images; state retained
+[evidence-state] mode=state_split; images=18; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-state] mode=state_split; images=19; state_rows=3; skipped_overlap=13; verified_overlap_available=13
+ok
+test_reference_full_and_obituary (spectre.tests.test_perception_recovery.RecoveryTests.test_reference_full_and_obituary) ... ok
+test_retry_drops_verified_overlap_keeps_state_rag (spectre.tests.test_perception_recovery.RecoveryTests.test_retry_drops_verified_overlap_keeps_state_rag) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] simulated repetition; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+ok
+test_small_window_bounded (spectre.tests.test_perception_recovery.RecoveryTests.test_small_window_bounded) ... [evidence-state] mode=normal; images=3; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+[evidence-retry] simulated repetition; retrying 3 images with compact state; verified overlap omitted=0
+[evidence-state] mode=state_retry_all; images=3; state_rows=1; skipped_overlap=0; verified_overlap_available=0
+ok
+test_split_18_19_and_state_transfer (spectre.tests.test_perception_recovery.RecoveryTests.test_split_18_19_and_state_transfer) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] simulated repetition; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-retry] simulated repetition; splitting remaining 37 images; state retained
+[evidence-state] mode=state_split; images=18; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+[evidence-state] mode=state_split; images=19; state_rows=3; skipped_overlap=13; verified_overlap_available=13
+ok
+test_transport_not_retried (spectre.tests.test_perception_recovery.RecoveryTests.test_transport_not_retried) ... [evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+ok
+test_bounds_causal_and_filtered (spectre.tests.test_perception_recovery.StateTests.test_bounds_causal_and_filtered) ... ok
+test_canonical_enemy_labels_and_boolean (spectre.tests.test_perception_recovery.StateTests.test_canonical_enemy_labels_and_boolean) ... ok
+test_many_rows_bounded (spectre.tests.test_perception_recovery.StateTests.test_many_rows_bounded) ... ok
+test_memory_requires_exact_accepted_overlap (spectre.tests.test_perception_recovery.StateTests.test_memory_requires_exact_accepted_overlap) ... ok
+test_actual_guard_recovery_and_original_timestamps (spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_actual_guard_recovery_and_original_timestamps) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+[perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] visual repetition guard: frame 1 repeated identical observation 3 times; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+[evidence-retry] visual repetition guard: frame 1 repeated identical observation 3 times; splitting remaining 37 images; state retained
+[evidence-state] mode=state_split; images=18; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+[evidence-state] mode=state_split; images=19; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+ok
+test_failed_split_does_not_commit (spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_failed_split_does_not_commit) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+[perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] visual repetition guard: frame 1 repeated identical observation 3 times; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+[evidence-retry] visual repetition guard: frame 1 repeated identical observation 3 times; splitting remaining 37 images; state retained
+[evidence-state] mode=state_split; images=18; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+[evidence-state] mode=state_split; images=19; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+ok
+test_normal_full_reference_and_state (spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_normal_full_reference_and_state) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+[perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+ok
+test_overlap_cv_mask_retained_without_copying_visual (spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_overlap_cv_mask_retained_without_copying_visual) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+[perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] visual repetition guard: frame 1 repeated identical observation 3 times; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=2; skipped_overlap=13; verified_overlap_available=13
+ok
+test_recreated_agent_shares_model_scoped_state (spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_recreated_agent_shares_model_scoped_state) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+[perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Catalyst, Conduit; core=8; weapon_groups=8; chars=8284; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=50; state_rows=1; skipped_overlap=0; verified_overlap_available=13
+[evidence-retry] visual repetition guard: frame 1 repeated identical observation 3 times; retrying 37 images with compact state; verified overlap omitted=13
+[evidence-state] mode=state_no_overlap; images=37; state_rows=1; skipped_overlap=13; verified_overlap_available=13
+ok
+test_corpus_and_preserved_ids (spectre.tests.test_rag_upgrade.RagUpgradeTests.test_corpus_and_preserved_ids) ... ok
+test_live_handoff_retrieves_timing_and_combat (spectre.tests.test_rag_upgrade.RagUpgradeTests.test_live_handoff_retrieves_timing_and_combat) ... [perception-rag] profile=full; snapshot=cipher-2026-11; patch=unverified; squad=Wattson, Bangalore; core=8; weapon_groups=8; chars=7579; sha256=0ebbe1fa8d36530f6d3ddf91f60a7a625c06ba9f6703ec209efdeb7ca05e2a6a
+[evidence-state] mode=normal; images=1; state_rows=0; skipped_overlap=0; verified_overlap_available=0
+ok
+test_new_doctrine_retrieval (spectre.tests.test_rag_upgrade.RagUpgradeTests.test_new_doctrine_retrieval) ... ok
+test_revised_healing_policy (spectre.tests.test_rag_upgrade.RagUpgradeTests.test_revised_healing_policy) ... ok
+test_slot_binding_and_patch_gating (spectre.tests.test_rag_upgrade.RagUpgradeTests.test_slot_binding_and_patch_gating) ... ok
+test_timing_patch (spectre.tests.test_rag_upgrade.RagUpgradeTests.test_timing_patch) ... ok
+test_corpus (spectre.tests.test_rag_final.ScenarioRetrievalTests.test_corpus) ... ok
+test_provenance (spectre.tests.test_rag_final.ScenarioRetrievalTests.test_provenance) ... ok
+test_scenarios (spectre.tests.test_rag_final.ScenarioRetrievalTests.test_scenarios) ... ok
+test_unsafe_query (spectre.tests.test_rag_final.ScenarioRetrievalTests.test_unsafe_query) ... ok
+test_all_unsupported_failed (spectre.tests.test_semantic_update.SemanticTests.test_all_unsupported_failed) ... ok
+test_correct_citation_unchanged (spectre.tests.test_semantic_update.SemanticTests.test_correct_citation_unchanged) ... ok
+test_guard_disabled_unchanged (spectre.tests.test_semantic_update.SemanticTests.test_guard_disabled_unchanged) ... ok
+test_live_orchestration_retains_candidate_and_raw (spectre.tests.test_semantic_update.SemanticTests.test_live_orchestration_retains_candidate_and_raw) ... [tactical-input] format=full (compact not smaller); observations=3; full_json_bytes=785; sent_json_bytes=785
+ok
+test_multiple_or_conflicting_or_earlier_wipe (spectre.tests.test_semantic_update.SemanticTests.test_multiple_or_conflicting_or_earlier_wipe) ... ok
+test_negated_or_unconfirmed_wipe (spectre.tests.test_semantic_update.SemanticTests.test_negated_or_unconfirmed_wipe) ... ok
+test_no_fabricated_id_or_invalid_timestamp (spectre.tests.test_semantic_update.SemanticTests.test_no_fabricated_id_or_invalid_timestamp) ... ok
+test_no_wipe_retains_other_items (spectre.tests.test_semantic_update.SemanticTests.test_no_wipe_retains_other_items) ... ok
+test_recommendation_wipe_not_auto_repaired (spectre.tests.test_semantic_update.SemanticTests.test_recommendation_wipe_not_auto_repaired) ... ok
+test_replay_and_offline_revalidation (spectre.tests.test_semantic_update.SemanticTests.test_replay_and_offline_revalidation) ... [tactical-input] format=full (compact not smaller); observations=3; full_json_bytes=785; sent_json_bytes=785
+ok
+test_single_wipe_citation_repair (spectre.tests.test_semantic_update.SemanticTests.test_single_wipe_citation_repair) ... ok
+test_unknown_low_confidence_wipe_not_promoted (spectre.tests.test_semantic_update.SemanticTests.test_unknown_low_confidence_wipe_not_promoted) ... ok
+
+----------------------------------------------------------------------
+Ran 72 tests in 7.492s
+
+OK
+Full+obituary reference fixture: 8284 characters
+{
+  "status": "partial",
+  "report": "/tmp/tmpx1uz_7wg/replay/report.json"
+}
+{
+  "status": "partial",
+  "report": "/tmp/tmpx1uz_7wg/offline/report.json"
+}

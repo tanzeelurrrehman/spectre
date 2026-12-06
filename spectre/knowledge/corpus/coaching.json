@@ -924,7 +924,7 @@
   {
     "id": "coach.fight.push.v1",
     "category": "coaching_tactics",
-    "title": "Crack, knock and push",
+    "title": "Crack, knock and calculated pressure",
     "entities": [
       "enemy_knocked",
       "shield break",
@@ -937,15 +937,15 @@
       "entry",
       "commit"
     ],
-    "text": "If a shield-cracked enemy is known to be isolated, push to exploit it. Otherwise favor a confirmed knock as a trigger for an aggressive push. Check supporting enemies, team readiness, route, cover, resources and zone; a knock is not an automatic safe push, and a crack alone does not establish isolation.",
+    "text": "A crack or knock creates an opportunity, not a universal push instruction. Exploit isolation, favorable angles, weapon readiness and actual teammate support. A proactive push or pressure before a knock can be justified when risk and expected reward favor it; a knock can instead enable healing, repositioning or retreat. Check remaining enemies, route, resources and ring; do not equate a knock with complete threat suppression.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.disengage.v1",
@@ -964,20 +964,20 @@
       "long fight",
       "reset"
     ],
-    "text": "Disengage when ring is approaching and distance allows leaving, when ammo or meds are low, or when a fight has dragged on in open ground. Do not keep a prolonged exposed fight just to secure a kill. Preserve a viable fallback route.",
+    "text": "Consider disengagement when ring, ammo, meds or prolonged exposure make continuing unattractive. Retreat is not automatically safer: enemies may pursue and shoot a fleeing squad. Counterpressure, a counter-knock, utility or a favorable short duel may create a viable escape window. Consider staying to fight from a defensible position if full escape is not feasible. Prioritize ring safety, actual routes and remaining team support; avoid a prolonged exposed fight solely for a kill.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.heal.v1",
     "category": "coaching_tactics",
-    "title": "Heal in combat behind cover",
+    "title": "Calculated healing windows and combat tempo",
     "entities": [
       "health",
       "shield",
@@ -993,15 +993,15 @@
       "heal",
       "damage"
     ],
-    "text": "Author favors repeated shoot/heal/shoot/heal cycles behind nearby usable cover, rather than always leaving the fight for a distant safe zone. Small heals can preserve tempo, especially with applicable Wattson healing upgrades. Check actual cover and timing; under immediate fire or without safe line-of-sight break, do not blindly heal.",
+    "text": "Compare healing now, moving to stronger cover, fighting, swapping armor or disengaging. Cover is useful but not a prerequisite: a small head glitch, distance, enemy reload or recovery, friendly pressure or denied approach may buy enough time for a Cell. Favor a short heal now if its benefit outweighs the exposure and moving would waste the window. Reassess current enemy firing angles, approach time, heal duration and subsequent weapon readiness; cancel or change plans if a threat can punish before readiness. Do not infer a safe window from absence of visible enemies. Preserve shoot/heal cycles and applicable Wattson sustain advantages.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.revive.v1",
@@ -1019,15 +1019,15 @@
       "enemy nearby",
       "cover"
     ],
-    "text": "Revive behind effective fences when they deter or slow enemy access and the team can cover. If an enemy is nearby, the author sometimes starts and cancels a revive to lure them into a favorable fight. A bait revive is deliberate and conditional, not a recommendation to ignore threats. Confirm proximity, protection and ability status before specific advice.",
+    "text": "Evaluate revive duration, enemy firing angles and approach, team pressure, mobility and protection; fences may deter a push without blocking bullets. Revive can be justified in a calculated window even without hard cover. A nearby enemy may be deliberately baited with a started then cancelled revive when a favorable fight is available. Do not require a kill or wipe before a revive; do not assume an attempt succeeded. Consider the opportunity cost of taking a weapon out of the fight.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience)",
+    "source_ref": "SPECTRE founder interview, 2026-11-28 (self-reported Apex experience); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.zipline.v1",

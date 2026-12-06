@@ -133,15 +133,15 @@
       "low health",
       "shield regeneration"
     ],
-    "text": "Author favors pre-aiming from cover, brief damage trades, returning behind cover and starting a heal as early as safely possible during the retreat. Small shield recovery can change the next engagement even when a player is low on flesh health; do not evaluate aggression using HP alone. An opponent may underestimate recovery, but mental state is not directly observable. Applicable healing upgrades or amps can accelerate recovery only when confirmed. Cancel or delay healing if the enemy can reach or shoot the player before it is safe; do not invent exact healing durations or HP thresholds.",
+    "text": "Pre-aim, trade damage and recover as early as the tactical window permits, including during movement toward cover or behind a small head glitch. A short Cell may offer more value than moving to distant hard cover or waiting for full recovery. Low flesh HP alone does not establish poor aggression; shields, weapon readiness, friendly pressure and space matter. Applicable healing upgrades or amps alter timing only when confirmed. Interrupt or delay if enemy punishment becomes likely before readiness. Do not assume enemy mental state or exact timing.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.counter_pursuit.v1",
@@ -201,7 +201,7 @@
   {
     "id": "coach.fight.team_awareness.v1",
     "category": "coaching_tactics",
-    "title": "Dynamic teammate readiness and off-angles",
+    "title": "Dynamic teammate readiness and proactive supporting angles",
     "entities": [
       "teammate",
       "team spacing",
@@ -216,15 +216,15 @@
       "healing",
       "overcommit"
     ],
-    "text": "A teammate who was next to the player may have taken heavy damage, retreated or started healing. Reassess actual support before committing to a push or off-angle. Create different angles and isolate enemies through movement when feasible; avoid assuming an ally can trade if they cannot reach or see the fight in time. There is no universal safe teammate distance in the interview. Judge separation by terrain, line of sight, route and current readiness, and preserve an escape or return option.",
+    "text": "Reassess actual teammate health, position, recovery and readiness before committing. Do not stack all guns on one angle when a useful off-angle is available. Anticipate visible enemy movement and reposition proactively to intercept or create a crossfire while allies can see, support or punish a push on you. Maintain tradeability and a return route; distance alone does not establish support. Off-angle isolation is a risk, not an automatic benefit. A teammate may be healing or unavailable even if nearby.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.fight.rescue_commitment.v1",
@@ -244,15 +244,15 @@
       "disengage",
       "random teammate"
     ],
-    "text": "A teammate getting knocked does not automatically justify disengagement, nor does it require an immediate rescue. Do not follow a reckless push into exposed terrain with active enemies. Author prefers remaining a stable anchor, taking favorable covered engagements and creating a chance to recover the teammate if possible. If a coordinated push overwhelms available cover, resources or escape routes, disengage rather than compound the loss. Judge actual enemy behavior and team readiness, not guessed ranks. Do not insult or blame teammates; identify controllable improvements.",
+    "text": "A teammate knock is not a command to flee or revive immediately. Author often increases controlled aggression to secure a counter-knock or damage that slows pursuit and creates a real retreat or recovery window. If the remaining ally is ready and can support, a 2v3 may be winnable through angles and isolation. Do not follow a reckless push into exposed terrain. Anchor, counterpressure, revive or leave according to actual threats, resources, routes, ring and readiness. If no feasible counterplay exists, disengage where possible; do not blame teammates or assume ranks.",
     "kind": "heuristic",
     "evidence_requirements": [],
     "source_url": null,
     "source_type": "user_tactical_policy",
-    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching)",
+    "source_ref": "SPECTRE founder scenario interview, 2026-11-30 (self-reported Apex experience; conditional coaching); founder clarification 2026-12-04",
     "verified_at": null,
     "patch_scope": "patch_independent",
-    "version": 1
+    "version": 2
   },
   {
     "id": "coach.macro.terrain_routes.v1",

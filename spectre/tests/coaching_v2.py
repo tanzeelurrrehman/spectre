@@ -48,7 +48,7 @@ class CoachingTests(unittest.TestCase):
         bad=copy.deepcopy(r);bad['summary']='Health unknown; squad wiped.';self.assertRaises(ContractError,report,bad,h,[],540,550)
         raw['recommendations'].append({'text':'Bad reference','evidence_ids':['fake'],'knowledge_chunk_ids':[],'confidence':.9});r=tactical_body(raw,h,k);self.assertEqual(r['status'],'partial');self.assertEqual(len(r['recommendations']),1)
     def test_retrieval_cases(self):
-        index=Index();self.assertEqual(len(index.rows),199);self.assertFalse(index.rejected)
+        index=Index();self.assertEqual(len(index.rows),json.loads((Path(__file__).resolve().parents[1]/'knowledge/manifest.json').read_text())['count']);self.assertFalse(index.rejected)
         cases=[('low health heal cover Wattson','coaching_tactics','unknown','coach.fight.heal.v1'),('downed teammate revive fences','coaching_tactics','unknown','coach.fight.revive.v1'),('ring zone rotation','coaching_macro','unknown','coach.macro.zone.v1'),('post fight armor swap revive heal','coaching_macro','unknown','coach.macro.reset.v1'),('vertical frag grenade backpack','coaching_inventory','unknown','coach.inventory.grenades.v1'),('Wattson Energized Healer','coaching_legend','cipher-2026-11','coach.upgrade.wattson.v1'),('Hemlok CAR AR 2x Bruiser','coaching_loadout','cipher-2026-11','coach.loadout.ar_car.v1')]
         for q,c,p,expected in cases:
             with self.subTest(q=q):self.assertIn(expected,[x['chunk_id'] for x in index.search(q,categories=[c],patch=p,top_k=3)['chunks']])

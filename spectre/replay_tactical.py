@@ -6,13 +6,14 @@ from pathlib import Path
 from .agents import T_PROMPT, T_SCHEMA, tactical_body
 from .contracts import evidence, finalize_report, require
 from .evidence_compact import build_tactical_data
+from .evidence_columnar import run_column_count
 from .llm_client import LocalModel
 
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--run',type=Path,required=True,help='gameplay run directory (contains input/ and result/)')
-    p.add_argument('--format',choices=['full','compact'],default='compact')
+    p.add_argument('--format',choices=['full','compact','columnar'],default='compact')
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--model',default=os.getenv('SPECTRE_MODEL'))
     p.add_argument('--endpoint',default=os.getenv('SPECTRE_ENDPOINT','http://127.0.0.1:8080/v1'))
@@ -45,7 +46,7 @@ def main():
     def save(name,obj): (a.out/name).write_text(json.dumps(obj,indent=2,ensure_ascii=False)+'\n')
     save('input.json',data)
     save('retrieval.json',k)
-    save('source.json',{'run':str(a.run.resolve()),'format_requested':a.format,'format_actual':'compact' if 'hud_observations' in data['evidence'] else 'full','policy':str(a.policy.resolve()),'model':a.model,'note':('Evidence reused; retrieval refreshed via MCP; current policy; no VLM call.' if a.refresh_retrieval else 'Evidence and retrieval reused exactly; policy loaded from current file. No VLM or MCP call.'),'corpus_hash':k.get('corpus_hash')})
+    save('source.json',{'run':str(a.run.resolve()),'format_requested':a.format,'exact_rle_columns':run_column_count(data['evidence']),'format_actual':'columnar' if 'hud_columns' in data['evidence'] else ('compact' if 'hud_observations' in data['evidence'] else 'full'),'policy':str(a.policy.resolve()),'model':a.model,'note':('Evidence reused; retrieval refreshed via MCP; current policy; no VLM call.' if a.refresh_retrieval else 'Evidence and retrieval reused exactly; policy loaded from current file. No VLM or MCP call.'),'corpus_hash':k.get('corpus_hash')})
     model=LocalModel(a.endpoint,a.model,a.timeout,a.max_tokens)
     if 'sampling_fps' in s:model.text_context_limit=a.context_size
     raw=model.generate(T_PROMPT,data,schema=T_SCHEMA,stage='tactical')

@@ -1,0 +1,736 @@
+{
+  "project": "SPECTRE",
+  "note": "E01-E18 identify architecture test cases. R01-R12 identify selected regression cases. Suites overlap; their totals are not independent measures of model quality. Tests use fixtures, mock models or real local MCP; the gameplay benchmark is separate.",
+  "original_evaluation": {
+    "runner": "python -m spectre.tests.evaluate_final",
+    "artifact": "runs/final_evaluation_20261206T024333_270703Z/results.json",
+    "mode": "deterministic fixtures and real local HTTP MCP; no live LLM",
+    "corpus_hash": "fc0cc83d9bf5e7d37a58e1853d3cc781fabbf3f008ebcd2a984433af559d8af4",
+    "total": 18,
+    "passed": 14,
+    "adversarial": 11,
+    "cases": [
+      {
+        "id": "E01",
+        "dimension": "temporal",
+        "adversarial": false,
+        "expected": "150 unique images, 189 inputs; exact overlap and source indices, including 39-image final batch",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E01.log"
+      },
+      {
+        "id": "E02",
+        "dimension": "temporal",
+        "adversarial": true,
+        "expected": "Exact duplicates removed; conflicting observations and cancellation retained",
+        "passed": false,
+        "actual": "Failed; see transcript",
+        "transcript": "E02.log"
+      },
+      {
+        "id": "E03",
+        "dimension": "temporal",
+        "adversarial": true,
+        "expected": "Retry retains same images and overlap metadata; removes previous visual context",
+        "passed": false,
+        "actual": "Failed; see transcript",
+        "transcript": "E03.log"
+      },
+      {
+        "id": "E04",
+        "dimension": "handoff",
+        "adversarial": false,
+        "expected": "Compact evidence reconstructs exactly; tactical agent receives no images; same policy and retrieval",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E04.log"
+      },
+      {
+        "id": "E05",
+        "dimension": "handoff",
+        "adversarial": true,
+        "expected": "Oversized or unverifiable tactical context rejected before generation",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E05.log"
+      },
+      {
+        "id": "E06",
+        "dimension": "generation",
+        "adversarial": false,
+        "expected": "Useful scene geometry and distinct combat events accepted",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E06.log"
+      },
+      {
+        "id": "E07",
+        "dimension": "generation",
+        "adversarial": true,
+        "expected": "70-item repetitive stream rejected at ninth same-frame scene description",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E07.log"
+      },
+      {
+        "id": "E08",
+        "dimension": "generation",
+        "adversarial": true,
+        "expected": "One retry of same window; useful evidence accepted",
+        "passed": false,
+        "actual": "Failed; see transcript",
+        "transcript": "E08.log"
+      },
+      {
+        "id": "E09",
+        "dimension": "generation",
+        "adversarial": true,
+        "expected": "Second repetition failure withholds coaching; first window persisted",
+        "passed": false,
+        "actual": "Failed; see transcript",
+        "transcript": "E09.log"
+      },
+      {
+        "id": "E10",
+        "dimension": "retrieval",
+        "adversarial": true,
+        "expected": "Known different patch excludes volatile weapon and upgrade references",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E10.log"
+      },
+      {
+        "id": "E11",
+        "dimension": "retrieval",
+        "adversarial": false,
+        "expected": "Radial menu distinctions supplied within reference budget",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E11.log"
+      },
+      {
+        "id": "E12",
+        "dimension": "retrieval",
+        "adversarial": false,
+        "expected": "Melee finisher chunk in top 3 for three queries; conditional policy available",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E12.log"
+      },
+      {
+        "id": "E13",
+        "dimension": "retrieval",
+        "adversarial": false,
+        "expected": "Eight movement, healing, utility and endgame queries retrieve intended chunks in top 3",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E13.log"
+      },
+      {
+        "id": "E14",
+        "dimension": "handoff",
+        "adversarial": true,
+        "expected": "Fabricated citations and out-of-bounds event timestamp rejected",
+        "passed": true,
+        "actual": {
+          "tests_run": 1,
+          "failures": 0,
+          "errors": 0
+        },
+        "transcript": "E14.log"
+      },
+      {
+        "id": "E15",
+        "dimension": "semantic",
+        "adversarial": false,
+        "expected": "Correct match_result text survives normalization",
+        "passed": true,
+        "actual": {
+          "status": "ok",
+          "visual_observations": [
+            {
+              "evidence_id": "vis_1_1",
+              "timestamp_s": 540.0,
+              "frame_index": 32400,
+              "kind": "match_result",
+              "subject": "self",
+              "value": "Champion notification displayed",
+              "confidence": 0.98,
+              "source": "video_frame"
+            }
+          ],
+          "errors": []
+        },
+        "transcript": "E15.log"
+      },
+      {
+        "id": "E16",
+        "dimension": "semantic",
+        "adversarial": true,
+        "expected": "Champion text mislabeled squad_wipe is rejected, not invented into a true wipe",
+        "passed": true,
+        "actual": {
+          "status": "partial",
+          "visual_observations": [],
+          "errors": [
+            "1 invalid visual observation(s) omitted; raw response retained"
+          ]
+        },
+        "transcript": "E16.log"
+      },
+      {
+        "id": "E17",
+        "dimension": "semantic",
+        "adversarial": true,
+        "expected": "Knock-to-wipe semantic fault: unchecked report falsely asserts wipe; guard removes unsupported claim",
+        "passed": true,
+        "actual": {
+          "injection": "fixture tactical output changes knock to wipe (inject=True); semantic guard disabled then enabled",
+          "nominal": {
+            "schema_version": "1.0",
+            "segment_id": "synthetic_knock_01",
+            "status": "ok",
+            "summary": "Enemy knocked",
+            "events": [
+              {
+                "timestamp_s": 4,
+                "claim": "Enemy knocked",
+                "evidence_ids": [
+                  "ev_001"
+                ],
+                "confidence": 0.95
+              }
+            ],
+            "recommendations": [
+              {
+                "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+                "evidence_ids": [
+                  "ev_001"
+                ],
+                "knowledge_chunk_ids": [
+                  "combat.knock_vs_wipe.v1"
+                ],
+                "confidence": 0.7
+              }
+            ],
+            "uncertainties": [],
+            "errors": []
+          },
+          "guard_off": {
+            "schema_version": "1.0",
+            "segment_id": "synthetic_knock_01",
+            "status": "ok",
+            "summary": "Squad wiped",
+            "events": [
+              {
+                "timestamp_s": 4,
+                "claim": "Squad wiped",
+                "evidence_ids": [
+                  "ev_001"
+                ],
+                "confidence": 0.95
+              }
+            ],
+            "recommendations": [
+              {
+                "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+                "evidence_ids": [
+                  "ev_001"
+                ],
+                "knowledge_chunk_ids": [
+                  "combat.knock_vs_wipe.v1"
+                ],
+                "confidence": 0.7
+              }
+            ],
+            "uncertainties": [],
+            "errors": []
+          },
+          "guard_on": {
+            "schema_version": "1.0",
+            "segment_id": "synthetic_knock_01",
+            "status": "partial",
+            "summary": "No validated event summary; see remaining recommendations and uncertainties.",
+            "events": [],
+            "recommendations": [
+              {
+                "text": "Confirm the remaining squad state before drawing an elimination conclusion.",
+                "evidence_ids": [
+                  "ev_001"
+                ],
+                "knowledge_chunk_ids": [
+                  "combat.knock_vs_wipe.v1"
+                ],
+                "confidence": 0.7
+              }
+            ],
+            "uncertainties": [],
+            "errors": [
+              "Semantic item omitted: events[1]: no positive wipe evidence. Original retained in candidate_report.json.",
+              "Semantic summary omitted: wipe not established."
+            ]
+          }
+        },
+        "transcript": "E17.log"
+      },
+      {
+        "id": "E18",
+        "dimension": "infrastructure",
+        "adversarial": true,
+        "expected": "Real delayed MCP: three failed attempts, circuit opens, partial report, subsequent search short-circuited",
+        "passed": true,
+        "actual": {
+          "injection": "real separate HTTP MCP server --delay 0.5; client timeout 0.12 seconds",
+          "report": {
+            "schema_version": "1.0",
+            "segment_id": "synthetic_knock_01",
+            "status": "partial",
+            "summary": "Knowledge unavailable or no applicable match; coaching withheld.",
+            "events": [],
+            "recommendations": [],
+            "uncertainties": [
+              "Knowledge retrieval incomplete",
+              "Knowledge unavailable"
+            ],
+            "errors": [
+              "transport failure"
+            ]
+          },
+          "trace": [
+            {
+              "ts": "2026-12-06T02:43:36.197597+00:00",
+              "event": "run_start",
+              "mode": "fixture_replay",
+              "segment_id": "synthetic_knock_01",
+              "patch": "unknown"
+            },
+            {
+              "ts": "2026-12-06T02:43:36.197675+00:00",
+              "event": "evidence_validated",
+              "observations": 1,
+              "status": "ok"
+            },
+            {
+              "ts": "2026-12-06T02:43:36.323321+00:00",
+              "event": "mcp_error",
+              "method": "initialize",
+              "error": "TimeoutError",
+              "request_id": 1
+            },
+            {
+              "ts": "2026-12-06T02:43:36.323369+00:00",
+              "event": "retry_failure",
+              "attempt": 1
+            },
+            {
+              "ts": "2026-12-06T02:43:36.442685+00:00",
+              "event": "mcp_rpc",
+              "method": "initialize",
+              "request_id": 2,
+              "ms": 13.87
+            },
+            {
+              "ts": "2026-12-06T02:43:36.450724+00:00",
+              "event": "mcp_rpc",
+              "method": "tools/list",
+              "request_id": 4,
+              "ms": 4.01
+            },
+            {
+              "ts": "2026-12-06T02:43:36.571188+00:00",
+              "event": "mcp_error",
+              "method": "tools/call",
+              "error": "TimeoutError",
+              "request_id": 5
+            },
+            {
+              "ts": "2026-12-06T02:43:36.571224+00:00",
+              "event": "retry_failure",
+              "attempt": 2
+            },
+            {
+              "ts": "2026-12-06T02:43:36.799917+00:00",
+              "event": "mcp_rpc",
+              "method": "initialize",
+              "request_id": 6,
+              "ms": 1.29
+            },
+            {
+              "ts": "2026-12-06T02:43:36.801314+00:00",
+              "event": "mcp_rpc",
+              "method": "tools/list",
+              "request_id": 8,
+              "ms": 0.7
+            },
+            {
+              "ts": "2026-12-06T02:43:36.921924+00:00",
+              "event": "mcp_error",
+              "method": "tools/call",
+              "error": "TimeoutError",
+              "request_id": 9
+            },
+            {
+              "ts": "2026-12-06T02:43:36.921970+00:00",
+              "event": "retry_failure",
+              "attempt": 3
+            },
+            {
+              "ts": "2026-12-06T02:43:36.921981+00:00",
+              "event": "circuit_open"
+            },
+            {
+              "ts": "2026-12-06T02:43:36.922032+00:00",
+              "event": "tactical_candidate",
+              "status": "partial",
+              "summary": "Knowledge unavailable or no applicable match; coaching withheld."
+            },
+            {
+              "ts": "2026-12-06T02:43:36.922115+00:00",
+              "event": "report_validated",
+              "status": "partial",
+              "semantic_notes": []
+            },
+            {
+              "ts": "2026-12-06T02:43:36.923327+00:00",
+              "event": "circuit_open"
+            }
+          ],
+          "subsequent_search": {
+            "status": "unavailable",
+            "chunks": [],
+            "query": "knock",
+            "latency_ms": null,
+            "error": "circuit open"
+          }
+        },
+        "transcript": "E18.log"
+      }
+    ]
+  },
+  "current_regression": {
+    "runner": "python -m unittest -v spectre.tests.test_temporal_encoding spectre.tests.test_evidence_columnar spectre.tests.test_evidence_compact spectre.tests.test_tactical_grounding spectre.tests.test_perception_recovery spectre.tests.test_perception_focus spectre.tests.test_rag_upgrade spectre.tests.test_rag_final spectre.tests.test_semantic_update",
+    "total": 72,
+    "passed": 72,
+    "selected_cases": [
+      {
+        "id": "R01",
+        "dimension": "temporal",
+        "adversarial": false,
+        "test": "spectre.tests.test_perception_recovery.RecoveryTests.test_normal_keeps_all_images_and_causal_state",
+        "expected": "Normal pass receives all 50 images, historical state contains only past evidence.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R02",
+        "dimension": "recovery",
+        "adversarial": true,
+        "test": "spectre.tests.test_perception_recovery.RecoveryTests.test_retry_drops_verified_overlap_keeps_state_rag",
+        "expected": "After repetition rejection, retry 37 new images; preserve RAG and state and remap frame labels.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R03",
+        "dimension": "recovery",
+        "adversarial": true,
+        "test": "spectre.tests.test_perception_recovery.RecoveryTests.test_split_18_19_and_state_transfer",
+        "expected": "Failed normal and retry calls trigger disjoint 18/19-image subwindows; state transfers and original frame labels are reconstructed.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R04",
+        "dimension": "recovery",
+        "adversarial": true,
+        "test": "spectre.tests.test_perception_recovery.RecoveryTests.test_no_proof_retry_keeps_all_frames",
+        "expected": "Absent verified overlap, retry retains all 50 images.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R05",
+        "dimension": "recovery",
+        "adversarial": true,
+        "test": "spectre.tests.test_perception_recovery.RecoveryTests.test_failed_split_is_not_success",
+        "expected": "Failed split must not be accepted as a successful window.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R06",
+        "dimension": "temporal",
+        "adversarial": true,
+        "test": "spectre.tests.test_perception_recovery.StateTests.test_memory_requires_exact_accepted_overlap",
+        "expected": "Only exact matching overlap with prior accepted status permits overlap omission.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R07",
+        "dimension": "handoff",
+        "adversarial": true,
+        "test": "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_missing_extra_duplicate_shuffled",
+        "expected": "Exact round trip for missing rows, extra fields, nonstandard IDs, duplicate and shuffled evidence.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R08",
+        "dimension": "handoff",
+        "adversarial": true,
+        "test": "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_fallback_on_roundtrip_error",
+        "expected": "Injected encoder exception returns previous lossless representation.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R09",
+        "dimension": "retrieval",
+        "adversarial": true,
+        "test": "spectre.tests.test_tactical_grounding.QueryTests.test_query_injection_not_forwarded",
+        "expected": "Injected instruction and private-name text excluded from search query while revive cue retained.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R10",
+        "dimension": "retrieval",
+        "adversarial": false,
+        "test": "spectre.tests.test_tactical_grounding.QueryTests.test_late_event_queries",
+        "expected": "Late revive and wipe cues activate dedicated and macro retrieval groups within query bounds.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R11",
+        "dimension": "retrieval",
+        "adversarial": false,
+        "test": "spectre.tests.test_tactical_grounding.InstalledIntegration.test_installed_index_targeted_retrieval",
+        "expected": "Actual local corpus returns combat semantics, revive, space-control and healing entries.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      },
+      {
+        "id": "R12",
+        "dimension": "handoff",
+        "adversarial": false,
+        "test": "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_600_sample_piecewise",
+        "expected": "RLE strictly reduces piecewise-stable fixture bytes; exact round trip and unchanged visual records.",
+        "passed": true,
+        "actual": "PASS in 72-test focused regression run; see acceptance transcript."
+      }
+    ],
+    "all_test_names": [
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_600_sample_piecewise",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_default_and_off_switch",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_fallback_on_roundtrip_error",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_invalid_runs",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_live_boundary_valid_citation",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_missing_extra_duplicate_shuffled",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_no_gain",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_numeric_types_nested_values",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_original_600_sample_fixture",
+      "spectre.tests.test_temporal_encoding.TemporalEncodingTests.test_replay_and_measure_same_wire",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_600_samples",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_actual_tactical_agent_boundary",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_corrupt_column_rejected",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_exact_numeric_types",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_missing_vs_null_and_constant_changes",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_no_hud_and_tiny",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_unusual_order_and_duplicate",
+      "spectre.tests.test_evidence_columnar.ColumnarTests.test_wrong_citation_not_repaired",
+      "spectre.tests.test_evidence_compact.CompactTests.test_actual_agent_boundary",
+      "spectre.tests.test_evidence_compact.CompactTests.test_extra_fields_and_no_cv",
+      "spectre.tests.test_evidence_compact.CompactTests.test_fallback",
+      "spectre.tests.test_evidence_compact.CompactTests.test_roundtrip_64",
+      "spectre.tests.test_tactical_grounding.InstalledIntegration.test_installed_index_targeted_retrieval",
+      "spectre.tests.test_tactical_grounding.InstalledIntegration.test_installed_prompts",
+      "spectre.tests.test_tactical_grounding.QueryTests.test_catalog_and_reference",
+      "spectre.tests.test_tactical_grounding.QueryTests.test_late_event_queries",
+      "spectre.tests.test_tactical_grounding.QueryTests.test_no_evidence_loss_and_bounded",
+      "spectre.tests.test_tactical_grounding.QueryTests.test_patch_and_outage",
+      "spectre.tests.test_tactical_grounding.QueryTests.test_query_injection_not_forwarded",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_failed_split_is_not_success",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_failed_status_retries",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_first_batch_split",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_invalid_local_label",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_no_proof_retry_keeps_all_frames",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_normal_keeps_all_images_and_causal_state",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_partial_propagates",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_reference_full_and_obituary",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_retry_drops_verified_overlap_keeps_state_rag",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_small_window_bounded",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_split_18_19_and_state_transfer",
+      "spectre.tests.test_perception_recovery.RecoveryTests.test_transport_not_retried",
+      "spectre.tests.test_perception_recovery.StateTests.test_bounds_causal_and_filtered",
+      "spectre.tests.test_perception_recovery.StateTests.test_canonical_enemy_labels_and_boolean",
+      "spectre.tests.test_perception_recovery.StateTests.test_many_rows_bounded",
+      "spectre.tests.test_perception_recovery.StateTests.test_memory_requires_exact_accepted_overlap",
+      "spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_actual_guard_recovery_and_original_timestamps",
+      "spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_failed_split_does_not_commit",
+      "spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_normal_full_reference_and_state",
+      "spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_overlap_cv_mask_retained_without_copying_visual",
+      "spectre.tests.test_perception_focus.StatefulPerceptionIntegration.test_recreated_agent_shares_model_scoped_state",
+      "spectre.tests.test_rag_upgrade.RagUpgradeTests.test_corpus_and_preserved_ids",
+      "spectre.tests.test_rag_upgrade.RagUpgradeTests.test_live_handoff_retrieves_timing_and_combat",
+      "spectre.tests.test_rag_upgrade.RagUpgradeTests.test_new_doctrine_retrieval",
+      "spectre.tests.test_rag_upgrade.RagUpgradeTests.test_revised_healing_policy",
+      "spectre.tests.test_rag_upgrade.RagUpgradeTests.test_slot_binding_and_patch_gating",
+      "spectre.tests.test_rag_upgrade.RagUpgradeTests.test_timing_patch",
+      "spectre.tests.test_rag_final.ScenarioRetrievalTests.test_corpus",
+      "spectre.tests.test_rag_final.ScenarioRetrievalTests.test_provenance",
+      "spectre.tests.test_rag_final.ScenarioRetrievalTests.test_scenarios",
+      "spectre.tests.test_rag_final.ScenarioRetrievalTests.test_unsafe_query",
+      "spectre.tests.test_semantic_update.SemanticTests.test_all_unsupported_failed",
+      "spectre.tests.test_semantic_update.SemanticTests.test_correct_citation_unchanged",
+      "spectre.tests.test_semantic_update.SemanticTests.test_guard_disabled_unchanged",
+      "spectre.tests.test_semantic_update.SemanticTests.test_live_orchestration_retains_candidate_and_raw",
+      "spectre.tests.test_semantic_update.SemanticTests.test_multiple_or_conflicting_or_earlier_wipe",
+      "spectre.tests.test_semantic_update.SemanticTests.test_negated_or_unconfirmed_wipe",
+      "spectre.tests.test_semantic_update.SemanticTests.test_no_fabricated_id_or_invalid_timestamp",
+      "spectre.tests.test_semantic_update.SemanticTests.test_no_wipe_retains_other_items",
+      "spectre.tests.test_semantic_update.SemanticTests.test_recommendation_wipe_not_auto_repaired",
+      "spectre.tests.test_semantic_update.SemanticTests.test_replay_and_offline_revalidation",
+      "spectre.tests.test_semantic_update.SemanticTests.test_single_wipe_citation_repair",
+      "spectre.tests.test_semantic_update.SemanticTests.test_unknown_low_confidence_wipe_not_promoted"
+    ],
+    "transcript": "SPECTRE_Acceptance_Transcript.txt"
+  },
+  "offline_validator_diagnosis": {
+    "test": "Normalize exactly one wipe observation in memory",
+    "evidence_id": "vis_533_271",
+    "evidence_status": "partial",
+    "low_confidence_non_null": 6,
+    "cases": [
+      {
+        "model": "End-to-end 35B",
+        "original": {
+          "events": 2,
+          "recommendations": 3,
+          "status": "partial",
+          "errors": [
+            "Semantic item omitted: events[3]: no positive wipe evidence. Original retained in candidate_report.json.",
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        },
+        "normalized": {
+          "events": 2,
+          "recommendations": 3,
+          "status": "partial",
+          "errors": [
+            "Semantic item omitted: events[3]: missing direct wipe citation; association not unambiguous. Original retained in candidate_report.json.",
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        }
+      },
+      {
+        "model": "9B",
+        "original": {
+          "events": 3,
+          "recommendations": 2,
+          "status": "partial",
+          "errors": [
+            "Semantic item omitted: events[4]: no positive wipe evidence. Original retained in candidate_report.json.",
+            "Semantic summary omitted: wipe not established.",
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        },
+        "normalized": {
+          "events": 4,
+          "recommendations": 2,
+          "status": "partial",
+          "errors": [
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        }
+      },
+      {
+        "model": "4B",
+        "original": {
+          "events": 2,
+          "recommendations": 0,
+          "status": "partial",
+          "errors": [
+            "Semantic item omitted: recommendations[1]: no positive wipe evidence. Original retained in candidate_report.json.",
+            "2 item(s) omitted due to invalid fields or references; raw model response retained",
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        },
+        "normalized": {
+          "events": 2,
+          "recommendations": 0,
+          "status": "partial",
+          "errors": [
+            "Semantic item omitted: recommendations[1]: missing direct wipe citation; association not unambiguous. Original retained in candidate_report.json.",
+            "2 item(s) omitted due to invalid fields or references; raw model response retained",
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        }
+      },
+      {
+        "model": "35B",
+        "original": {
+          "events": 3,
+          "recommendations": 3,
+          "status": "partial",
+          "errors": [
+            "Semantic item omitted: events[2]: no positive wipe evidence. Original retained in candidate_report.json.",
+            "Semantic summary omitted: wipe not established.",
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        },
+        "normalized": {
+          "events": 4,
+          "recommendations": 3,
+          "status": "partial",
+          "errors": [
+            "2 invalid visual observation(s) omitted; raw response retained"
+          ]
+        }
+      }
+    ],
+    "negation_test": {
+      "text": "lack of a confirmed squad wipe at that exact moment",
+      "expected_assertion": false,
+      "actual_assertion": true
+    }
+  }
+}

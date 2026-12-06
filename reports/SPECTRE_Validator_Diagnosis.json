@@ -1,0 +1,99 @@
+{
+  "test": "Normalize exactly one wipe observation in memory",
+  "evidence_id": "vis_533_271",
+  "evidence_status": "partial",
+  "low_confidence_non_null": 6,
+  "cases": [
+    {
+      "model": "End-to-end 35B",
+      "original": {
+        "events": 2,
+        "recommendations": 3,
+        "status": "partial",
+        "errors": [
+          "Semantic item omitted: events[3]: no positive wipe evidence. Original retained in candidate_report.json.",
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      },
+      "normalized": {
+        "events": 2,
+        "recommendations": 3,
+        "status": "partial",
+        "errors": [
+          "Semantic item omitted: events[3]: missing direct wipe citation; association not unambiguous. Original retained in candidate_report.json.",
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      }
+    },
+    {
+      "model": "9B",
+      "original": {
+        "events": 3,
+        "recommendations": 2,
+        "status": "partial",
+        "errors": [
+          "Semantic item omitted: events[4]: no positive wipe evidence. Original retained in candidate_report.json.",
+          "Semantic summary omitted: wipe not established.",
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      },
+      "normalized": {
+        "events": 4,
+        "recommendations": 2,
+        "status": "partial",
+        "errors": [
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      }
+    },
+    {
+      "model": "4B",
+      "original": {
+        "events": 2,
+        "recommendations": 0,
+        "status": "partial",
+        "errors": [
+          "Semantic item omitted: recommendations[1]: no positive wipe evidence. Original retained in candidate_report.json.",
+          "2 item(s) omitted due to invalid fields or references; raw model response retained",
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      },
+      "normalized": {
+        "events": 2,
+        "recommendations": 0,
+        "status": "partial",
+        "errors": [
+          "Semantic item omitted: recommendations[1]: missing direct wipe citation; association not unambiguous. Original retained in candidate_report.json.",
+          "2 item(s) omitted due to invalid fields or references; raw model response retained",
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      }
+    },
+    {
+      "model": "35B",
+      "original": {
+        "events": 3,
+        "recommendations": 3,
+        "status": "partial",
+        "errors": [
+          "Semantic item omitted: events[2]: no positive wipe evidence. Original retained in candidate_report.json.",
+          "Semantic summary omitted: wipe not established.",
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      },
+      "normalized": {
+        "events": 4,
+        "recommendations": 3,
+        "status": "partial",
+        "errors": [
+          "2 invalid visual observation(s) omitted; raw response retained"
+        ]
+      }
+    }
+  ],
+  "negation_test": {
+    "text": "lack of a confirmed squad wipe at that exact moment",
+    "expected_assertion": false,
+    "actual_assertion": true
+  }
+}

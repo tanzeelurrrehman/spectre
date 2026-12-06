@@ -1,0 +1,604 @@
+[
+  {
+    "id": "mechanics.healing.baseline.v1",
+    "category": "mechanics_timing",
+    "title": "Healing item reference durations and effects",
+    "text": "Baseline reference (Takeover Feb 2025 and Health wiki): Cell 2.5s +25 shield; Syringe 4s +25 health; Battery 5s full shield; Med Kit 8s full health; Phoenix Kit 10s both. Patch, gear, class and upgrades can modify values; unknown recording build means illustrative, not exact. Use visible timer when available.",
+    "entities": [
+      "heal",
+      "shield cell",
+      "syringe",
+      "shield battery",
+      "med kit",
+      "phoenix kit"
+    ],
+    "aliases": [
+      "healing duration",
+      "recovery time",
+      "health",
+      "shield"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "catalog_snapshot",
+    "source_ref": "EA Takeover patch and community Health wiki; historical conditional reference",
+    "source_url": "https://www.ea.com/games/apex-legends/apex-legends/news/takeover-patch-notes",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.alter.v1",
+    "category": "mechanics_timing",
+    "title": "Alter base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Void Passage: 25s per charge, 2 charges; Void Nexus: 120s per charge, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Alter",
+      "Void Passage",
+      "Void Nexus"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/alter/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.ash.v1",
+    "category": "mechanics_timing",
+    "title": "Ash base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Arc Snare: 20s per charge, after ability ends; Phase Breach: 150s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Ash",
+      "Arc Snare",
+      "Phase Breach"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/ash/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.ballistic.v1",
+    "category": "mechanics_timing",
+    "title": "Ballistic base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Whistler: 25s per charge, 2 charges; Tempest: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Ballistic",
+      "Whistler",
+      "Tempest"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/ballistic/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.bangalore.v1",
+    "category": "mechanics_timing",
+    "title": "Bangalore base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Smoke Launcher: 30s per charge, 2 charges; Rolling Thunder: 210s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Bangalore",
+      "Smoke Launcher",
+      "Rolling Thunder"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/bangalore/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.bloodhound.v1",
+    "category": "mechanics_timing",
+    "title": "Bloodhound base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Eye of the Allfather: 25s per charge; Allfather's Cloak: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Bloodhound",
+      "Eye of the Allfather",
+      "Allfather's Cloak"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/bloodhound/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.catalyst.v1",
+    "category": "mechanics_timing",
+    "title": "Catalyst base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Piercing Spikes: 15s per charge, 2 charges; Dark Veil: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Catalyst",
+      "Piercing Spikes",
+      "Dark Veil"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/catalyst/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.caustic.v1",
+    "category": "mechanics_timing",
+    "title": "Caustic base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Nox Gas Trap: 20s per charge, 3 charges, after ability ends; Nox Gas Grenade: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Caustic",
+      "Nox Gas Trap",
+      "Nox Gas Grenade"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/caustic/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.conduit.v1",
+    "category": "mechanics_timing",
+    "title": "Conduit base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Radiant Transfer: 30s per charge, 2 charges; Energy Barricade: 75s per charge, 2 charges, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Conduit",
+      "Radiant Transfer",
+      "Energy Barricade"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/conduit/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.crypto.v1",
+    "category": "mechanics_timing",
+    "title": "Crypto base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Surveillance Drone: 20s per charge; Drone EMP: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Crypto",
+      "Surveillance Drone",
+      "Drone EMP"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/crypto/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.fuse.v1",
+    "category": "mechanics_timing",
+    "title": "Fuse base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Knuckle Cluster: 20s per charge, 2 charges; The Motherlode: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Fuse",
+      "Knuckle Cluster",
+      "The Motherlode"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/fuse/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.gibraltar.v1",
+    "category": "mechanics_timing",
+    "title": "Gibraltar base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Dome of Protection: 13s per charge, after ability ends; Defensive Bombardment: 210s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Gibraltar",
+      "Dome of Protection",
+      "Defensive Bombardment"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/gibraltar/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.horizon.v1",
+    "category": "mechanics_timing",
+    "title": "Horizon base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Gravity Lift: 20s per charge, after ability ends; Black Hole: 180s per charge, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Horizon",
+      "Gravity Lift",
+      "Black Hole"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/horizon/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.lifeline.v1",
+    "category": "mechanics_timing",
+    "title": "Lifeline base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: D.O.C. Heal Drone: 15s per charge; D.O.C. Halo: 180s per charge, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Lifeline",
+      "D.O.C. Heal Drone",
+      "D.O.C. Halo"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/lifeline/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.loba.v1",
+    "category": "mechanics_timing",
+    "title": "Loba base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Burglar's Best Friend: 30s per charge, 2 charges, after ability ends; Black Market Boutique: 150s per charge, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Loba",
+      "Burglar's Best Friend",
+      "Black Market Boutique"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/loba/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.mad_maggie.v1",
+    "category": "mechanics_timing",
+    "title": "Mad Maggie base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Riot Drill: 28s per charge; Wrecking Ball: 120s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Mad Maggie",
+      "Riot Drill",
+      "Wrecking Ball"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/mad-maggie/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.mirage.v1",
+    "category": "mechanics_timing",
+    "title": "Mirage base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Psyche Out: 15s per charge; Life of the Party: 60s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Mirage",
+      "Psyche Out",
+      "Life of the Party"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/mirage/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.newcastle.v1",
+    "category": "mechanics_timing",
+    "title": "Newcastle base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Mobile Shield: not published in inspected reference; Castle Wall: 120s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Newcastle",
+      "Mobile Shield",
+      "Castle Wall"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/newcastle/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.octane.v1",
+    "category": "mechanics_timing",
+    "title": "Octane base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Stim: 1s per charge; Launch Pad: 90s per charge, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Octane",
+      "Stim",
+      "Launch Pad"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/octane/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.rampart.v1",
+    "category": "mechanics_timing",
+    "title": "Rampart base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Amped Cover: 20s per charge, 3 charges, after ability ends; Mobile Minigun Sheila: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Rampart",
+      "Amped Cover",
+      "Mobile Minigun Sheila"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/rampart/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.revenant.v1",
+    "category": "mechanics_timing",
+    "title": "Revenant base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Shadow Pounce: 15s per charge; Forged Shadows: 150s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Revenant",
+      "Shadow Pounce",
+      "Forged Shadows"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/revenant/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.seer.v1",
+    "category": "mechanics_timing",
+    "title": "Seer base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Focus of Attention: 20s per charge; Exhibit: 180s per charge, after ability ends. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Seer",
+      "Focus of Attention",
+      "Exhibit"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/seer/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.sparrow.v1",
+    "category": "mechanics_timing",
+    "title": "Sparrow base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Tracker Dart: 35s per charge, 3 charges; Stinger Bolt: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Sparrow",
+      "Tracker Dart",
+      "Stinger Bolt"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/sparrow/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.valkyrie.v1",
+    "category": "mechanics_timing",
+    "title": "Valkyrie base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Missile Swarm: 2.1s per charge, 12 charges; Skyward Dive: 150s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Valkyrie",
+      "Missile Swarm",
+      "Skyward Dive"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/valkyrie/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.wattson.v1",
+    "category": "mechanics_timing",
+    "title": "Wattson base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Perimeter Security: 4s per charge, 4 charges, after ability ends; Interception Pylon: not published in inspected reference. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Wattson",
+      "Perimeter Security",
+      "Interception Pylon"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/wattson/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  },
+  {
+    "id": "mechanics.recharge.wraith.v1",
+    "category": "mechanics_timing",
+    "title": "Wraith base ability recharge reference",
+    "text": "Build 11775409 (2026-11-18), script recharge: Into the Void: 15s per charge; Dimensional Rift: 90s per charge. Not a live cooldown or availability estimate. Mode, upgrades and equipment may alter it.",
+    "entities": [
+      "Wraith",
+      "Into the Void",
+      "Dimensional Rift"
+    ],
+    "aliases": [
+      "ability recharge",
+      "cooldown",
+      "charges"
+    ],
+    "patch_scope": "cipher-2026-11",
+    "source_type": "catalog_snapshot",
+    "source_ref": "Unofficial build-extracted reference, 2026-11-25; only values displayed by source",
+    "source_url": "https://apex.source.gs/legends/wraith/",
+    "verified_at": "2026-12-04",
+    "version": 1,
+    "kind": "reference"
+  }
+]

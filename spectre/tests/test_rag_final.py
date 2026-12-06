@@ -22,7 +22,7 @@ class ScenarioRetrievalTests(unittest.TestCase):
  def test_corpus(self):
   self.assertFalse(self.index.rejected)
   manifest=json.loads((ROOT/'manifest.json').read_text());self.assertEqual(len(self.index.rows),manifest['count'])
-  self.assertEqual(manifest['counts']['author_doctrine'],75)
+  self.assertEqual(manifest['counts']['author_doctrine'],75+len(json.loads((ROOT/'corpus/coaching_risk_reward.json').read_text())))
  def test_scenarios(self):
   for q,cat,key in CASES:
    with self.subTest(key=key):

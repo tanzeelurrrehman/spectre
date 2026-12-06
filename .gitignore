@@ -49,3 +49,39 @@ __pycache__/
 .ipynb_checkpoints/
 *.gguf
 .env
+
+# Local environments and caches
+.venv/
+llamaCpp/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Recordings and model weights
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.gguf
+*.safetensors
+/rawCapture/
+
+# Generated gameplay frames
+/runs/**/frames/
+/runs/**/images/
+/runs/model_debug/
+
+# LaTeX build artifacts
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+
+# Archives and credentials
+*.zip
+*.tar.gz
+.env
+.env.*
+!.env.example

@@ -86,3 +86,9 @@ Limitations: intermittent visual samples, uncalibrated confidence, incomplete UI
 ## GitHub Repository
 
 https://github.com/tanzeelurrrehman/spectre
+
+## Final Project Materials
+
+- [Recorded presentation](https://youtu.be/yrFv-aFWs_E)
+- [Final technical report](reports/SPECTRE_Final_Report.pdf)
+- [Evaluation suite](reports/SPECTRE_Eval_Suite.json)

@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "2026-12-05-r4",
   "snapshot": "cipher-2026-11",
   "as_of": "2026-11-30",
   "scope": "Objective reference only. No coaching doctrine or recommendations. Season 31 snapshot; candidate upgrades from secondary sources are not verified active selections. Tier slots deliberately omitted.",
@@ -19,7 +19,22 @@
         "Staring into the Void: longer passage scan",
         "Void Breacher: passage speed/reload bonus"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Void Passage",
+          "recharge_s": 25,
+          "charges": 2,
+          "starts_after_end": null
+        },
+        {
+          "name": "Void Nexus",
+          "recharge_s": 120,
+          "charges": null,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/alter/"
     },
     {
       "id": "perception.legend.ash",
@@ -36,7 +51,22 @@
         "Twin Snares: extra snare",
         "Greedy Snare: longer multi-target snare"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Arc Snare",
+          "recharge_s": 20,
+          "charges": null,
+          "starts_after_end": true
+        },
+        {
+          "name": "Phase Breach",
+          "recharge_s": 150,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/ash/"
     },
     {
       "id": "perception.legend.axle",
@@ -54,7 +84,22 @@
         "Drone Deployer: faster ultimate recharge",
         "Super Slider: more gates and faster gate recharge"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Nitro Gate",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Kickstart",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/axle/"
     },
     {
       "id": "perception.legend.ballistic",
@@ -71,7 +116,22 @@
         "Killing Time: longer ultimate",
         "Quiet Time: silence instead of overheat"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Whistler",
+          "recharge_s": 25,
+          "charges": 2,
+          "starts_after_end": null
+        },
+        {
+          "name": "Tempest",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/ballistic/"
     },
     {
       "id": "perception.legend.bangalore",
@@ -88,7 +148,22 @@
         "ECM Payload: stronger anti-deployable artillery",
         "Medal of Honor: revive and rescue movement"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Smoke Launcher",
+          "recharge_s": 30,
+          "charges": 2,
+          "starts_after_end": null
+        },
+        {
+          "name": "Rolling Thunder",
+          "recharge_s": 210,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/bangalore/"
     },
     {
       "id": "perception.legend.bloodhound",
@@ -105,7 +180,22 @@
         "Hunter's Agility: faster scan and recharge",
         "True Predator: cloak recovers after firing"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Eye of the Allfather",
+          "recharge_s": 25,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Allfather's Cloak",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/bloodhound/"
     },
     {
       "id": "perception.legend.catalyst",
@@ -124,7 +214,22 @@
         "Ferro-Frenzy: extra smaller faster-damaging spikes",
         "Hidden Spikes: concealed dormant spikes"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Piercing Spikes",
+          "recharge_s": 15,
+          "charges": 2,
+          "starts_after_end": null
+        },
+        {
+          "name": "Dark Veil",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/catalyst/"
     },
     {
       "id": "perception.legend.caustic",
@@ -141,7 +246,22 @@
         "Particle Diffuser: wider gas grenade",
         "Gas Fighter: faster trap recharge in gas"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Nox Gas Trap",
+          "recharge_s": 20,
+          "charges": 3,
+          "starts_after_end": true
+        },
+        {
+          "name": "Nox Gas Grenade",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/caustic/"
     },
     {
       "id": "perception.legend.conduit",
@@ -160,7 +280,22 @@
         "Instant Barrier: partial instant temporary shield",
         "Enduring Barrier: regen persists under damage"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Radiant Transfer",
+          "recharge_s": 30,
+          "charges": 2,
+          "starts_after_end": null
+        },
+        {
+          "name": "Energy Barricade",
+          "recharge_s": 75,
+          "charges": 2,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/conduit/"
     },
     {
       "id": "perception.legend.crypto",
@@ -178,7 +313,22 @@
         "Power Coupling: ultimate charge from scans",
         "Charged Up: longer drone battery"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Surveillance Drone",
+          "recharge_s": 20,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Drone EMP",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/crypto/"
     },
     {
       "id": "perception.legend.fuse",
@@ -196,7 +346,22 @@
         "Big Bang: wider cluster explosions",
         "Sticky Bomb: sticking projectile and recharge on hits"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Knuckle Cluster",
+          "recharge_s": 20,
+          "charges": 2,
+          "starts_after_end": null
+        },
+        {
+          "name": "The Motherlode",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/fuse/"
     },
     {
       "id": "perception.legend.gibraltar",
@@ -214,7 +379,22 @@
         "Triple Bombardment: split ultimate charges",
         "Fast Shotties: shotgun mobility and reload on knock"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Dome of Protection",
+          "recharge_s": 13,
+          "charges": null,
+          "starts_after_end": true
+        },
+        {
+          "name": "Defensive Bombardment",
+          "recharge_s": 210,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/gibraltar/"
     },
     {
       "id": "perception.legend.horizon",
@@ -231,7 +411,22 @@
         "Conservation of Energy: shields on soft landing",
         "Knock Expert: extra charge on knock"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Gravity Lift",
+          "recharge_s": 20,
+          "charges": null,
+          "starts_after_end": true
+        },
+        {
+          "name": "Black Hole",
+          "recharge_s": 180,
+          "charges": null,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/horizon/"
     },
     {
       "id": "perception.legend.lifeline",
@@ -249,7 +444,22 @@
         "Ultimate Cooldown: shorter Halo recharge",
         "Revive Shield: drone revive shield"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "D.O.C. Heal Drone",
+          "recharge_s": 15,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "D.O.C. Halo",
+          "recharge_s": 180,
+          "charges": null,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/lifeline/"
     },
     {
       "id": "perception.legend.loba",
@@ -266,7 +476,22 @@
         "Escape Artist: shield regen after teleport",
         "Brand New Bag: squad purple backpacks"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Burglar's Best Friend",
+          "recharge_s": 30,
+          "charges": 2,
+          "starts_after_end": true
+        },
+        {
+          "name": "Black Market Boutique",
+          "recharge_s": 150,
+          "charges": null,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/loba/"
     },
     {
       "id": "perception.legend.mad-maggie",
@@ -283,7 +508,22 @@
         "Drillslinger: extra shorter drill",
         "Big Drill: wider deeper drill"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Riot Drill",
+          "recharge_s": 28,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Wrecking Ball",
+          "recharge_s": 120,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/mad-maggie/"
     },
     {
       "id": "perception.legend.mirage",
@@ -300,7 +540,22 @@
         "Me Two: extra decoy",
         "Bamboozle Bonus: reset tactical on bamboozle"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Psyche Out",
+          "recharge_s": 15,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Life of the Party",
+          "recharge_s": 60,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/mirage/"
     },
     {
       "id": "perception.legend.newcastle",
@@ -317,7 +572,22 @@
         "Ultimate Savior: shield regen near landing",
         "Defensive Line: shield knockback"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Mobile Shield",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Castle Wall",
+          "recharge_s": 120,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/newcastle/"
     },
     {
       "id": "perception.legend.octane",
@@ -334,7 +604,22 @@
         "Daredevil: longer Stim Surge at low HP",
         "Triple Jump: extra airborne jump"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Stim",
+          "recharge_s": 1,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Launch Pad",
+          "recharge_s": 90,
+          "charges": null,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/octane/"
     },
     {
       "id": "perception.legend.pathfinder",
@@ -351,7 +636,22 @@
         "Landing Gear: air control and soft landing",
         "Feeling Zippy: extra zipline charge and speed"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Grappling Hook",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Zipline Gun",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/pathfinder/"
     },
     {
       "id": "perception.legend.rampart",
@@ -368,7 +668,22 @@
         "Ramped Up: faster Sheila handling",
         "Rebuild Module: cover regenerates"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Amped Cover",
+          "recharge_s": 20,
+          "charges": 3,
+          "starts_after_end": true
+        },
+        {
+          "name": "Mobile Minigun Sheila",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/rampart/"
     },
     {
       "id": "perception.legend.revenant",
@@ -386,7 +701,22 @@
         "Silence: pulse on leap landing",
         "No Escape: tactical refresh on passive mark"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Shadow Pounce",
+          "recharge_s": 15,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Forged Shadows",
+          "recharge_s": 150,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/revenant/"
     },
     {
       "id": "perception.legend.seer",
@@ -403,7 +733,22 @@
         "Home Base: faster tactical inside Exhibit",
         "Split Focus: extra tactical charge"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Focus of Attention",
+          "recharge_s": 20,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Exhibit",
+          "recharge_s": 180,
+          "charges": null,
+          "starts_after_end": true
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/seer/"
     },
     {
       "id": "perception.legend.sparrow",
@@ -420,7 +765,22 @@
         "Life Siphon: health/shields on ultimate damage",
         "Alternate Mode: more smaller ultimate charges"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Tracker Dart",
+          "recharge_s": 35,
+          "charges": 3,
+          "starts_after_end": null
+        },
+        {
+          "name": "Stinger Bolt",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/sparrow/"
     },
     {
       "id": "perception.legend.valkyrie",
@@ -437,7 +797,22 @@
         "Supersonic: faster launch",
         "Aerial Expert: jetpack handling"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Missile Swarm",
+          "recharge_s": 2.1,
+          "charges": 12,
+          "starts_after_end": null
+        },
+        {
+          "name": "Skyward Dive",
+          "recharge_s": 150,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/valkyrie/"
     },
     {
       "id": "perception.legend.vantage",
@@ -454,7 +829,22 @@
         "Herd Tracking: squad marking",
         "Sniper Cover: gun shield"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Echo Relocation",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Sniper’s Mark",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/vantage/"
     },
     {
       "id": "perception.legend.wattson",
@@ -472,7 +862,22 @@
         "Energized Healer: double small-med restoration",
         "Power Pylon: increased pylon durability, shield restoration rate and capacity"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Perimeter Security",
+          "recharge_s": 4,
+          "charges": 4,
+          "starts_after_end": true
+        },
+        {
+          "name": "Interception Pylon",
+          "recharge_s": null,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/wattson/"
     },
     {
       "id": "perception.legend.wraith",
@@ -490,7 +895,22 @@
         "Fast Phase: quicker tactical",
         "Void Jumper/Phase Jumper: extended phase with double jump"
       ],
-      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch."
+      "upgrade_status": "Reference candidates only; not evidence of availability or selection. Sources may differ by patch.",
+      "base_recharge": [
+        {
+          "name": "Into the Void",
+          "recharge_s": 15,
+          "charges": null,
+          "starts_after_end": null
+        },
+        {
+          "name": "Dimensional Rift",
+          "recharge_s": 90,
+          "charges": null,
+          "starts_after_end": null
+        }
+      ],
+      "recharge_source": "https://apex.source.gs/legends/wraith/"
     }
   ],
   "weapons": [
@@ -584,7 +1004,7 @@
   "core": [
     {
       "id": "perception.core.world",
-      "text": "Hardlight is destructible window mesh in structures, transparent but blocks shots and movement while intact. Controller legends can reinforce/rebuild it; Wattson fence or pylon can interact with actual mesh, but fences themselves do not block bullets or sight. Zipline use is not zipline creation; Pathfinder has Zipline Gun. Existing map ziplines can be used by any legend. Distinguish Rampart wall, Gibraltar dome, Newcastle shield/wall, Catalyst veil (vision obstruction), Conduit jammers, and Wattson nodes.",
+      "text": "Hardlight is destructible window mesh in structures, transparent but blocks shots and movement while intact. Controller legends can reinforce/rebuild it; Wattson fence or pylon can interact with actual mesh, but fences themselves do not block bullets or sight. Zipline use is not zipline creation; Pathfinder has Zipline Gun. Existing map ziplines can be used by any legend. Distinguish Rampart wall, Gibraltar dome, Newcastle shield/wall, Catalyst veil (vision obstruction), Conduit jammers, and Wattson nodes. Ownership: identify ability separately from observed caster; Catalyst spikes/veil and Conduit jammers cannot be attributed to Wattson without explicit evidence of an exception.",
       "sources": [
         "https://www.ea.com/games/apex-legends/apex-legends/news/breach-patch-notes",
         "https://www.ea.com/games/apex-legends/apex-legends/news/aftershock-event",
@@ -604,7 +1024,7 @@
     },
     {
       "id": "perception.core.equipment",
-      "text": "Syringe/medkit restore health; cell/battery restore shield; Phoenix Kit restores both. Shield core swap differs from healing. Frag, thermite and arc star are throwable ordnance. Ultimate Accelerant charges ultimate. Backpack, helmet, shield core, knockdown shield, optics, magazines, stocks, barrels, laser sights and hop-ups are different gear. An interaction prompt or inventory item does not establish use.",
+      "text": "Syringe/medkit restore health; cell/battery restore shield; Phoenix Kit restores both. Shield core swap differs from healing. Frag, thermite and arc star are throwable ordnance. Ultimate Accelerant charges ultimate. Backpack, helmet, shield core, knockdown shield, optics, magazines, stocks, barrels, laser sights and hop-ups are different gear. An interaction prompt or inventory item does not establish use. Distinguish shield restoration from damage numbers, temporary shields, swaps and passive recovery; rising bars alone do not identify the source.",
       "sources": [
         "https://help.ea.com/en/articles/apex-legends/guns-and-weapons/",
         "https://help.ea.com/en/articles/apex-legends/how-to-play/"
@@ -642,6 +1062,24 @@
         "https://help.ea.com/en/articles/apex-legends/abilities/",
         "https://apexlegends.wiki.gg/wiki/Legend_upgrade"
       ]
+    },
+    {
+      "id": "perception.core.obituary",
+      "text": "Player gameplay HUD SQUAD WIPE reward confirms an engaged enemy squad was eliminated; not that all threats are gone or self got every kill. Emit squad_wipe=true, subject enemy. In this recording’s obituary UI, red names = self kill credit; grey = teammate kill credit, not necessarily which teammate. Do not transcribe names. Distinguish global feed/spectator or unclear channel, crack, knock, assist and elimination. First visible time is not exact event time; do not count persistent entries twice. Unclear color means unknown individual credit, not unknown squad outcome when reward is clear.",
+      "sources": [],
+      "source_type": "user_recording_convention",
+      "patch_scope": "recording_specific",
+      "note": "HUD color and player-facing reward interpretation supplied by SPECTRE founder 2026-12-05; not independently verified across modes, settings or patches."
     }
-  ]
+  ],
+  "timing_reference": {
+    "build": "11775409",
+    "extracted": "2026-11-25",
+    "source": "https://apex.source.gs/about/",
+    "healing": "Baseline reference (Takeover Feb 2025 and Health wiki): Cell 2.5s +25 shield; Syringe 4s +25 health; Battery 5s full shield; Med Kit 8s full health; Phoenix Kit 10s both. Patch, gear, class and upgrades can modify values; unknown recording build means illustrative, not exact. Use visible timer when available.",
+    "healing_sources": [
+      "https://www.ea.com/games/apex-legends/apex-legends/news/takeover-patch-notes",
+      "https://apexlegends.wiki.gg/wiki/Health"
+    ]
+  }
 }

@@ -5,7 +5,7 @@ class MechanicsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls): cls.index=Index()
     def test_count_and_provenance(self):
-        self.assertEqual(len(self.index.rows),199)
+        self.assertEqual(len(self.index.rows),json.loads((ROOT/'manifest.json').read_text())['count'])
         self.assertFalse(self.index.rejected)
         rows=json.loads((ROOT/'corpus/coaching_mechanics.json').read_text())
         self.assertEqual(len(rows),9)

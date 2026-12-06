@@ -1,0 +1,169 @@
+[
+  {
+    "id": "coach.fight.risk_reward.v1",
+    "category": "coaching_tactics",
+    "title": "Calculated risk and learning over passive survival",
+    "text": "Author favors learning through calculated aggression rather than avoiding every difficult fight. Compare feasible actions by tactical benefit, risk of punishment, opportunity cost, ability to cancel, available team support and fallback. Do not invent probabilities. Losing does not prove a decision wrong; surviving does not prove it right. Adapt to player skill and stated objective; protect ring safety and reassess final-three situations. Aggression is deliberate, not reckless.",
+    "entities": [
+      "risk",
+      "reward",
+      "aggression",
+      "decision",
+      "survival"
+    ],
+    "aliases": [
+      "calculated risk",
+      "take risks",
+      "learning",
+      "initiative",
+      "death"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "user_tactical_policy",
+    "source_ref": "Founder clarification 2026-12-04; conditional synthesis of user-provided doctrine",
+    "version": 1,
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "verified_at": null
+  },
+  {
+    "id": "coach.fight.counterpressure.v1",
+    "category": "coaching_tactics",
+    "title": "Counterpressure after teammate knock",
+    "text": "When an ally is knocked, do not automatically run. Author often locks in and increases controlled pressure to damage or knock an opponent, disrupting pursuit and enabling a real disengagement or revive window. If the other ally can support, coordinated 2v3 counterplay may be preferable to flight. Seek favorable short exchanges and isolation; do not force a counter-knock if opponents can punish before you can act. Compare the actual retreat route, ring, ammo, health and enemy pressure.",
+    "entities": [
+      "teammate down",
+      "counter-knock",
+      "retreat",
+      "2v3"
+    ],
+    "aliases": [
+      "counterpressure",
+      "outnumbered",
+      "pursuit",
+      "2 v 3",
+      "fight to disengage"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "user_tactical_policy",
+    "source_ref": "Founder clarification 2026-12-04; conditional synthesis of user-provided doctrine",
+    "version": 1,
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "verified_at": null
+  },
+  {
+    "id": "coach.fight.dynamic_shield.v1",
+    "category": "coaching_tactics",
+    "title": "Dynamic enemy knockdown shield cover",
+    "text": "A raised knockdown shield belonging to a knocked enemy may provide directional temporary protection. Author may move with it, recover health or shields, crouch behind it, peek to fire and return to protection while controlling space with fences, spikes, jammers or team pressure. Even without utility, reposition around the shield if its orientation and incoming angles permit. Compare using the shield, finishing for a possible armor swap, fighting and retreating. Do not assume the shield stays raised, faces the threat or survives; other angles and explosives can defeat the window. No blanket obligation to finish the knocked enemy.",
+    "entities": [
+      "knockdown shield",
+      "heal",
+      "peek",
+      "crouch",
+      "knocked enemy"
+    ],
+    "aliases": [
+      "shield cover",
+      "downed enemy shield",
+      "dynamic cover",
+      "heal behind knock",
+      "temporary protection"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "user_tactical_policy",
+    "source_ref": "Founder clarification 2026-12-04; conditional synthesis of user-provided doctrine",
+    "version": 1,
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "verified_at": null
+  },
+  {
+    "id": "coach.fight.proactive_angles.v1",
+    "category": "coaching_tactics",
+    "title": "Anticipatory mutually supporting angles",
+    "text": "Author wants proactive angle creation: when visible enemy movement suggests a new position, move early to create a useful firing angle rather than waiting for the enemy to dictate the exchange. Avoid three players fighting from the same angle if a supported alternative exists. Seek independent angles with mutual visibility or feasible trades and pressure; do not separate beyond assistance or move into an established enemy angle. Reassess when a teammate heals or moves. Future enemy movement is a hypothesis, not an observed fact.",
+    "entities": [
+      "angle",
+      "crossfire",
+      "enemy movement",
+      "teammate"
+    ],
+    "aliases": [
+      "off angle",
+      "off-angle",
+      "tradeability",
+      "proactive positioning",
+      "supporting angles"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "user_tactical_policy",
+    "source_ref": "Founder clarification 2026-12-04; conditional synthesis of user-provided doctrine",
+    "version": 1,
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "verified_at": null
+  },
+  {
+    "id": "coach.fight.space_control.v1",
+    "category": "coaching_tactics",
+    "title": "Separate hard cover, concealment and area denial",
+    "text": "Physical protection interrupts bullets in a particular direction; concealment reduces visibility; area denial delays or discourages movement; teammate pressure can make a push costly. These may jointly create an action window but are not interchangeable. Wattson fences, Catalyst spikes and Conduit jammers are not bullet-blocking walls; Dark Veil obstructs vision without guaranteeing ballistic safety. Never attribute a teammate ability to self based only on its presence. Recommend using the correct actor and condition on actual availability.",
+    "entities": [
+      "utility",
+      "space control",
+      "Catalyst",
+      "Wattson",
+      "Conduit"
+    ],
+    "aliases": [
+      "fences",
+      "spikes",
+      "dark veil",
+      "jammers",
+      "head glitch",
+      "suppression"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "user_tactical_policy",
+    "source_ref": "Founder clarification 2026-12-04; conditional synthesis of user-provided doctrine",
+    "version": 1,
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "verified_at": null
+  },
+  {
+    "id": "coach.fight.action_window.v1",
+    "category": "coaching_tactics",
+    "title": "Action windows and opportunity cost",
+    "text": "A tactical window depends on earliest plausible punishment versus time to complete an action and regain combat readiness. Compare healing now, moving, shooting, reloading, reviving, utility and switching weapons; the shortest useful recovery may preserve initiative better than full healing or moving farther. A small head glitch or pressure can be sufficient even without full hard cover. Enemy absence from sampled frames is not proof of safety. If threat timing is uncertain, present conditional options instead of an absolute criticism.",
+    "entities": [
+      "heal window",
+      "recovery",
+      "reload",
+      "revive",
+      "weapon readiness"
+    ],
+    "aliases": [
+      "cell timing",
+      "minimum recovery",
+      "safe window",
+      "enemy reload",
+      "head glitch"
+    ],
+    "patch_scope": "patch_independent",
+    "source_type": "user_tactical_policy",
+    "source_ref": "Founder clarification 2026-12-04; conditional synthesis of user-provided doctrine",
+    "version": 1,
+    "kind": "heuristic",
+    "evidence_requirements": [],
+    "source_url": null,
+    "verified_at": null
+  }
+]
